@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **167 个独立预印本、研究笔记与 Lean 4 仓库**（134 项理论计算机科学、算法博弈论、组合数学与可计算性 + 33 项数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **162 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **168 个独立预印本、研究笔记与 Lean 4 仓库**（135 项理论计算机科学、算法博弈论、组合数学与可计算性 + 33 项数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **162 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（25 篇 · 合计 `86,041` 行代码：13 篇 TCS/AGT/组合 + 12 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0 / 4.37.0-rc2` 环境下（24 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（125 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（126 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **纸面证明 + 精确 Python 验证，无 Lean 4（1 篇）**：见第 3 节，含完整自包含 PDF 与零浮点精确验证脚本，不含 Lean 4 形式化。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
@@ -20,6 +20,8 @@
 ---
 
 ## 最新预印本
+
+2026-12-28 · [The RAT-degree of volatile priority round robin](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree/blob/v1.0.0/paper/main.pdf) · 独立预印本，Lean 仅验证部分引理。
 
 2026-12-28 · [A hidden chain defeats the disjoint-chain bound in the unknown-poset secretary problem](https://github.com/zianyan233/hidden-cap-unknown-poset-secretary-gap/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/hidden-cap-unknown-poset-secretary-gap/blob/v1.0.0/paper/main.pdf) · 独立预印本，Lean 仅验证部分引理。
 
