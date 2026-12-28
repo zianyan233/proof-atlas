@@ -1,18 +1,18 @@
-# Two-maintainer workflow · 两人协作
+# Research and contributions · 研究与贡献指南
 
-[Start an issue](https://github.com/zianyan233/research-papers/issues/new/choose) · [Current work](https://github.com/zianyan233/research-papers/issues) · [Data and evidence](docs/method.md) · [Lean review](docs/audit.md)
+[Paper Scout](docs/scout.md) · [Open an issue](https://github.com/zianyan233/proof-atlas/issues/new/choose) · [Data and evidence](docs/method.md) · [Lean checks](docs/audit.md)
 
-**认领一题，复核另一题。** 两人都可提题、证明、写程序和撰稿。每一题指定一名负责人，另一名是第二读者；换题可互换。仓库维护、技术复现、数学贡献和论文署名分别记录，不以权限、提交数或审查次数决定署名。
+**从感兴趣的问题开始。** 按自己的节奏选题、研究、核验和发布。有需要时，欢迎邀请感兴趣的人参与。
 
-1. **查重、认领。** 搜索题号、作者、关键词、同一来源及现有 Issue。以原文版本、问题编号和量词为准。一个题一个 Issue，指定负责人及复核人，明确第一个能证伪的判断。协作库是公开的，只放允许公开的信息。
-2. **平行研究。** 各自用分支 `research/<id>`，不在主分支上交换草稿。交接写在对应 Issue：确认了什么、证据在哪里、缺哪一步、下一步谁做。未获同意的稿件、个人信息、带下载者信息的文献不放到公开分支或 Issue。
-3. **一篇一档。** 在 `data/records/<id>.json` 新增或更新一条记录。外部论文库保留自己的版本和许可。论文标题、作者顺序及贡献说明先由双方确认。不要从维护者名单自动推断作者。不同版本的 DOI 放进同一数组。
-4. **交叉复核。** 建 PR，关联 Issue，请另一人独立对照原题，检查假设、删去前提的后果、反例的穷尽性、Lean 声明和外部证书。能复现的命令列明版本与结果；未复现的写明。若涉及撤回，将状态改为 withdrawn，用 impact 查下游。自动测试不代替数学判断。
-5. **合并。** 建议另一人批准、检查通过后再合并。这是团队约定，并未强制开启分支保护。若两人同时改动生成文件，先合并各自 JSON，重新生成 browse/，不要手工拼接 CSV。合并后确认线上入口、证据链接和贡献说明。发现问题优先公开更正，保留历史记录。
+1. **找题。** 扫描论文或直接从原文出发，记下版本、题号、量词、已知结果和后续文献。查看同源条目及现有 Issue，区分同一篇论文的不同问题。
+2. **研究。** 可在自己的分支上独立推进。想共享进度、避免撞题或征求建议时再开 Issue，简述问题、当前缺口和下一步。不要公开未获授权的草稿或私人通信。
+3. **核验。** 对照原题自查证明、反例的穷尽性、Lean 声明和外部证书。写清哪些步骤实际运行过、哪些仍是纸面论证。需要时再邀请复核。自动测试不代替数学判断。
+4. **入库。** 在 `data/records/<id>.json` 新增或更新一条记录。不同版本的 DOI 放进同一数组。保留原文许可，署名据实际贡献与作者同意确定；维护权限本身不代表论文署名。
+5. **更新。** 重建目录并运行检查。有写权限的维护者可独立更新，外部贡献请提交 PR。若生成文件冲突，先解决 JSON 再生成目录。撤回命题时将状态改为 withdrawn，用 impact 查下游并记录更正。
 
 ## First contribution
 
-Claim one precise question in Issues; have the other maintainer review the PR. Credit authorship by actual contribution and consent. Issue titles, review notes and code contributions are not automatic authorship. Put no confidential work on a public branch.
+Work independently or collaborate as needed. Issues are useful for sharing leads, not a prerequisite. Self-check the exact claim and evidence before publishing; a second opinion is optional. Maintainers can publish directly. External contributors can open a PR. Authorship follows actual contributions and consent, not repository access. Keep private drafts out of public branches.
 
 Use [a simple record](data/records/robbins-rank-dyadic-decision-series.json) as a field reference, **not** as proof evidence for another project. Start with empty claims if no dependencies have been checked. For an existing project, edit its record rather than creating a reprint. The repository field must refer to a public GitHub project you have permission to index.
 

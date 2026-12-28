@@ -1,4 +1,4 @@
-Related issue / 对应任务:
+Related issue, if any / 相关讨论（可选）:
 
 **Contribution and credit / 贡献及署名**:
 
@@ -6,7 +6,7 @@ Related issue / 对应任务:
 
 **Evidence / 证据**: immutable link, commands and exit statuses. Distinguish paper proof, Lean declarations, external certificates and computation.
 
-**Reviewer / 复核人**: check quantifiers, prior work, dependency edges and authorship independently.
+**Self-check / 自查**: state the quantifiers, closest prior work, dependency changes and credit. Additional review is optional.
 
 - [ ] No duplicate project, version or DOI; rights and author consent checked.
 - [ ] No private drafts, local paths, secrets or personal correspondence.

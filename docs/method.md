@@ -4,7 +4,7 @@
 
 ## Provenance
 
-The bilingual catalogue was migrated from [70978f4](https://github.com/zianyan233/research-papers/tree/70978f47561fc0c39b36e6f8e2eaa542cb641d49). [English](../ARCHIVE.md) and [Chinese](../ARCHIVE.zh-CN.md) snapshots preserve the original text, including historical section counts and examples that should not be treated as a fresh audit. The original headline DOI refers to the archive and is not assigned to a project. Repeated release and table entries were merged by repository; three records carry two version DOIs each. Separate progress links are indexed under [notes](notes.md).
+The bilingual catalogue was migrated from [70978f4](https://github.com/zianyan233/proof-atlas/tree/70978f47561fc0c39b36e6f8e2eaa542cb641d49). [English](../ARCHIVE.md) and [Chinese](../ARCHIVE.zh-CN.md) snapshots preserve the original text, including historical section counts and examples that should not be treated as a fresh audit. The original headline DOI refers to the archive and is not assigned to a project. Repeated release and table entries were merged by repository; three records carry two version DOIs each. Separate progress links are indexed under [notes](notes.md).
 
 Initial census: 178 public repositories; 171 primary PDF paths, 176 trees containing Lean source (excluding lakefile.lean), and 125 verification descriptions from paper.json. These are inventories, **not** 176 complete formalizations. The PDF points to the observed repository revision; a DOI might refer to an earlier version. Project scopes are reported claims, not peer review, guarantees of correctness, or guarantees of originality. Original sources identify questions, not acceptance of the follow-up work at those venues.
 

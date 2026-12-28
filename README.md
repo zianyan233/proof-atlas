@@ -1,6 +1,6 @@
 # Proof Atlas
 
-**[Browse by topic](browse/README.md) · [Searchable CSV](browse/catalog.csv) · [Proof dependencies](browse/claims.md) · [Work together](CONTRIBUTING.md) · [简体中文](README.zh-CN.md)**
+**[Browse by topic](browse/README.md) · [Searchable CSV](browse/catalog.csv) · [Proof dependencies](browse/claims.md) · [Contribute](CONTRIBUTING.md) · [简体中文](README.zh-CN.md)**
 
 A bilingual catalogue of AI-assisted mathematics and theoretical computer science, with open-source tools for tracing how a changed Lean declaration affects other claims. Maintained by [Yuanhongde Wang](https://orcid.org/0009-0002-0915-1481) and contributors. [Personal site](https://wangyuanhongde.com) · [Archive DOI](https://doi.org/10.5281/zenodo.24940197)
 
@@ -10,10 +10,11 @@ A bilingual catalogue of AI-assisted mathematics and theoretical computer scienc
 
 | I want to… | Where to look |
 |:---|:---|
-| Find related work before claiming a problem | [Shared sources](browse/sources.md) · [Open research tasks](https://github.com/zianyan233/research-papers/issues) |
+| Scan papers for research leads | [Run Paper Scout](https://github.com/zianyan233/proof-atlas/actions/workflows/scout.yml) · [Guide](docs/scout.md) |
+| Find related work | [Shared sources](browse/sources.md) · [Open research tasks](https://github.com/zianyan233/proof-atlas/issues) |
 | Check exactly what a theorem assumes | [Three agents and nine chores](browse/claims.md#chores-efx-3agent) · [Local balance in Erdős #23](browse/claims.md#erdos23-local-balance) |
 | Review a Lean refactor | [LeanProofAudit integration](docs/audit.md) · [Robbins example](browse/claims.md#robbins-rank-dyadic-decision-series) |
-| Propose a new direction or report an error | [New issue](https://github.com/zianyan233/research-papers/issues/new/choose) · [Review protocol](CONTRIBUTING.md) |
+| Propose a new direction or report an error | [New issue](https://github.com/zianyan233/proof-atlas/issues/new/choose) · [Contribution guide](CONTRIBUTING.md) |
 
 ## Explore
 

@@ -1,6 +1,6 @@
 ---
-name: Research question · 选题认领
-about: Reserve an exact question, state its boundary and agree who reviews.
+name: Research question · 研究线索
+about: Share a question or invite input if useful.
 title: "[Research] "
 ---
 **Source / 出处** — stable URL, version, page, question number.
@@ -9,8 +9,8 @@ title: "[Research] "
 
 **Overlap / 查重** — closest known results, last search date, related Atlas IDs and open issues.
 
-**Owner / 负责人** — assign one person. **Second reader / 复核人** — ask the other.
+**Optional / 可选** — indicate work in progress or a particular question where input would help.
 
 **First decisive check / 首次检验** — a falsifiable lemma or proposed witness. What would force a pivot?
 
-**Progress / 交接** — update this issue with the latest public evidence, missing step and next action. Keep unpublished proofs private.
+**Progress / 进展** — update this issue with the latest public evidence, missing step and next action. Keep unpublished proofs private.

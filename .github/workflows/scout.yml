@@ -1,0 +1,29 @@
+name: Paper Scout
+on:
+  workflow_dispatch:
+    inputs:
+      papers:
+        description: "1–5 arXiv IDs, space-separated · 输入 arXiv 编号，以空格分隔"
+        required: true
+        type: string
+permissions:
+  contents: read
+  issues: read
+jobs:
+  scout:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check public issue history
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue list --state all --limit 300 --json number,title,body > "$RUNNER_TEMP/issues.json"
+      - name: Locate open-question markers
+        env:
+          PAPERS: ${{ inputs.papers }}
+        run: |
+          read -r -a ids <<< "$PAPERS"
+          python3 -B scout.py --issues "$RUNNER_TEMP/issues.json" -- "${ids[@]}" >> "$GITHUB_STEP_SUMMARY"

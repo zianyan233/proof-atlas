@@ -1,4 +1,4 @@
-# Proof Atlas · 数学研究协作库
+# Proof Atlas · 数学研究库
 
 **[分类浏览](browse/README.md) · [搜索总表](browse/catalog.csv) · [证明依赖图](browse/claims.md) · [共同维护](CONTRIBUTING.md) · [English](README.md)**
 
@@ -6,14 +6,15 @@
 
 首批整理 **177 个独立项目 + 1 个研究笔记合集**，分为 11 个方向。条目含 181 个 DOI（含不同版本），另有合集 DOI 1 个。项目数不等于已解决猜想数。[原始中文索引](ARCHIVE.zh-CN.md) 保留历史表述，核验范围以[说明](docs/method.md)和原始证据为准。
 
-## 我和伙伴从哪里开始？
+## 从哪里开始？
 
 | 要做的事 | 入口 |
 |:---|:---|
-| 选题、查重、认领 | [共同文献](browse/sources.md) · [正在研究的题](https://github.com/zianyan233/research-papers/issues) · [新建任务](https://github.com/zianyan233/research-papers/issues/new/choose) |
+| 扫描论文中的研究线索 | [运行论文扫描](https://github.com/zianyan233/proof-atlas/actions/workflows/scout.yml) · [使用方法](docs/scout.md) |
+| 选题与查重 | [共同文献](browse/sources.md) · [正在研究的题](https://github.com/zianyan233/proof-atlas/issues) · [新建任务](https://github.com/zianyan233/proof-atlas/issues/new/choose) |
 | 核对定理究竟证到了哪一步 | [三人九件 Chores EFX](browse/claims.md#chores-efx-3agent) · [Erdős #23 的局部平衡情形](browse/claims.md#erdos23-local-balance) |
 | 检查 Lean 声明改动影响哪些结果 | [审计工具接入](docs/audit.md) · [Robbins 实例](browse/claims.md#robbins-rank-dyadic-decision-series) |
-| 提交成果或纠错 | [两人协作流程](CONTRIBUTING.md) · [逐项目数据](data/records) |
+| 提交成果或纠错 | [研究与贡献指南](CONTRIBUTING.md) · [逐项目数据](data/records) |
 
 ## 研究方向
 
