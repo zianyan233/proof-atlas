@@ -1,0 +1,23 @@
+{
+  "id": "boyer-magic-squares-obstructions",
+  "topic": "structure",
+  "title": "Algebraic, Elliptic, and Lean 4 Obstructions for Five Boyer Magic-Square Enigmas",
+  "zh": "Algebraic, Elliptic, and Lean 4 Obstructions for Five Boyer Magic-Square Enigmas",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.25120755"
+  ],
+  "repository": "https://github.com/zianyan233/boyer-magic-squares-obstructions",
+  "pdf": null,
+  "lean_files": 5,
+  "scope": "Elliptic descent ruling out all associative 5×5 bimagic squares, commuting symmetric 6×6 cube pairings, pair factorizations, and 3×3 conic-fibre ratio bounds (all five general enigmas remain open).",
+  "scope_zh": "椭圆下降排除全部中心对称 5×5 双幻方、6×6 立方幻方对称配对、加乘幻方分解与 3×3 立方二次纤维比值界（五个原猜想仍开放）。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 222,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "e6fdb67b427b3de443ac717da67fb10951768aeb"
+}

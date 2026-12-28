@@ -1,0 +1,28 @@
+{
+  "id": "random-hall-paige-counting",
+  "topic": "structure",
+  "title": "Counting complete mappings between perturbed random subsets of a group",
+  "zh": "群的扰动随机子集之间的完全映射计数",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25264334"
+  ],
+  "repository": "https://github.com/zianyan233/random-hall-paige-counting",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Inventiones mathematicae 240 (2025) · Müyesser–Pokrovskiy, §7.2, Counting aspect, p. 862 (first sentence)](https://discovery.ucl.ac.uk/id/eprint/10205648/1/Pokrovskiy_s00222-025-01328-x.pdf#page=84). Proves a uniform logarithmic count for admissible perturbations, not numbered Conjecture 7.2. Lean checks finite implications; the probability estimates and asymptotic count are on paper.",
+  "scope_zh": "[Inventiones mathematicae 240 (2025) · Müyesser–Pokrovskiy, §7.2, Counting aspect, p. 862 (first sentence)](https://discovery.ucl.ac.uk/id/eprint/10205648/1/Pokrovskiy_s00222-025-01328-x.pdf#page=84). 对允许的扰动给出一致的对数计数渐近式，不是编号为 7.2 的猜想。Lean 核验有限推论，概率估计与渐近计数见正文。",
+  "verification": "Lean 4.33.1 checks the finite implications under explicit hypotheses, not the independent-centre construction, probability estimates or asymptotic count. All 10 axiom reports use standard axioms only; Python verifies finite examples and scales.",
+  "sources": [
+    {
+      "label": "Inventiones mathematicae 240 (2025) · Müyesser–Pokrovskiy, §7.2, Counting aspect, p. 862 (first sentence)",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10205648/1/Pokrovskiy_s00222-025-01328-x.pdf#page=84"
+    }
+  ],
+  "archive_line": 99,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "4dd3e69bccdaa530e134ff0cb313d5a697eba5e0"
+}

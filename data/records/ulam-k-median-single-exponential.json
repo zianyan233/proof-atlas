@@ -1,0 +1,23 @@
+{
+  "id": "ulam-k-median-single-exponential",
+  "topic": "structure",
+  "title": "Single-Exponential Algorithms for Ulam k-Median",
+  "zh": "Ulam k-Median 的单指数算法",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25135874"
+  ],
+  "repository": "https://github.com/zianyan233/ulam-k-median-single-exponential",
+  "pdf": "paper/main.pdf",
+  "lean_files": 9,
+  "scope": "An exact Ulam k-Median algorithm with running time 2^{O(d)}(1+k/d)^d times a polynomial in input length, plus a one-median subexponential obstruction under ETH. Median, not center.",
+  "scope_zh": "回答 ICALP 2026 第 19 篇 §5 的 Ulam k-Median 运行时间问题：联合参数单指数，单中心在 ETH 下不可次指数。不涉及 k-Center。",
+  "verification": "Nine Lean 4.33.1 modules and 70 standard-only probes verify the exact algorithmic core. Independent direct and Lake builds plus three exact Python checks passed. The ETH lower bound uses cited results and is not formalized.",
+  "sources": [],
+  "archive_line": 177,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "c7b22c0e4f4373f258d4e5670980dc24d2965526"
+}

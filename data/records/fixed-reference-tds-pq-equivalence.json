@@ -1,0 +1,28 @@
+{
+  "id": "fixed-reference-tds-pq-equivalence",
+  "topic": "learning",
+  "title": "PQ and TDS learning are equivalent for each fixed training distribution",
+  "zh": "每种固定训练分布下 PQ 学习与 TDS 学习的等价性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25265340"
+  ],
+  "repository": "https://github.com/zianyan233/fixed-reference-tds-pq-equivalence",
+  "pdf": "paper/main.pdf",
+  "lean_files": 9,
+  "scope": "[COLT 2026 · Klivans et al., Discussion, fixed-reference PQ/TDS, p. 4034 (PDF p. 13)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/patel26a/patel26a.pdf#page=13). Proves the TDS-to-PQ direction for fixed training laws in the realizable sample model. Lean checks population and counting lemmas; sampling and the polynomial-time reduction are on paper.",
+  "scope_zh": "[COLT 2026 · Klivans et al., Discussion, fixed-reference PQ/TDS, p. 4034 (PDF p. 13)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/patel26a/patel26a.pdf#page=13). 在可实现样本模型下，对固定训练分布证明从 TDS 到 PQ 的归约。Lean 核验总体量与计数引理，采样和多项式时间归约见正文。",
+  "verification": "Lean 4.33.1 checks 38 population and counting interfaces using a signed real expectation. The sampler construction, random-tape coupling, concentration, adaptive conditioning and polynomial-time reduction are proved in the paper.",
+  "sources": [
+    {
+      "label": "COLT 2026 · Klivans et al., Discussion, fixed-reference PQ/TDS, p. 4034 (PDF p. 13)",
+      "url": "https://raw.githubusercontent.com/mlresearch/v336/main/assets/patel26a/patel26a.pdf#page=13"
+    }
+  ],
+  "archive_line": 92,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "bc623ebcc2edc40c5626bc166f5dd0083140472a"
+}

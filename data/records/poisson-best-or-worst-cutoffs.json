@@ -1,0 +1,28 @@
+{
+  "id": "poisson-best-or-worst-cutoffs",
+  "topic": "online",
+  "title": "Exact cutoffs for the best-or-worst secretary problem with a Poisson horizon",
+  "zh": "Exact cutoffs for the best-or-worst secretary problem with a Poisson horizon",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707292"
+  ],
+  "repository": "https://github.com/zianyan233/poisson-best-or-worst-cutoffs",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean checks 28 cleared integer endpoint comparisons, the base comparison and growth inequality for the central term. Python checks small permutations, exact rational endpoints with tail bounds, shift and ratio samples, and all optimal cutoffs for integer means 2 through 60. The stopping argument, reduction to those inequalities, infinite sums, error bounds and asymptotics rely on the written proof. This is not full Lean verification.",
+  "sources": [
+    {
+      "label": "L. Bayon, P. Fortuny, J. Grau, A. M. Oller-Marcen and M. M. Ruiz, Journal of Combinatorial Optimization 38 (2019), Section 5, Conjecture 1, page 109, preprint page 20",
+      "url": "https://arxiv.org/pdf/1809.06390"
+    }
+  ],
+  "archive_line": 38,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "c4b71a28037da5d44b56a4e9c46130242d51e162"
+}

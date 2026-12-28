@@ -1,0 +1,23 @@
+{
+  "id": "identity-testing-functional-comparison",
+  "topic": "learning",
+  "title": "A direct comparison for instance-optimal identity testing",
+  "zh": "实例最优同一性检验的直接比较",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554464"
+  ],
+  "repository": "https://github.com/zianyan233/identity-testing-functional-comparison",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Direct two-way analytic comparison between Valiant–Valiant quasinorm and Blais–Canonne–Gur inverse $K$-functional (COLT 2024 Open Question 2), with Lean 4 + Mathlib proof and exact checks.",
+  "scope_zh": "Valiant–Valiant 拟范数与 Blais–Canonne–Gur 逆 $K$-泛函的双向直接解析比较（COLT 2024 开放问题 2），附 Lean 4 + Mathlib 证明与精确检验。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 81,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "6047ea778cc86564aebeb7999f14112202c10847"
+}

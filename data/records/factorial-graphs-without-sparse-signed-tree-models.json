@@ -1,0 +1,23 @@
+{
+  "id": "factorial-graphs-without-sparse-signed-tree-models",
+  "topic": "graphs",
+  "title": "A Hereditary Factorial Class Without Sparse Signed Tree Models",
+  "zh": "没有稀疏带符号树模型的遗传阶乘图类",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25136678"
+  ],
+  "repository": "https://github.com/zianyan233/factorial-graphs-without-sparse-signed-tree-models",
+  "pdf": "paper/main.pdf",
+  "lean_files": 11,
+  "scope": "A hereditary factorial class of bipartite incidence graphs does not admit sparse signed tree models. Every four-cycle-free graph with n vertices and m edges needs at least m−n signed transversal pairs. This answers ICALP 2026 article 40, Question 6.",
+  "scope_zh": "回答 ICALP 2026 第 40 篇问题 6：无四边形的图至少需要 m−n 个带符号横对；因此存在计数为阶乘级但不具有稀疏模型的遗传图类。",
+  "verification": "11 Lean 4.33.1 modules and 57 standard-only reports verify the signed-pair obstruction, labeled count and finite-field examples. Four exact scripts and an independent cold replay passed; the tree-to-support translation appears in the paper.",
+  "sources": [],
+  "archive_line": 183,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "88d005c3befcb483cb652515b9339694f538c123"
+}

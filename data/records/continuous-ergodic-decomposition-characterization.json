@@ -1,0 +1,23 @@
+{
+  "id": "continuous-ergodic-decomposition-characterization",
+  "topic": "analysis",
+  "title": "Continuous ergodic decompositions and a single test measure",
+  "zh": "连续遍历分解与单一测试测度",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554453"
+  ],
+  "repository": "https://github.com/zianyan233/continuous-ergodic-decomposition-characterization",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Characterization of topological dynamical systems admitting continuous ergodic decompositions (Kra–Moreira–Richter–Robertson, JAMS 2024 Question 8.5), with Lean 4 + Mathlib proof and exact checks.",
+  "scope_zh": "刻画允许连续遍历分解的拓扑动力系统（Kra–Moreira–Richter–Robertson，JAMS 2024 问题 8.5），附 Lean 4 + Mathlib 证明与精确检验。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 76,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "2f10cb4f055e55bea9736882d73d5f7782964820"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "even-paz-rat-degree-counterexample",
+  "topic": "division",
+  "title": "A three-agent counterexample to the Even–Paz RAT-degree conjecture",
+  "zh": "Even–Paz RAT 次数猜想的三人反例",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554457"
+  ],
+  "repository": "https://github.com/zianyan233/even-paz-rat-degree-counterexample",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Exact 3-agent counterexample refuting the Even–Paz RAT-degree conjecture (Hartman–Segal-Halevi–Tao, EC 2025, p. 1008), with Lean 4 + Mathlib proof and exact checks.",
+  "scope_zh": "精确三人反例反驳 Even–Paz RAT 次数猜想（Hartman–Segal-Halevi–Tao，EC 2025，p. 1008），附 Lean 4 + Mathlib 证明与精确检验。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 78,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "4fb34eb56365d10ce93250916482aac4e615b4b4"
+}

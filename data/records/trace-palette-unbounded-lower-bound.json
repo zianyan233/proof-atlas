@@ -1,0 +1,28 @@
+{
+  "id": "trace-palette-unbounded-lower-bound",
+  "topic": "learning",
+  "title": "Unbounded palettes for distinguishable trace colorings",
+  "zh": "可区分迹着色所需颜色数无上界",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25225552"
+  ],
+  "repository": "https://github.com/zianyan233/trace-palette-unbounded-lower-bound",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[COLT 2026 · Moses Charikar, Jon Kleinberg and Chirag Pabbaraju, §5, p. 13, second open problem](https://raw.githubusercontent.com/mlresearch/v336/main/assets/charikar26b/charikar26b.pdf#page=13). The palette size for distinguishable trace colorings is unbounded over finite alphabets, already for a finite star family. Lean checks qualitative unboundedness, not the ancillary quantitative estimates.",
+  "scope_zh": "[COLT 2026 · Moses Charikar, Jon Kleinberg and Chirag Pabbaraju, §5, p. 13, second open problem](https://raw.githubusercontent.com/mlresearch/v336/main/assets/charikar26b/charikar26b.pdf#page=13). 在有限字母表上，所需颜色数不存在统一有限上界，有限星型语言族已足以证明。Lean 核验定性无界，附加定量估计见论文。",
+  "verification": "Lean 4.33.1 establishes qualitative unboundedness and the beyond-three consequence; the quantitative estimates are paper proofs.",
+  "sources": [
+    {
+      "label": "COLT 2026 · Moses Charikar, Jon Kleinberg and Chirag Pabbaraju, §5, p. 13, second open problem",
+      "url": "https://raw.githubusercontent.com/mlresearch/v336/main/assets/charikar26b/charikar26b.pdf#page=13"
+    }
+  ],
+  "archive_line": 108,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "0e9af60386b979d2999128106dda8c1cf14dcf73"
+}

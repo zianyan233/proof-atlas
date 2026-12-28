@@ -1,0 +1,23 @@
+{
+  "id": "truthful-calibration-threshold",
+  "topic": "markets",
+  "title": "An Exact Sublinear-Exponent Characterization for Approximately Truthful Calibration Measures",
+  "zh": "An Exact Sublinear-Exponent Characterization for Approximately Truthful Calibration Measures",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.24934448"
+  ],
+  "repository": "https://github.com/zianyan233/truthful-calibration-threshold",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "Formalizes forecast transcripts, joint/product outcome laws, completeness, soundness, and approximate truthfulness, proving **Theorem 1** ($h(T)/T \\to 0$ iff dichotomy), **Theorem 2** (finite certificate), and **Corollary 3** (sharp coefficient $((1+q)^T-1)^{-1}$). Note: Lemma 4 and Theorem 5 remain outside `EndToEnd.lean`.",
+  "scope_zh": "从预测转录、联合/乘积分布、完备性、可靠性与近似诚实定义出发，端到端证明 **Theorem 1**（$h(T)/T \\to 0$ 充要二分）、**Theorem 2**（有限轮证书）与 **Corollary 3**（最优端点系数 $((1+q)^T-1)^{-1}$）。注：Lemma 4 与 Theorem 5 仍在 `EndToEnd.lean` 之外。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 197,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "eb8cc909c361800ce28c468bb97afc27aa2108e1"
+}

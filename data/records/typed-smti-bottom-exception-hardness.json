@@ -1,0 +1,23 @@
+{
+  "id": "typed-smti-bottom-exception-hardness",
+  "topic": "choice",
+  "title": "PDF",
+  "zh": "PDF",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25122947"
+  ],
+  "repository": "https://github.com/zianyan233/typed-smti-bottom-exception-hardness",
+  "pdf": "paper/main.pdf",
+  "lean_files": 10,
+  "scope": "Addresses the bottom-of-list branch of Dagstuhl 25342 §4.6. A verified reduction proves W[1]-hardness in the total number of types, even with women-only demotions. This is not a classification of other exception models.",
+  "scope_zh": "解决 Dagstuhl 25342 §4.6 的末位例外分支：即使只有女方可把至多一名原本可接受的对象降至末位，按两侧类型总数参数化仍是 W[1]-hard。未分类其他例外模型。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 156,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "1a64a6e55812724f24c6758a85fb447665fde9c9"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "weihrauch-index-set-separation",
+  "topic": "logic",
+  "title": "Graphs versus Indices of One-One Reductions",
+  "zh": "一一归约：给出函数图与给出程序索引的差异",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25124816",
+    "10.5281/zenodo.25122960"
+  ],
+  "repository": "https://github.com/zianyan233/weihrauch-index-set-separation",
+  "pdf": "paper/main.pdf",
+  "lean_files": 10,
+  "scope": "Resolves both questions of Dagstuhl 25131 §4.5, using computable characteristic graphs of productive functions: IndProd and IndRed are strongly Weihrauch equivalent, and IndRed is strictly below its index-output version under ordinary Weihrauch reducibility.",
+  "scope_zh": "回答 Dagstuhl 25131 §4.5 两问。在以生产函数的可计算特征图为输出的定义下，IndProd 和 IndRed 强 Weihrauch 等价；而 IndRed 在普通 Weihrauch 度下严格弱于输出程序索引的版本。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 157,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "2a949f28b392478ccc310e22d1d7b18ce263af98"
+}

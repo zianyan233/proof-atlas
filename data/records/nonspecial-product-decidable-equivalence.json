@@ -1,0 +1,28 @@
+{
+  "id": "nonspecial-product-decidable-equivalence",
+  "topic": "logic",
+  "title": "A non-special product rule with decidable equivalence",
+  "zh": "具有可判定等价性的非特殊乘积规则",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25222442"
+  ],
+  "repository": "https://github.com/zianyan233/nonspecial-product-decidable-equivalence",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[LICS 2026 · Clemente, §6, first non-special product challenge](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.29/LIPIcs.LICS.2026.29.pdf#page=20). A non-special product strictly extends rational-series expressiveness while retaining decidable automaton equivalence; the separate undecidability challenge is not claimed.",
+  "scope_zh": "[LICS 2026 · Clemente, §6, first non-special product challenge](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.29/LIPIcs.LICS.2026.29.pdf#page=20). 构造一个非特殊乘积规则，其有限级数严格包含有理级数，且自动机等价性可判定；不是相邻的不可判定性问题。",
+  "verification": "Lean 4.33.1 checks the algebraic semantics, the finite ideal certificate and the strict inclusion; the executable Gröbner procedure is not extracted from Lean.",
+  "sources": [
+    {
+      "label": "LICS 2026 · Lorenzo Clemente, §6, first non-special product challenge",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.29/LIPIcs.LICS.2026.29.pdf#page=20"
+    }
+  ],
+  "archive_line": 119,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "9793ae386b36ab8b166d3be13944b40ceb6db67d"
+}

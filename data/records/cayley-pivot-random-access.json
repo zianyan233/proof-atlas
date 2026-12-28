@@ -1,0 +1,28 @@
+{
+  "id": "cayley-pivot-random-access",
+  "topic": "graphs",
+  "title": "Random access to a cyclic pivot Gray code for labelled trees",
+  "zh": "带标签生成树的循环枢轴格雷码及其随机访问",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25142719"
+  ],
+  "repository": "https://github.com/zianyan233/cayley-pivot-random-access",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "Addresses the complete-graph indexing target in SICOMP 2024 §9: a cyclic pivot order with mutually inverse polynomial-time rank and unrank. Not the first pivot order, and not an index for GenG.",
+  "scope_zh": "回应 SICOMP 2024 §9 的完全图生成树索引目标：给出循环枢轴顺序及其同序多项式时间排名和反排名。不是第一个枢轴次序，也不为 GenG 的指定次序索引。",
+  "verification": "Lean 4.33.1 + Mathlib: combinatorics, inverse laws, cyclic pivots, and the binary suffix-interval property; 98 standard-only axiom reports. Independent exact Prüfer checks covered 18,247 small trees and 525 larger boundary and randomized queries.",
+  "sources": [
+    {
+      "label": "SICOMP 2024 · §9, final question",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/177074/7/WRAP-traversing-combinatorial-0-1-polytopes-optimization-Mutze-2023.pdf#page=32"
+    }
+  ],
+  "archive_line": 151,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "8e26ebadb2dc1f64986588360827c7b68cc30f59"
+}

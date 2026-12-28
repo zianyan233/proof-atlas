@@ -1,0 +1,28 @@
+{
+  "id": "global-sdd-inapproximability",
+  "topic": "learning",
+  "title": "Inapproximability of global sufficient decision datasets",
+  "zh": "全局充分决策数据集的不可近似性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25265319"
+  ],
+  "repository": "https://github.com/zianyan233/global-sdd-inapproximability",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[COLT 2026 · Ye, Amin and Özdağlar, §7, global SDD approximation, p. 6935 (PDF p. 12)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/ye26a/ye26a.pdf#page=12). Rules out polynomial-time d^(1−ε)-approximation for fixed 0 < ε < 1 unless P = NP. Lean checks the 3-CNF gap; the complexity and separate structural reductions are on paper.",
+  "scope_zh": "[COLT 2026 · Ye, Amin and Özdağlar, §7, global SDD approximation, p. 6935 (PDF p. 12)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/ye26a/ye26a.pdf#page=12). 除非 P = NP，否则对任意固定 0 < ε < 1，不存在多项式时间 d^(1−ε) 近似算法。Lean 核验 3-CNF 间隙，复杂度与特殊结构归约见正文。",
+  "verification": "Lean 4.33.1 checks the 3-CNF size gap for arbitrary real linear measurements and the constant-factor counting implication. The paper proves the bit and complexity bounds, nondegeneracy, total unimodularity, the separate cube-prior reduction and the threshold classification.",
+  "sources": [
+    {
+      "label": "COLT 2026 · Ye, Amin and Özdağlar, §7, global SDD approximation, p. 6935 (PDF p. 12)",
+      "url": "https://raw.githubusercontent.com/mlresearch/v336/main/assets/ye26a/ye26a.pdf#page=12"
+    }
+  ],
+  "archive_line": 93,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "c7e55e158eef85b09a4a05b3c6c5240445a18ad7"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "sortition-fair-greedy-distortion-separation",
+  "topic": "choice",
+  "title": "When Fair Greedy Capture Has Higher Distortion than Uniform Sortition",
+  "zh": "公平贪心捕获法的失真何时高于均匀抽签",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25265346"
+  ],
+  "repository": "https://github.com/zianyan233/sortition-fair-greedy-distortion-separation",
+  "pdf": "paper/main.pdf",
+  "lean_files": 3,
+  "scope": "[ICML 2024 · Ioannis Caragiannis, Evi Micha and Jannik Peters, §8, p. 9, ex-ante comparison](https://raw.githubusercontent.com/mlresearch/v235/main/assets/caragiannis24a/caragiannis24a.pdf#page=9). Separates the methods for 6 agents, 3 seats and 9 alternatives. Lean checks the witness and a uniform bound of 1919/960; the sharper 126/65 is proved on paper.",
+  "scope_zh": "[ICML 2024 · Ioannis Caragiannis, Evi Micha and Jannik Peters, §8, p. 9, ex-ante comparison](https://raw.githubusercontent.com/mlresearch/v235/main/assets/caragiannis24a/caragiannis24a.pdf#page=9). 用 6 人、3 席、9 选项的实例分离两种方法。Lean 核验见证与均匀抽签上界 1919/960；更强的 126/65 见正文。",
+  "verification": "Lean 4.33.1 checks the 6/3/9 witness, all eligible panels and a separating uniform ceiling of 1919/960. The sharper 126/65 and general thresholds are proved on paper.",
+  "sources": [
+    {
+      "label": "ICML 2024 · Ioannis Caragiannis, Evi Micha and Jannik Peters, §8, p. 9, ex-ante comparison",
+      "url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/caragiannis24a/caragiannis24a.pdf#page=9"
+    }
+  ],
+  "archive_line": 90,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "98c7aecf4cdcf0eea27af62e4efe3830922059d5"
+}

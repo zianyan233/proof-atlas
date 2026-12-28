@@ -1,0 +1,23 @@
+{
+  "id": "sidestep-hamiltonian-linear-radius",
+  "topic": "graphs",
+  "title": "Linear-Radius NP-Hardness for Sidestep Hamiltonian Cycle under Edge Edits (Dagstuhl 25041 §4.1 / ESA 2026)",
+  "zh": "Linear-Radius NP-Hardness for Sidestep Hamiltonian Cycle under Edge Edits（Dagstuhl 25041 §4.1 / ESA 2026）",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.25120739"
+  ],
+  "repository": "https://github.com/zianyan233/sidestep-hamiltonian-linear-radius",
+  "pdf": "paper/main.pdf",
+  "lean_files": 4,
+  "scope": "Proves NP-hardness at a linear radius, settling the asymptotic scale alongside the known linear algorithmic bound. **The exact tractability threshold remains open.** Lean checks the core graph-reduction and rounding lemmas, not the end-to-end NP-hardness argument.",
+  "scope_zh": "证明线性半径上的 NP-hardness，结合已知线性算法界确定渐近量级。**最小可解半径的精确常数仍未确定。** Lean 验证归约核心图论引理与取整，不是 NP-hardness 的端到端形式化。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 205,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "c6c0c8c825518534eb4cbafb1bdf1f140a2ae64f"
+}

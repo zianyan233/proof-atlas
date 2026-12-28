@@ -1,0 +1,28 @@
+{
+  "id": "wronski-plucker-inequalities",
+  "topic": "structure",
+  "title": "Quadratic Plücker inequalities for the Wronski map",
+  "zh": "Wronski 映射的二次 Plücker 不等式",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25236224"
+  ],
+  "repository": "https://github.com/zianyan233/wronski-plucker-inequalities",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[JAMS Early View · Karp–Purbhoo, §5.6, Problem 5.28 (authors’ v2, p. 69)](https://arxiv.org/pdf/2309.04645v2#page=69). Answers Problem 5.28, not 5.26. Lean checks scalar and coordinate lemmas; the representation, PSD and Toeplitz arguments are in the paper.",
+  "scope_zh": "[JAMS Early View · Karp–Purbhoo, §5.6, Problem 5.28 (authors’ v2, p. 69)](https://arxiv.org/pdf/2309.04645v2#page=69). 解答问题 5.28，不涉及 5.26；Lean 核验标量和坐标引理，表示论、半正定和 Toeplitz 判据是纸面证明。",
+  "verification": "Lean 4.33.1 checks the nonzero scalar two-point criterion, its weighted coordinate pullback, and the conditional refined bound and converse. The proof of complex splitting is included. The Specht-module construction of the splitting data, the positive-semidefinite and Toeplitz criteria, and sharpness remain paper proofs. Five axiom reports use only standard axioms; exact checks include 4,007 rational planes.",
+  "sources": [
+    {
+      "label": "JAMS Early View · Karp–Purbhoo, §5.6, Problem 5.28 (authors’ v2, p. 69)",
+      "url": "https://arxiv.org/pdf/2309.04645v2#page=69"
+    }
+  ],
+  "archive_line": 102,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "b1ce721e0e4ea1a90940ed5e87579c1287b561e3"
+}

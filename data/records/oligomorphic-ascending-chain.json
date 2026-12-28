@@ -1,0 +1,28 @@
+{
+  "id": "oligomorphic-ascending-chain",
+  "topic": "logic",
+  "title": "An oligomorphic permutation module with an infinite ascending chain",
+  "zh": "具有无限严格升链的寡轨置换模",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25706611"
+  ],
+  "repository": "https://github.com/zianyan233/oligomorphic-ascending-chain",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[LICS 2026 · Yang, Bojańczyk and Klin, §9, first question (p. 82:25)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25). A transitive oligomorphic structure has a strict infinite invariant ascending chain in degree one over the binary field. Lean checks local length, kernel-test and chain lemmas; the countable limit and oligomorphy are paper proofs.",
+  "scope_zh": "[LICS 2026 · 第 9 节第一问（第 82:25 页）](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25). 在二元域上，原子单轨、幂次为一的自由置换模即有无限严格不变升链。Lean 核验长度、核判定和升链的局部引理；可数极限与寡轨性为纸面证明。",
+  "verification": "Lean checks the short-kernel argument, length stabilization, invariance of finite-list zero tests and conditional chain implications. The limit, oligomorphy and realization of the witnesses are paper arguments. Python checks finite amalgams and Hamming examples.",
+  "sources": [
+    {
+      "label": "LICS 2026 · Yang, Bojańczyk and Klin, §9, first question (p. 82:25)",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25"
+    }
+  ],
+  "archive_line": 71,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "6194e299a6b78133f7c8abe37d347a389ddc261c"
+}

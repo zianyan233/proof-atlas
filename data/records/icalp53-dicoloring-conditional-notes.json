@@ -1,0 +1,28 @@
+{
+  "id": "icalp53-dicoloring-conditional-notes",
+  "topic": "graphs",
+  "title": "Conditional dicoloring approaches",
+  "zh": "有向图染色的条件性方法",
+  "evidence": "note",
+  "doi": [
+    "10.5281/zenodo.25150068"
+  ],
+  "repository": "https://github.com/zianyan233/icalp53-dicoloring-conditional-notes",
+  "pdf": "paper/main.pdf",
+  "lean_files": 0,
+  "scope": "**Unsolved research note** on the separate [ICALP 2026 article 53, §4 vertex-exponent question](https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/LIPIcs.ICALP.2026.53/LIPIcs.ICALP.2026.53.pdf#page=19). Conditional rank/block recovery and tested barriers; no unrestricted improvement.",
+  "scope_zh": "**未解研究笔记**：[ICALP 2026 第 53 篇 §4 的顶点数指数问题](https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/LIPIcs.ICALP.2026.53/LIPIcs.ICALP.2026.53.pdf#page=19)。列出低秩或分块条件结论及方法障碍，没有无条件改进。",
+  "verification": "Lean 4.33.1 conditional cores and exact Python checks. Not an end-to-end implementation or full solution.",
+  "sources": [
+    {
+      "label": "ICALP 2026, article 53, Section 4 · unnumbered vertex-exponent question",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/LIPIcs.ICALP.2026.53/LIPIcs.ICALP.2026.53.pdf#page=19"
+    }
+  ],
+  "archive_line": 142,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "d9dce61ad58c0623a6a3cf34128e504f5350e616"
+}

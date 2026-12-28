@@ -1,0 +1,23 @@
+{
+  "id": "odd-cycle-ramsey-multiplicity",
+  "topic": "graphs",
+  "title": "Linear-Surplus Ramsey Multiplicity and Exact Stability for Odd Cycles",
+  "zh": "Linear-Surplus Ramsey Multiplicity and Exact Stability for Odd Cycles",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.24940191"
+  ],
+  "repository": "https://github.com/zianyan233/odd-cycle-ramsey-multiplicity",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Selected algebraic or finite checks only. The general argument is on paper.",
+  "scope_zh": "局部代数引理或有限实例核验；一般论证依赖纸面证明。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 247,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "982e73e7bdd6c1805c628976c0251a6128fd23f7"
+}

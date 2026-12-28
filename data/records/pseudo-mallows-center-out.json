@@ -1,0 +1,23 @@
+{
+  "id": "pseudo-mallows-center-out",
+  "topic": "learning",
+  "title": "Center-out Orders for Footrule Pseudo-Mallows",
+  "zh": "Pseudo-Mallows 的中心向外排序",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25129001"
+  ],
+  "repository": "https://github.com/zianyan233/pseudo-mallows-center-out",
+  "pdf": "paper/center-out.pdf",
+  "lean_files": 25,
+  "scope": "ICML 2026 §2.2. Every center-out order has vanishing asymptotic joint reverse KL and ELBO regret; for weak signal all non-center-out orders fail. No finite-sample optimum claim.",
+  "scope_zh": "ICML 2026 §2.2。中心向外排序的联合反向 KL 与 ELBO 遗憾渐近为零；弱信号下非中心向外的排序不满足该性质。不声称有限样本最优。",
+  "verification": "Independent clean Lean 4.33.1 rebuild of 24 modules, 164 theorem probes with only standard axioms, and independent exact Python checks.",
+  "sources": [],
+  "archive_line": 186,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "4923a84e0a0cfd6be4ccb3e0a258700275425f91"
+}

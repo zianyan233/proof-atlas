@@ -1,0 +1,23 @@
+{
+  "id": "three-visits-distinct-deadlines",
+  "topic": "online",
+  "title": "Three Visits with Distinct Deadlines Are Strongly NP-Complete",
+  "zh": "互异截止期下的三次访问强 NP 完全",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25132530"
+  ],
+  "repository": "https://github.com/zianyan233/three-visits-distinct-deadlines",
+  "pdf": "paper/main.pdf",
+  "lean_files": 7,
+  "scope": "Proves ICALP 2026 Conjecture 62: strong NP-completeness with distinct deadlines and three visits per job. This is finite, not infinite, pinwheel scheduling.",
+  "scope_zh": "证明 ICALP 2026 猜想 62：截止期互异、每项任务恰好访问三次时，有限调度判定为强 NP 完全。不涉及无限版。",
+  "verification": "Seven Lean 4.33.1 modules formalize the balanced matching reduction, its output bounds, and both correctness directions. The source hardness theorem and membership in NP are justified in the manuscript. An independent exact checker replays the finite tests.",
+  "sources": [],
+  "archive_line": 163,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "0be55d9cec1e7b9ed20f0199a97276ad8ed8ed57"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "noncentroid-core-auditing",
+  "topic": "choice",
+  "title": "Two orders for auditing the core in non-centroid clustering",
+  "zh": "非质心聚类的两种顺序核心审计法",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25151803"
+  ],
+  "repository": "https://github.com/zianyan233/noncentroid-core-auditing",
+  "pdf": "paper/main.pdf",
+  "lean_files": 4,
+  "scope": "Answers [Caragiannis–Micha–Shah, NeurIPS 2024, Open Question 5](https://proceedings.neurips.cc/paper_files/paper/2024/file/220cbc7435d6a56205c87d73d15d9eda-Paper-Conference.pdf#page=9): for a given partition in a metric space, audits the best core factor within 3 for mean loss and 2 for maximum loss; not a construction of the partition.",
+  "scope_zh": "解答 [Caragiannis–Micha–Shah，NeurIPS 2024 开放问题 5](https://proceedings.neurips.cc/paper_files/paper/2024/file/220cbc7435d6a56205c87d73d15d9eda-Paper-Conference.pdf#page=9)：给定划分，度量损失下分别以 3 倍、2 倍近似审计平均和最大损失的核心参数，不构造初始划分。",
+  "verification": "Lean 4 checks the mathematical scan for given metric partitions. The executable heap and running-time analysis are separate. This work does not construct a partition.",
+  "sources": [
+    {
+      "label": "Caragiannis–Micha–Shah, NeurIPS 2024, Open Question 5 (p. 9)",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/220cbc7435d6a56205c87d73d15d9eda-Paper-Conference.pdf#page=9"
+    }
+  ],
+  "archive_line": 139,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "b7a11c56a620c89e587f65522408e3ba9532b864"
+}

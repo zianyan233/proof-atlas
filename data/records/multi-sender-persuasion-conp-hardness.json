@@ -1,0 +1,28 @@
+{
+  "id": "multi-sender-persuasion-conp-hardness",
+  "topic": "markets",
+  "title": "Verifying Nash equilibrium in multi-sender persuasion",
+  "zh": "多发送者说服中的纳什均衡验证",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25226399"
+  ],
+  "repository": "https://github.com/zianyan233/multi-sender-persuasion-conp-hardness",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[ICML 2024 · Hossain et al., §3.1, p. 5, equilibrium verification conjecture](https://raw.githubusercontent.com/mlresearch/v235/main/assets/hossain24c/hossain24c.pdf#page=5). Verifying a given profile is coNP-hard even for two senders and three actions; with fixed priority tie-breaking it is coNP-complete. Lean checks the exact-one reduction for a pure best-action selector.",
+  "scope_zh": "[ICML 2024 · Hossain et al., §3.1, p. 5, equilibrium verification conjecture](https://raw.githubusercontent.com/mlresearch/v235/main/assets/hossain24c/hossain24c.pdf#page=5). 即使只有两个发送者、三个行动，验证给定策略组仍是 coNP-hard；固定优先级处理平局时达到 coNP-complete。Lean 核验核心归约。",
+  "verification": "Lean 4.33.1 checks the exact-one reduction and Nash equivalence over real policies for a pure best-action selector. Complexity, mixed ties, local deviations, the alternative construction and membership are proved on paper. Sixteen axiom reports use only standard axioms.",
+  "sources": [
+    {
+      "label": "ICML 2024 · Hossain et al., §3.1, p. 5, equilibrium verification conjecture",
+      "url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/hossain24c/hossain24c.pdf#page=5"
+    }
+  ],
+  "archive_line": 105,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "5f49a2bb676937fd74b3bc76fb7e19a7891c1b66"
+}

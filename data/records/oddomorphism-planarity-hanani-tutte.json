@@ -1,0 +1,28 @@
+{
+  "id": "oddomorphism-planarity-hanani-tutte",
+  "topic": "graphs",
+  "title": "Why weak oddomorphisms preserve planarity: A proof by transporting crossing parities",
+  "zh": "弱奇同态为何保持平面性：交叉奇偶性的传递",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554562"
+  ],
+  "repository": "https://github.com/zianyan233/oddomorphism-planarity-hanani-tutte",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[LICS 2026 · Neuen and Seppelt, §7, p. 75:24, request for a graph-theoretic proof of Lemma 2.7(a)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.75/LIPIcs.LICS.2026.75.pdf#page=24). Gives a graph-theoretic proof of Lemma 2.7(a), not the one-vortex claim. Lean checks the finite transfer; the planarity criterion is cited.",
+  "scope_zh": "[LICS 2026 · Neuen and Seppelt, §7, p. 75:24, request for a graph-theoretic proof of Lemma 2.7(a)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.75/LIPIcs.LICS.2026.75.pdf#page=24). 给出引理 2.7(a) 的图论证明，不处理单漩涡问题。Lean 核验有限传递步骤，平面性判据引用已有定理。",
+  "verification": "Lean 4.33.1 checks the finite crossing-switch transfer and restriction to a witness subgraph. Five axiom reports use only standard axioms. The equivalence of the switch equations with drawing planarity is a cited theorem, not re-formalized. The Python replay checks 288 systems and 36,576 lift pairs.",
+  "sources": [
+    {
+      "label": "LICS 2026 · Neuen and Seppelt, §7, p. 75:24, request for a graph-theoretic proof of Lemma 2.7(a)",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.75/LIPIcs.LICS.2026.75.pdf#page=24"
+    }
+  ],
+  "archive_line": 104,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "2127056d1fa33b3a889654aa4e338ffb4b98eb15"
+}

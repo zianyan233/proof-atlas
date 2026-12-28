@@ -1,0 +1,23 @@
+{
+  "id": "althofer-3npm1-collatz",
+  "topic": "arithmetic",
+  "title": "Structural Reductions and Drift Obstructions for Althöfer's $3n \\pm 1$ Game and Stochastic $\\pm$ Collatz",
+  "zh": "Structural Reductions and Drift Obstructions for Althöfer's $3n \\pm 1$ Game and Stochastic $\\pm$ Collatz",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.25120759"
+  ],
+  "repository": "https://github.com/zianyan233/althofer-3npm1-collatz",
+  "pdf": null,
+  "lean_files": 4,
+  "scope": "6,284 lines of zero-`sorry` Lean 4 (78 standard-axiom checks): 22-move contraction, 416/1,152 odd classes mod 2,304 excluded, and obstructions ruling out fixed-horizon/stopping-time power/log Foster–Lyapunov functions.",
+  "scope_zh": "6,284 行零 `sorry` Lean 4（78 条标准公理）：22 步收缩定理、排除模 2,304 下 416/1,152 奇数类，并排除全部定长/停时幂函数与对数 Foster–Lyapunov 函数。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 220,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "92a700c49f526cce079de9ab25729fe87b246720"
+}

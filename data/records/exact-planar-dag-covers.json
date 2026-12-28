@@ -1,0 +1,28 @@
+{
+  "id": "exact-planar-dag-covers",
+  "topic": "graphs",
+  "title": "Two Near-Linear DAGs Preserve Directed Planar Distances Exactly",
+  "zh": "两张近线性规模 DAG 精确保留有向平面距离",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25221979"
+  ],
+  "repository": "https://github.com/zianyan233/exact-planar-dag-covers",
+  "pdf": "paper/main.pdf",
+  "lean_files": 3,
+  "scope": "[ESA 2026 · Bhore et al., §7, item 4](https://drops.dagstuhl.de/storage/00lipics/lipics-vol388-esa2026/html/LIPIcs.ESA.2026.94/LIPIcs.ESA.2026.94.html#S7). Two Steiner DAGs have O(n log(2+n)) arcs and O(n) vertices in total for every positively weighted directed planar graph. Answers near-linear existence, not optimality; 38 Lean checks cover abstract routing and finite budgets.",
+  "scope_zh": "[ESA 2026 · Bhore et al., §7, item 4](https://drops.dagstuhl.de/storage/00lipics/lipics-vol388-esa2026/html/LIPIcs.ESA.2026.94/LIPIcs.ESA.2026.94.html#S7). 对任意正权有向平面图构造两张 Steiner DAG，总计 O(n log(2+n)) 条边和 O(n) 个顶点。回答近线性存在性，不确定最优边数；38 项 Lean 核查只覆盖抽象路由与有限计数。",
+  "verification": "Exact two-DAG planar upper bound. Lean 4.33.1 checks the abstract routing and finite budget lemmas. The cited planar separator theorem and application are in the paper.",
+  "sources": [
+    {
+      "label": "ESA 2026 · Bhore et al., §7, item 4",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol388-esa2026/html/LIPIcs.ESA.2026.94/LIPIcs.ESA.2026.94.html#S7"
+    }
+  ],
+  "archive_line": 121,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "a9722b62e9e359d056cd97eba51c039cbd2114e1"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "psl2-nielsen-noncongruence",
+  "topic": "structure",
+  "title": "Noncongruence of the Nielsen components of PSL₂",
+  "zh": "PSL₂ 的 Nielsen 分支非同余性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25146443"
+  ],
+  "repository": "https://github.com/zianyan233/psl2-nielsen-noncongruence",
+  "pdf": "paper/nielsen.pdf",
+  "lean_files": 12,
+  "scope": "Answers Chen’s Annals 2024 all-components question (§5.6, p. 422) for q≥4, modulo simultaneous inner conjugacy. The q=2,3 cases are congruence; absolute Nielsen classes are distinct.",
+  "scope_zh": "解答 Chen 在 Annals 2024 §5.6 第 422 页提出的所有分支问题：q≥4 的每个内共轭 Nielsen 分支都非同余；q=2,3 则同余。不涉及绝对 Nielsen 类。",
+  "verification": "12 Lean 4.33.1 modules and 19 standard-only probes; independent exact finite-field and projective group checks. The geometric interpretation is cited, not re-formalized.",
+  "sources": [
+    {
+      "label": "Annals of Mathematics 199 (2024) · Chen, §5.6, p. 422",
+      "url": "https://static1.squarespace.com/static/60d92f4398f4bb6a7b5a99c6/t/65dcfcb3b69a510efa7037dd/1708981427968/Chen%2B-%2BNonabelian%2Blevel%2Bstructures%2C%2BNielsen%2Bequivalence%2C%2Band%2BMarkoff%2Btriples.pdf#page=122"
+    }
+  ],
+  "archive_line": 143,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "7080da8781138ff95de1485a72cd53032072f5ee"
+}

@@ -1,0 +1,54 @@
+[Proof Atlas](../README.md) · [中文](../README.zh-CN.md) · [CSV](catalog.csv) · [Map](claims.md)
+
+# Shared readings · 共同文献
+
+Same source URL ignoring page fragments. This is not a proof dependency. 同一来源不代表互相证明。
+
+[Source](https://arxiv.org/html/2510.09128v2)
+
+- [graph-sandwich-csp-undecidable](../data/records/graph-sandwich-csp-undecidable.json)
+- [graph-sandwich-tractability](../data/records/graph-sandwich-tractability.json)
+
+[Source](https://arxiv.org/pdf/2206.05080v3)
+
+- [triply-exponential-cq-bases](../data/records/triply-exponential-cq-bases.json)
+- [unique-tree-cq-size](../data/records/unique-tree-cq-size.json)
+
+[Source](https://arxiv.org/pdf/2211.15847v3)
+
+- [greenfeld-tao-non-weakly-periodic-tiling](../data/records/greenfeld-tao-non-weakly-periodic-tiling.json)
+- [greenfeld-tao-recognizable-substitution](../data/records/greenfeld-tao-recognizable-substitution.json)
+
+[Source](https://arxiv.org/pdf/2309.04645v2)
+
+- [analytic-symmetric-group-kp](../data/records/analytic-symmetric-group-kp.json)
+- [supported-permutation-bijection](../data/records/supported-permutation-bijection.json)
+- [wronski-plucker-inequalities](../data/records/wronski-plucker-inequalities.json)
+
+[Source](https://arxiv.org/pdf/2408.07616v2)
+
+- [iid-prophet-quantile-gap-two-windows](../data/records/iid-prophet-quantile-gap-two-windows.json)
+- [static-prophet-unequal-budgets](../data/records/static-prophet-unequal-budgets.json)
+
+[Source](https://arxiv.org/pdf/2502.18805v3)
+
+- [binary-safe-manipulation-of-envy-cycle-elimination](../data/records/binary-safe-manipulation-of-envy-cycle-elimination.json)
+- [connected-cake-rat-degree-two](../data/records/connected-cake-rat-degree-two.json)
+- [consent-voting-participation-maximal-rat-degree](../data/records/consent-voting-participation-maximal-rat-degree.json)
+- [efone-proposal-verification-rat-degree](../data/records/efone-proposal-verification-rat-degree.json)
+- [exact-rat-degrees-condorcet-voting](../data/records/exact-rat-degrees-condorcet-voting.json)
+- [mnw-cake-rat-degree](../data/records/mnw-cake-rat-degree.json)
+- [mnw-positive-set-rat-degree](../data/records/mnw-positive-set-rat-degree.json)
+- [stable-matching-cycle-rat-bounds](../data/records/stable-matching-cycle-rat-bounds.json)
+- [volatile-priority-round-robin-rat-degree](../data/records/volatile-priority-round-robin-rat-degree.json)
+
+[Source](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf)
+
+- [oligomorphic-ascending-chain](../data/records/oligomorphic-ascending-chain.json)
+- [oligomorphic-infinite-descent](../data/records/oligomorphic-infinite-descent.json)
+
+[Source](https://par.nsf.gov/servlets/purl/10501685)
+
+- [amenable-infinite-ordered-products](../data/records/amenable-infinite-ordered-products.json)
+- [dihedral-two-order-sumset-counterexample](../data/records/dihedral-two-order-sumset-counterexample.json)
+- [one-sided-folner-product-sets](../data/records/one-sided-folner-product-sets.json)

@@ -1,0 +1,23 @@
+{
+  "id": "pandora-disappearing-boxes",
+  "topic": "online",
+  "title": "Refuting Conjecture 21 and Separating Policy Classes in Pandora's Box with Disappearing Boxes",
+  "zh": "Refuting Conjecture 21 and Separating Policy Classes in Pandora's Box with Disappearing Boxes",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.24934463"
+  ],
+  "repository": "https://github.com/zianyan233/pandora-disappearing-boxes",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Selected algebraic or finite checks only. The general argument is on paper.",
+  "scope_zh": "局部代数引理或有限实例核验；一般论证依赖纸面证明。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 244,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "52f3ea33ea11a8408cfca18c11bbaf693adb37f1"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "calibrated-pacing-selection",
+  "topic": "markets",
+  "title": "Calibrated Refinement Can Lower Revenue and Welfare at Every Pure Equilibrium",
+  "zh": "校准细化可使所有纯均衡的收入与福利下降",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25156454"
+  ],
+  "repository": "https://github.com/zianyan233/calibrated-pacing-selection",
+  "pdf": "paper/main.pdf",
+  "lean_files": 11,
+  "scope": "[Badanidiyuru, ICML 2026, Appendix C, question 5](https://raw.githubusercontent.com/mlresearch/v306/main/assets/badanidiyuru26a/badanidiyuru26a.pdf#page=18): An unbudgeted first-price MAX-CPA market with three advertisers and three users loses both revenue and welfare under calibrated refinement for every choice of pure equilibria. Also gives a sharp finite-K welfare floor. No universal equilibrium-existence claim.",
+  "scope_zh": "回答 [Badanidiyuru，ICML 2026，附录 C 第 5 问](https://raw.githubusercontent.com/mlresearch/v306/main/assets/badanidiyuru26a/badanidiyuru26a.pdf#page=18)的均衡选择部分：在三广告商、三用户的无预算一价 MAX-CPA 例子中，校准细化使任意纯均衡选择下的收入与福利均严格下降；另给出有限 K 的尖锐福利下界。不声称普遍存在纯均衡。",
+  "verification": "Lean 4.33.1 checks the explicit all-selection pure-equilibrium comparison against all real unilateral multipliers, and the general finite-K welfare lower bound. The paper proves the parameter families, minimality, sharpness and nonattainment.",
+  "sources": [
+    {
+      "label": "Badanidiyuru, ICML 2026, Appendix C, question 5 (p. 18)",
+      "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/badanidiyuru26a/badanidiyuru26a.pdf#page=18"
+    },
+    {
+      "label": "Source paper in PMLR",
+      "url": "https://proceedings.mlr.press/v306/badanidiyuru26a.html"
+    }
+  ],
+  "archive_line": 136,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "ec08983df6589fbd263622b894007d93d2a90e07"
+}

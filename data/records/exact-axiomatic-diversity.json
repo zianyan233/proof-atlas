@@ -1,0 +1,28 @@
+{
+  "id": "exact-axiomatic-diversity",
+  "topic": "learning",
+  "title": "Exact Polynomial-Time Diversity by Gated Deletion",
+  "zh": "以带阈值的删除递推精确计算多样性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25217034"
+  ],
+  "repository": "https://github.com/zianyan233/exact-axiomatic-diversity",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[ICML 2025 · Mironov–Prokhorenkova, §6, p. 8](https://arxiv.org/pdf/2410.14556#page=8). Satisfies all three axioms on the full stated domain; deterministic polynomial-time exact evaluation on explicitly encoded rational inputs. Lean checks 16 finite deletion and arithmetic declarations; not a numerical-stability claim.",
+  "scope_zh": "[ICML 2025 · Mironov–Prokhorenkova, §6, p. 8](https://arxiv.org/pdf/2410.14556#page=8). 在原文完整定义域满足三条公理；对显式有理数输入给出确定性多项式时间精确算法。Lean 核对 16 项有限删除与算术结论，不声称数值稳定。",
+  "verification": "Satisfies all three axioms on the full stated domain; deterministic polynomial-time exact evaluation on explicitly encoded rational inputs. Lean checks 16 finite deletion and arithmetic declarations; not a numerical-stability claim.",
+  "sources": [
+    {
+      "label": "ICML 2025 · Mironov–Prokhorenkova, §6, p. 8",
+      "url": "https://arxiv.org/pdf/2410.14556#page=8"
+    }
+  ],
+  "archive_line": 122,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "6d58473c06072ba1e4ba000dfc2d5df2da719e23"
+}

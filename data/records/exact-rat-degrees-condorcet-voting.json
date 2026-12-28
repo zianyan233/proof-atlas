@@ -1,0 +1,28 @@
+{
+  "id": "exact-rat-degrees-condorcet-voting",
+  "topic": "choice",
+  "title": "Exact RAT-Degrees of Nine Condorcet Voting Rules",
+  "zh": "Exact RAT-Degrees of Nine Condorcet Voting Rules",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707457"
+  ],
+  "repository": "https://github.com/zianyan233/exact-rat-degrees-condorcet-voting",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean proves the two-completion margin comparison under first-difference and residual matrix hypotheses, count identities and conditional safety implications. Python checks all smaller knowledge sizes for three candidates with two to seven voters and all witness completions there and for four candidates with two to five voters. Profile construction, the nine rule-specific arguments and the general tournament theorem rely on the paper proofs.",
+  "sources": [
+    {
+      "label": "Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, ACM EC 2025, extended version v3, Open Question 7.2, page 22",
+      "url": "https://arxiv.org/pdf/2502.18805v3"
+    }
+  ],
+  "archive_line": 26,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "7a7261c1230fa20928c132a22482cbb8e6e0c4ca"
+}

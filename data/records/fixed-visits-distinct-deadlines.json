@@ -1,0 +1,23 @@
+{
+  "id": "fixed-visits-distinct-deadlines",
+  "topic": "online",
+  "title": "Finite Pinwheel Scheduling with Distinct Deadlines and Four or More Visits",
+  "zh": "互异截止期下的固定四次及以上访问",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25132532"
+  ],
+  "repository": "https://github.com/zianyan233/fixed-visits-distinct-deadlines",
+  "pdf": "paper/main.pdf",
+  "lean_files": 17,
+  "scope": "Strong NP-completeness for every fixed k≥4 with distinct deadlines d and N/(2k)<d<12N/5. Does not address infinite scheduling.",
+  "scope_zh": "每个固定的 k≥4，截止期互异且 N/(2k)<d<12N/5 时，有限 k 次访问仍强 NP 完全。不涉及无限版。",
+  "verification": "17 Lean 4.33.1 modules and 44 standard-only probes verify the complete reduction and output bounds. The source hardness and complexity argument are given in the paper. Independent exact Python verification and cold replay passed.",
+  "sources": [],
+  "archive_line": 164,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "5278894dd105c6c5e1d2c97439a187346abc6b53"
+}

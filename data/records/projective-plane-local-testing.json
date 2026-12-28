@@ -1,0 +1,32 @@
+{
+  "id": "projective-plane-local-testing",
+  "topic": "learning",
+  "title": "Sublinear-query local testing on a projective-plane incidence graph",
+  "zh": "射影平面关联图的亚线性查询局部测试",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25200658"
+  ],
+  "repository": "https://github.com/zianyan233/projective-plane-local-testing",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "Answers [Annals of Mathematics Question 5.6, p. 548](https://math.huji.ac.il/~alexlub/PAPERS/Good%20Locally%20Testable%20Codes.pdf#page=38) in the printed sublinear-query model. All sufficiently large finite projective planes, O(n^(8/9)) queries, and soundness 1/2 against global relative Hamming distance. Lean checks finite cut and parity lemmas. Not Question 5.5 or constant-query testing.",
+  "scope_zh": "解答[《数学年刊》原论文第 548 页问题 5.6](https://math.huji.ac.il/~alexlub/PAPERS/Good%20Locally%20Testable%20Codes.pdf#page=38)：每个充分大阶数的有限射影平面，构造最坏 O(n^(8/9)) 查询、相对全局汉明距离保证为 1/2 的测试器。Lean 核对有限割不等式与奇偶测试核心，不涉及问题 5.5 或常数查询。",
+  "verification": "Lean 4.33.1 checks the integer cut inequalities and parity/normalized product-soundness lemmas; 14 named checks passed on fresh import. The existence proof for all sufficiently large orders is in the manuscript.",
+  "sources": [
+    {
+      "label": "Annals of Mathematics 203 (2026) · Question 5.6, printed p. 548",
+      "url": "https://math.huji.ac.il/~alexlub/PAPERS/Good%20Locally%20Testable%20Codes.pdf#page=38"
+    },
+    {
+      "label": "Annals of Mathematics · Source paper",
+      "url": "https://annals.math.princeton.edu/2026/203-2/p03"
+    }
+  ],
+  "archive_line": 133,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "5843f815572df54115b5937c4c3d1c4ce6184404"
+}

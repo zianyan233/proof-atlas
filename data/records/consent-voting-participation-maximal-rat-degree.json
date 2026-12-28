@@ -1,0 +1,28 @@
+{
+  "id": "consent-voting-participation-maximal-rat-degree",
+  "topic": "choice",
+  "title": "Participation and maximal RAT-degree in single-winner voting",
+  "zh": "Participation and maximal RAT-degree in single-winner voting",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707183"
+  ],
+  "repository": "https://github.com/zianyan233/consent-voting-participation-maximal-rat-degree",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean checks the chair incentive bound, veto implication, entry with an existing electorate, isolation of a ballot, conditional reversal of a gain and the threshold arithmetic. Python exhausts profiles for both rules with three candidates and two to six voters and for the chair rule with four candidates and two to four voters. It checks participation and tests deviations with one hidden ballot up to symmetry. Profile assembly, exact degree, anonymous rule and maximality for onto non-dictatorial rules rely on paper proofs.",
+  "sources": [
+    {
+      "label": "Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, ACM EC 2025, extended version arXiv 2502.18805v3, Open Question 7.1 on page 22",
+      "url": "https://arxiv.org/pdf/2502.18805v3"
+    }
+  ],
+  "archive_line": 48,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "a4e6b7a5de9b27211d36e7381d0a50e712cfb568"
+}

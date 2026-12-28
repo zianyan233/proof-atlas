@@ -1,0 +1,23 @@
+{
+  "id": "matroid-bamboo-linear-period",
+  "topic": "online",
+  "title": "Linear-Period Schedules for Matroid Bamboo Trimming",
+  "zh": "拟阵竹园调度的线性周期算法",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25135860"
+  ],
+  "repository": "https://github.com/zianyan233/matroid-bamboo-linear-period",
+  "pdf": "paper/main.pdf",
+  "lean_files": 21,
+  "scope": "A polynomial-time independence-oracle algorithm computes a legal period of at most 200n+1 and height strictly below two for promised rational matroid bamboo instances. This answers ICALP 2026 article 142, section 5, Open Problem 1.",
+  "scope_zh": "回答 ICALP 2026 第 142 篇 §5 第一问：任意拟阵在独立性 oracle 下可多项式时间构造周期不超过 200n+1、高度严格小于 2 的竹园调度。不主张前缀偏差小于 1。",
+  "verification": "21 Lean 4.33.1 modules and 103 standard-only probes verify the oracle construction and height estimate. Independent clean replay and three exact scripts passed; polynomial oracle complexity is justified in the manuscript.",
+  "sources": [],
+  "archive_line": 174,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "820712a5203d7afbabdab899f1cfd07ecb66b955"
+}

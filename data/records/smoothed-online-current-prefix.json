@@ -1,0 +1,28 @@
+{
+  "id": "smoothed-online-current-prefix",
+  "topic": "learning",
+  "title": "Batch learnability separates the current and prefix protocols in smoothed online classification",
+  "zh": "Batch learnability separates the current and prefix protocols in smoothed online classification",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25215998"
+  ],
+  "repository": "https://github.com/zianyan233/smoothed-online-current-prefix",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[NeurIPS 2024 · Raman–Subedi–Tewari, §2.1, pp. 3–4](https://proceedings.neurips.cc/paper_files/paper/2024/file/7ddf0b49a46f57b8d7835e942c45f7fe-Paper-Conference.pdf#page=3). Sublinear regret for jointly measurable current-only labeling; a realizable prefix-label counterexample has expected regret at least T/2. Seven Lean checks cover two finite lemmas.",
+  "scope_zh": "[NeurIPS 2024 · Raman–Subedi–Tewari, §2.1, pp. 3–4](https://proceedings.neurips.cc/paper_files/paper/2024/file/7ddf0b49a46f57b8d7835e942c45f7fe-Paper-Conference.pdf#page=3). 在明确的可测性条件下证明当前输入标注的次线性遗憾；前缀标注的可实现反例给出 T/2 下界。七项 Lean 检查覆盖两组有限引理。",
+  "verification": "Sublinear regret for jointly measurable current-only labeling; a realizable prefix-label counterexample has expected regret at least T/2. Seven Lean checks cover two finite lemmas.",
+  "sources": [
+    {
+      "label": "NeurIPS 2024 · Raman–Subedi–Tewari, §2.1, pp. 3–4",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/7ddf0b49a46f57b8d7835e942c45f7fe-Paper-Conference.pdf#page=3"
+    }
+  ],
+  "archive_line": 126,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "ec06f49d6b153fe87a1ca6e0e287f0aaeda8e3ec"
+}

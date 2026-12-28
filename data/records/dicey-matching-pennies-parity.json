@@ -1,0 +1,23 @@
+{
+  "id": "dicey-matching-pennies-parity",
+  "topic": "markets",
+  "title": "Pairwise Shared Randomness in Matching Pennies",
+  "zh": "配对共享随机性的猜硬币博弈",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25133650"
+  ],
+  "repository": "https://github.com/zianyan233/dicey-matching-pennies-parity",
+  "pdf": "paper/main.pdf",
+  "lean_files": 16,
+  "scope": "Proves the even-size formula of LICS 2026 Conjecture 36; an exact five-player counterexample defeats the proposed value for every odd size at least five. The new odd optima are not determined.",
+  "scope_zh": "证明 LICS 2026 猜想 36 的偶数公式；一个精确五人反例否定所有至少五人的奇数公式。并未确定新的奇数最优值。",
+  "verification": "16 Lean 4.33.1 modules with 50 standard-only axiom probes. Independently verified exact probability enumeration and warning-strict cold replay.",
+  "sources": [],
+  "archive_line": 166,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "c6ae78b21e66383692b18135e5a29300ac6424d6"
+}

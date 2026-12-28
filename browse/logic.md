@@ -1,0 +1,305 @@
+[Proof Atlas](../README.md) · [中文](../README.zh-CN.md) · [CSV](catalog.csv) · [Map](claims.md) · [Topics](README.md)
+
+# Logic, languages & computability · 逻辑、形式语言与可计算性
+
+20 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+
+## A Doubly Exponential Cut-off for Random Population Control
+
+随机种群控制的双指数临界规模
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/random-population-cutoff) · [Record](../data/records/random-population-cutoff.json) · [PDF](https://github.com/zianyan233/random-population-cutoff/blob/47c0990548c66d316ad8c00fadc716865d5ec269/paper/main.pdf) · [Tree · 34 Lean](https://github.com/zianyan233/random-population-cutoff/tree/47c0990548c66d316ad8c00fadc716865d5ec269) · [10.5281/zenodo.25134899](https://doi.org/10.5281/zenodo.25134899)
+
+Yuanhongde Wang
+
+Answers the cutoff question in ICALP 2026 article 180 §8: the least losing population, if finite, is at most doubly exponential in the state count. The lower bound matches the tower height, not the inner exponent.
+
+回答 ICALP 2026 第 180 篇 §8：若存在首次失败规模，其大小至多是状态数的双指数。上下界匹配指数塔高度，不是内层最优指数。
+
+**Reported checks** · 34 Lean 4.33.1 modules and 91 standard-only probes check the quantitative upper argument under explicitly stated finite-MDP and published fair-flow interfaces; the paper justifies those interfaces and the lower construction. Independently cold replayed and five exact scripts passed.
+
+## A finitely bounded CSP without a connected monotone extensional SNP definition
+
+原签名下不能以连通单调外延 SNP 定义的有限有界 CSP
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/extensional-snp-connected-counterexample) · [Record](../data/records/extensional-snp-connected-counterexample.json) · [PDF](https://github.com/zianyan233/extensional-snp-connected-counterexample/blob/b95c61abbe0c744359dd14d3bf2b1ab6afe44251/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/extensional-snp-connected-counterexample/tree/b95c61abbe0c744359dd14d3bf2b1ab6afe44251) · [10.5281/zenodo.25263658](https://doi.org/10.5281/zenodo.25263658)
+
+Yuanhongde Wang
+
+[LICS 2026 · Bodirsky and Guzmán-Pro, §8, open problem 5, p. 20:24](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.20/LIPIcs.LICS.2026.20.pdf#page=24). Answers Problem 5 negatively on the original signature. Lean checks the template, finite induced bounds and equality-free normal form; the syntax translation is on paper.
+
+[LICS 2026 · Bodirsky and Guzmán-Pro, §8, open problem 5, p. 20:24](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.20/LIPIcs.LICS.2026.20.pdf#page=24). 在原签名下否定问题 5。Lean 核验模板、有限诱导禁形界与无等号正规形的不可定义性，语法转换由正文证明。
+
+**Reported checks** · Lean 4.33.1 checks template validity, its finite age and induced bounds, and nondefinability in the equality-free connected extensional normal form. The paper gives the countability argument and the translation from the published syntax.
+
+[Source · LICS 2026 · Bodirsky and Guzmán-Pro, §8, open problem 5, p. 20:24](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.20/LIPIcs.LICS.2026.20.pdf#page=24)
+
+## A non-special product rule with decidable equivalence
+
+具有可判定等价性的非特殊乘积规则
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/nonspecial-product-decidable-equivalence) · [Record](../data/records/nonspecial-product-decidable-equivalence.json) · [PDF](https://github.com/zianyan233/nonspecial-product-decidable-equivalence/blob/9793ae386b36ab8b166d3be13944b40ceb6db67d/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/nonspecial-product-decidable-equivalence/tree/9793ae386b36ab8b166d3be13944b40ceb6db67d) · [10.5281/zenodo.25222442](https://doi.org/10.5281/zenodo.25222442)
+
+Yuanhongde Wang
+
+[LICS 2026 · Clemente, §6, first non-special product challenge](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.29/LIPIcs.LICS.2026.29.pdf#page=20). A non-special product strictly extends rational-series expressiveness while retaining decidable automaton equivalence; the separate undecidability challenge is not claimed.
+
+[LICS 2026 · Clemente, §6, first non-special product challenge](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.29/LIPIcs.LICS.2026.29.pdf#page=20). 构造一个非特殊乘积规则，其有限级数严格包含有理级数，且自动机等价性可判定；不是相邻的不可判定性问题。
+
+**Reported checks** · Lean 4.33.1 checks the algebraic semantics, the finite ideal certificate and the strict inclusion; the executable Gröbner procedure is not extracted from Lean.
+
+[Source · LICS 2026 · Lorenzo Clemente, §6, first non-special product challenge](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.29/LIPIcs.LICS.2026.29.pdf#page=20)
+
+## A self-uniformising cofinal selector on countable ordinals
+
+可自我一致化的可数序数共终选择器
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/self-uniformising-cofinal-selector) · [Record](../data/records/self-uniformising-cofinal-selector.json) · [PDF](https://github.com/zianyan233/self-uniformising-cofinal-selector/blob/ced341ba1e3ba4a878e603eb35c66f3f63832aac/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/self-uniformising-cofinal-selector/tree/ced341ba1e3ba4a878e603eb35c66f3f63832aac) · [10.5281/zenodo.25225346](https://doi.org/10.5281/zenodo.25225346)
+
+Yuanhongde Wang
+
+[LICS 2026 · Colcombet–Rabinovich, §6, Open Question 2 (p. 30:20)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/html/LIPIcs.LICS.2026.30/LIPIcs.LICS.2026.30.html#Thmopenquestion2). One cofinal selector makes its own monadic second-order expansion uniformising on countable ordinals, answering the existence question only. Lean checks the coding and least-witness core.
+
+[LICS 2026 · Colcombet–Rabinovich, §6, Open Question 2 (p. 30:20)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/html/LIPIcs.LICS.2026.30/LIPIcs.LICS.2026.30.html#Thmopenquestion2). 给出一个使其自身单子二阶扩展具有一致化性质的共终选择器；只回答存在性，不涉及判定问题。Lean 核验编码与最小见证引理。
+
+**Reported checks** · Lean 4.33.1 checks cofinal sequences, coding and decoding, and least-witness selection; seven axiom queries report only standard axioms. The MSO syntax and ordinal interpretation are proved on paper. Exact Python fixtures check the coding and comparison rules.
+
+[Source · LICS 2026 · Colcombet–Rabinovich, §6, Open Question 2 (p. 30:20)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/html/LIPIcs.LICS.2026.30/LIPIcs.LICS.2026.30.html#Thmopenquestion2)
+
+## A Unary Probabilistic Language with No Finite Syntactic Presentation
+
+一元概率语言无有限句法表示
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation) · [Record](../data/records/unary-pfa-no-finite-syntactic-presentation.json) · [PDF](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation/blob/13504a0dc746eaf29814fb22d134f9244e2ae00f/paper/main.pdf) · [Tree · 13 Lean](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation/tree/13504a0dc746eaf29814fb22d134f9244e2ae00f) · [10.5281/zenodo.25129027](https://doi.org/10.5281/zenodo.25129027)
+
+Yuanhongde Wang
+
+ICALP 2025 §3.5 / Dagstuhl 25141 §3.17. A rational three-state automaton whose syntactic convex monoid has no finite presentation.
+
+ICALP 2025 §3.5 / Dagstuhl 25141 §3.17。一个三状态有理概率自动机识别的语言，其句法凸幺半群没有有限表示。
+
+**Reported checks** · The proof is independently replayed in 13 Lean 4.33.1 modules, with 36 standard-only axiom checks and independent exact Python computations.
+
+## An infinite invariant filtration on the countable atomless Boolean algebra
+
+可数无原子布尔代数上的无限不变过滤
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/oligomorphic-infinite-descent) · [Record](../data/records/oligomorphic-infinite-descent.json) · [PDF](https://github.com/zianyan233/oligomorphic-infinite-descent/blob/9bedfc41d582ab7c29afdb090f37be91e4acbd7e/paper/main.pdf) · [Tree · 3 Lean](https://github.com/zianyan233/oligomorphic-infinite-descent/tree/9bedfc41d582ab7c29afdb090f37be91e4acbd7e) · [10.5281/zenodo.25405246](https://doi.org/10.5281/zenodo.25405246)
+
+Yuanhongde Wang
+
+[LICS 2026 · Yang, Bojańczyk and Klin, §9, third question (p. 82:25)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25). An infinite strict invariant chain defeats finite length for the countable atomless Boolean algebra. Lean checks countability and the chain; the paper proves oligomorphy. The other two questions are not addressed.
+
+[LICS 2026 · Yang、Bojańczyk 与 Klin，第 9 节第三问（p. 82:25）](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25)。可数无原子布尔代数的自由置换模具有无限严格下降链。Lean 检查可数性和不变下降链，寡态性由论文给出；不解决另外两问。
+
+**Reported checks** · Lean 4.36.0 checks countability and the strict invariant chain on the Cantor clopen algebra. Oligomorphy is proved in the manuscript. Python independently checks finite incidence identities.
+
+[Source · LICS 2026 · Yang, Bojańczyk and Klin, §9, third question (p. 82:25)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25)
+
+## An Irrational Parikh Image with Two Registers
+
+两个寄存器的非有理 Parikh 像
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/two-register-irrational-parikh) · [Record](../data/records/two-register-irrational-parikh.json) · [PDF](https://github.com/zianyan233/two-register-irrational-parikh/blob/3f3b2e7be0695e84047e7ca4ff67977db52910b6/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/two-register-irrational-parikh/tree/3f3b2e7be0695e84047e7ca4ff67977db52910b6) · [10.5281/zenodo.25224299](https://doi.org/10.5281/zenodo.25224299)
+
+Yuanhongde Wang
+
+[LICS 2026 · Yoav Danieli, §7, p. 35:24, rationality with two registers](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.35/LIPIcs.LICS.2026.35.pdf#page=24). One deterministic two-register automaton and one two-register grammar generate the same language with nonrational Parikh image. Lean checks five counting and matching lemmas, not the full model comparison.
+
+[LICS 2026 · Yoav Danieli, §7, p. 35:24, rationality with two registers](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.35/LIPIcs.LICS.2026.35.pdf#page=24). 给出同一反例语言的两寄存器自动机与文法。Lean 核验五项计数与匹配引理，不比较两类模型整体。
+
+**Reported checks** · Lean 4.33.1 checks five matching, saturation and counting lemmas. The automaton, exact production rules, derivation argument and application of orbit-finite normal form are given in the paper.
+
+[Source · LICS 2026 · Yoav Danieli, §7, p. 35:24, rationality with two registers](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.35/LIPIcs.LICS.2026.35.pdf#page=24)
+
+## An oligomorphic permutation module with an infinite ascending chain
+
+具有无限严格升链的寡轨置换模
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/oligomorphic-ascending-chain) · [Record](../data/records/oligomorphic-ascending-chain.json) · [PDF](https://github.com/zianyan233/oligomorphic-ascending-chain/blob/6194e299a6b78133f7c8abe37d347a389ddc261c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/oligomorphic-ascending-chain/tree/6194e299a6b78133f7c8abe37d347a389ddc261c) · [10.5281/zenodo.25706611](https://doi.org/10.5281/zenodo.25706611)
+
+Yuanhongde Wang
+
+[LICS 2026 · Yang, Bojańczyk and Klin, §9, first question (p. 82:25)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25). A transitive oligomorphic structure has a strict infinite invariant ascending chain in degree one over the binary field. Lean checks local length, kernel-test and chain lemmas; the countable limit and oligomorphy are paper proofs.
+
+[LICS 2026 · 第 9 节第一问（第 82:25 页）](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25). 在二元域上，原子单轨、幂次为一的自由置换模即有无限严格不变升链。Lean 核验长度、核判定和升链的局部引理；可数极限与寡轨性为纸面证明。
+
+**Reported checks** · Lean checks the short-kernel argument, length stabilization, invariance of finite-list zero tests and conditional chain implications. The limit, oligomorphy and realization of the witnesses are paper arguments. Python checks finite amalgams and Hamming examples.
+
+[Source · LICS 2026 · Yang, Bojańczyk and Klin, §9, first question (p. 82:25)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25)
+
+## Double-exponential size of unique fitting tree queries
+
+唯一拟合树合取查询的显式大小下界
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/unique-tree-cq-size) · [Record](../data/records/unique-tree-cq-size.json) · [PDF](https://github.com/zianyan233/unique-tree-cq-size/blob/3f05d9c93c78d0e30f4ff432cb6f039b8a47387e/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/unique-tree-cq-size/tree/3f05d9c93c78d0e30f4ff432cb6f039b8a47387e) · [10.5281/zenodo.25143285](https://doi.org/10.5281/zenodo.25143285)
+
+Yuanhongde Wang
+
+Answers the explicit-size question of the extended JACM source, v3 §5.5, for unique, most-specific and strongly most-general tree fits over a fixed schema. Basis member size, not basis cardinality.
+
+回应 JACM 作者完整版 v3 §5.5：固定签名下唯一、最特定及强最一般树查询的显式大小双指数下界；只约束基成员大小，不是基的个数。
+
+**Reported checks** · Lean 4.33.1 + Mathlib verifies the explicit construction, uniqueness and binary atom lower bound. 74 standard-only axiom reports. Independent exact graph and proof checks; syntactic translation and fact count in the manuscript.
+
+[Source · JACM source · extended v3, §5.5, p. 56](https://arxiv.org/pdf/2206.05080v3#page=56)
+
+## Finite Threshold Tests for Monus Extensions of Semirings
+
+半环嵌入 Monus 扩张的有限阈值检验
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/monus-semiring-embedding) · [Record](../data/records/monus-semiring-embedding.json) · [PDF](https://github.com/zianyan233/monus-semiring-embedding/blob/61b20547b06da5acf4a04a3f05d4612846cb0976/paper/main.pdf) · [Tree · 17 Lean](https://github.com/zianyan233/monus-semiring-embedding/tree/61b20547b06da5acf4a04a3f05d4612846cb0976) · [10.5281/zenodo.25126781](https://doi.org/10.5281/zenodo.25126781)
+
+Yuanhongde Wang
+
+Answers Dagstuhl 25081 §4.3: an exact source-only characterization by an infinite family of bounded finite tests, including a sharp classification through four elements. This is not a global decision algorithm.
+
+回答 Dagstuhl 25081 §4.3：用无穷族有界有限检验精确刻画哪些半环可以嵌入，并分类至四个元素。不声称得到通用判定算法。
+
+**Reported checks** · Lean 4.33.1 checks the embedding criterion, the directed reachability test, and the classification through four elements. An independent cold replay checked 52 declarations with standard axioms. Four exact Python scripts supply regression checks. The pure-semiring implication enumeration is explained in the manuscript, not independently formalized.
+
+## Graphs versus Indices of One-One Reductions
+
+一一归约：给出函数图与给出程序索引的差异
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/weihrauch-index-set-separation) · [Record](../data/records/weihrauch-index-set-separation.json) · [PDF](https://github.com/zianyan233/weihrauch-index-set-separation/blob/2a949f28b392478ccc310e22d1d7b18ce263af98/paper/main.pdf) · [Tree · 10 Lean](https://github.com/zianyan233/weihrauch-index-set-separation/tree/2a949f28b392478ccc310e22d1d7b18ce263af98) · [10.5281/zenodo.25124816](https://doi.org/10.5281/zenodo.25124816) · [10.5281/zenodo.25122960](https://doi.org/10.5281/zenodo.25122960)
+
+Yuanhongde Wang
+
+Resolves both questions of Dagstuhl 25131 §4.5, using computable characteristic graphs of productive functions: IndProd and IndRed are strongly Weihrauch equivalent, and IndRed is strictly below its index-output version under ordinary Weihrauch reducibility.
+
+回答 Dagstuhl 25131 §4.5 两问。在以生产函数的可计算特征图为输出的定义下，IndProd 和 IndRed 强 Weihrauch 等价；而 IndRed 在普通 Weihrauch 度下严格弱于输出程序索引的版本。
+
+## Pareto Cofinality in Partially Observable Markov Decision Processes
+
+部分可观测马尔可夫决策过程的 Pareto 共终性
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/pareto-cofinality-pomdps) · [Record](../data/records/pareto-cofinality-pomdps.json) · [PDF](https://github.com/zianyan233/pareto-cofinality-pomdps/blob/f95e2b8f1d2d1424e373c989c36848f1c05ad208/paper/main.pdf) · [Tree · 15 Lean](https://github.com/zianyan233/pareto-cofinality-pomdps/tree/f95e2b8f1d2d1424e373c989c36848f1c05ad208) · [10.5281/zenodo.25135872](https://doi.org/10.5281/zenodo.25135872)
+
+Yuanhongde Wang
+
+An exact pure-vector criterion characterizes when every achievable payoff is dominated by a Pareto-optimal one in countable POMDPs, including infinite expectations. This is not a general decision procedure on payoff programs.
+
+回答 LICS 2026 第 68 篇 §7：用纯策略期望向量刻画所有可达收益均受某个 Pareto 最优收益支配的条件，允许无限期望。不是任意收益程序的通用判定器。
+
+**Reported checks** · 15 Lean 4.33.1 modules and 45 standard-only probes verify the cofinality equivalence on signed nonnegative pure data. The POMDP-to-table step and computability conclusions are on paper; independent clean replay and exact scripts passed.
+
+## Positive Strong Finite-State Dimension Can Be Amplified Arbitrarily Close to One
+
+正的强有限状态维数可放大至任意接近 1
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/finite-state-strong-dimension-extraction) · [Record](../data/records/finite-state-strong-dimension-extraction.json) · [PDF](https://github.com/zianyan233/finite-state-strong-dimension-extraction/blob/121a6713af3e9aba04332ce4ca6a8f82ba089ebd/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/finite-state-strong-dimension-extraction/tree/121a6713af3e9aba04332ce4ca6a8f82ba089ebd) · [10.5281/zenodo.25224009](https://doi.org/10.5281/zenodo.25224009)
+
+Yuanhongde Wang
+
+[LICS 2026 · Subin Pulari and Akhil S, §5, p. 78:24, strong-dimension extraction question](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.78/LIPIcs.LICS.2026.78.pdf#page=24). Every positive strong finite-state dimension admits amplification to any strictly subunit target. The zero endpoint is separate. Lean checks eventual-rate amplification.
+
+[LICS 2026 · Subin Pulari and Akhil S, §5, p. 78:24, strong-dimension extraction question](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.78/LIPIcs.LICS.2026.78.pdf#page=24). 任意正强维数可放大到任意小于 1 的目标；零维端点单独处理。Lean 核验最终速率的放大定理。
+
+**Reported checks** · Lean 4.33.1 checks lossless composition, cofinality, the output stream and amplification in the eventual-rate formulation. The limsup identification and zero endpoint are proved in the paper.
+
+[Source · LICS 2026 · Subin Pulari and Akhil S, §5, p. 78:24, strong-dimension extraction question](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.78/LIPIcs.LICS.2026.78.pdf#page=24)
+
+## Sharp growth of fitting CQ bases
+
+拟合合取查询的最优三重指数基数
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/triply-exponential-cq-bases) · [Record](../data/records/triply-exponential-cq-bases.json) · [PDF](https://github.com/zianyan233/triply-exponential-cq-bases/blob/0c371da09b4343d6f5533630c4765503a2e27a18/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/triply-exponential-cq-bases/tree/0c371da09b4343d6f5533630c4765503a2e27a18) · [10.5281/zenodo.25145574](https://doi.org/10.5281/zenodo.25145574) · [10.5281/zenodo.25144034](https://doi.org/10.5281/zenodo.25144034)
+
+Yuanhongde Wang
+
+Matching worst-case orders after three logarithms, for three fixed-schema CQ classes admitting a finite basis. The upper bound allows arbitrary negatives; the lower bound needs one fixed seven-point negative. Counts basis members, not query size.
+
+固定签名下三类有限拟合基的最坏基数，上下界在取三次对数后同阶。上界允许任意负例，下界只需一个固定七点负例。结论针对成员数量，不是单条查询大小。
+
+**Reported checks** · Lean 4.33.1 mathematical core: 174 declarations with only standard axioms. Paper-level asymptotic and cited-duality arguments were independently reviewed; exact Python checks accompany the preprint.
+
+[Source · JACM author version v3 · §3.3 and §5 (basis bounds)](https://arxiv.org/pdf/2206.05080v3#page=24)
+
+## Tight space bounds for binary DFA intersection
+
+显式二元 DFA 求交的紧空间界
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dfa-intersection-tight-space) · [Record](../data/records/dfa-intersection-tight-space.json) · [PDF](https://github.com/zianyan233/dfa-intersection-tight-space/blob/9da324a97046f8e0a6e7a08cd4e28dff624a4867/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dfa-intersection-tight-space/tree/9da324a97046f8e0a6e7a08cd4e28dff624a4867) · [10.5281/zenodo.25144961](https://doi.org/10.5281/zenodo.25144961)
+
+Yuanhongde Wang
+
+Matching nondeterministic workspace scales and shortest-witness exponents for a variable list of explicit complete binary DFAs; strengthens Wehar §4, not the §7 fixed-k time question.
+
+给出可变数量显式完整二元 DFA 求交的紧非确定性空间界和最短见证指数。改进 Wehar §4；不解决 §7 固定 k 的时间问题。
+
+**Reported checks** · Lean 4.33.1 + Mathlib verifies the automaton and combinatorial proof core; 92 standard-only axiom probes. Exact Python and independent replay; complexity-class transfer proved in the paper.
+
+[Source · Wehar · arXiv v2 §4, Theorem 4 (prior space bound)](https://arxiv.org/pdf/2512.00297v2#page=5)
+
+## Unbounded shortest cycles in two-variable integer linear-constraint loops
+
+两变量整数线性循环的最短周期无界
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/integer-loops-unbounded-cycle-length) · [Record](../data/records/integer-loops-unbounded-cycle-length.json) · [PDF](https://github.com/zianyan233/integer-loops-unbounded-cycle-length/blob/0c7f15d6989429e164159567c47f45b4ccb5bfff/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/integer-loops-unbounded-cycle-length/tree/0c7f15d6989429e164159567c47f45b4ccb5bfff) · [10.5281/zenodo.25136508](https://doi.org/10.5281/zenodo.25136508)
+
+Yuanhongde Wang
+
+Integer single-path linear-constraint loops can have arbitrarily long shortest positive cycles even with two state variables and two inequality rows. A bounded full-dimensional five-facet simplex can also have exactly the transitions of one prescribed cycle. This answers Carelli's ICALP 2026 Question 12.
+
+回答 ICALP 2026 第 175 篇问题 12：仅两个状态变量、两条线性不等式就能得到任意长的最短正周期；也给出整点恰为完整环的五面有界单纯形。
+
+**Reported checks** · Lean 4.33.1 checks the exact cycle spectrum, integer transition matrices and geometry through 36 standard-only probes. Two exact suites and independent clean replay passed. The published one-variable upper bound is attributed to Carelli.
+
+## Undecidability of Embedding Finite Semirings in Semirings with Monus
+
+有限半环嵌入 Monus 半环的不可判定性
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/monus-embedding-undecidability) · [Record](../data/records/monus-embedding-undecidability.json) · [PDF](https://github.com/zianyan233/monus-embedding-undecidability/blob/c470be1210f13504da8f4040ecfc6d4666cb8d16/paper/main.pdf) · [Tree · 21 Lean](https://github.com/zianyan233/monus-embedding-undecidability/tree/c470be1210f13504da8f4040ecfc6d4666cb8d16) · [10.5281/zenodo.25130041](https://doi.org/10.5281/zenodo.25130041)
+
+Yuanhongde Wang
+
+No algorithm decides whether a finite naturally ordered unital semiring embeds into a monus semiring, for either arbitrary or finite targets. Multiplication need not commute; the commutative-only case is outside this version. Lean verifies the core reductions.
+
+给定有限自然有序有单位半环的完整运算表，判定是否存在嵌入不可判定，无论目标半环是任意还是有限。允许乘法不交换；此版本不主张交换输入子类的结果。Lean 核验核心归约。
+
+**Reported checks** · Independently checked Lean 4.33.1 proof of bounded-table reductions and finite-source separation, 21 modules and 98 standard-only axiom probes. Hirsch–Jackson undecidability and meta-computability are invoked in prose.
+
+## Universal Integrability Does Not Close Payoff Sets
+
+普遍可积不保证收益集合闭合
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/integrability-pomdp-payoff-sets) · [Record](../data/records/integrability-pomdp-payoff-sets.json) · [PDF](https://github.com/zianyan233/integrability-pomdp-payoff-sets/blob/f1715b9a4edb9124f2695e75e66172f5f8351851/paper/main.pdf) · [Tree · 8 Lean](https://github.com/zianyan233/integrability-pomdp-payoff-sets/tree/f1715b9a4edb9124f2695e75e66172f5f8351851) · [10.5281/zenodo.25134901](https://doi.org/10.5281/zenodo.25134901)
+
+Yuanhongde Wang
+
+A two-state counterexample to the proposed universal-first-moment extension in LICS 2026 article 68 §6. Neither pure nor full payoff/achievable sets need be compact.
+
+用两状态反例否定 LICS 2026 第 68 篇 §6 的一阶矩推广。纯策略和全策略的收益及可达集合都未必紧。
+
+**Reported checks** · Eight Lean 4.33.1 modules and 31 standard-only probes verify the explicit probability, topology, and expectation calculation. Two independent hostile readers checked the precise source assumptions; the exact Python checks reproduce.
+
+## Wang Tiles and Monus Extensions of Finite Commutative Semirings
+
+王氏瓦片与有限交换半环的 Monus 扩张
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/commutative-monus-tiling) · [Record](../data/records/commutative-monus-tiling.json) · [PDF](https://github.com/zianyan233/commutative-monus-tiling/blob/6c5ed066da46e3bf371e64c7c0d8515b701be327/paper/main.pdf) · [Tree · 15 Lean](https://github.com/zianyan233/commutative-monus-tiling/tree/6c5ed066da46e3bf371e64c7c0d8515b701be327) · [10.5281/zenodo.25133654](https://doi.org/10.5281/zenodo.25133654)
+
+Yuanhongde Wang
+
+A separate tiling construction proves undecidability even for finite commutative inputs, for commuting or unrestricted, finite or unrestricted targets.
+
+独立的平铺归约证明，即使有限输入交换，嵌入判定仍不可判定。覆盖目标是否限定为有限或交换的四种组合。
+
+**Reported checks** · 15 Lean 4.33.1 modules with 54 standard-only axiom checks verify the finite-table and tiling bridges. The cited tiling undecidability and metacomputability steps are given in prose.
+
+## Weakly most-general conjunctive queries over a fixed schema
+
+固定签名下的弱最一般合取查询
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/fixed-schema-cq-fitting) · [Record](../data/records/fixed-schema-cq-fitting.json) · [PDF](https://github.com/zianyan233/fixed-schema-cq-fitting/blob/4b18b683233aebc5c1f6c531e77c42fb29adbb02/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/fixed-schema-cq-fitting/tree/4b18b683233aebc5c1f6c531e77c42fb29adbb02) · [10.5281/zenodo.25142826](https://doi.org/10.5281/zenodo.25142826)
+
+Yuanhongde Wang
+
+Addresses the fixed-schema conjecture in JACM author version v3 §5.5: EXPTIME-completeness for unary conjunctive queries and for tree conjunctive queries. Documents the overlapping statement in the preliminary PODS version.
+
+回应 JACM 作者完整版 v3 §5.5：固定一元/二元签名下，一元一般与树合取查询的弱最一般拟合存在性均为 EXPTIME 完全。文中核对并注明 PODS 早期版本的重叠陈述。
+
+**Reported checks** · Lean 4.33.1 + Mathlib: fixed obstruction, machine synchronization, tree witnesses, strictness, and two reduction equivalences; 15 included and 63 independent standard-only axiom reports. Exact Python checks. The complexity upper bounds are cited and the bit-cost analysis is proved in the manuscript.
+
+[Source · JACM · §5.5, before Theorem 5.36 (author version)](https://arxiv.org/html/2206.05080v3#S5.SS5)

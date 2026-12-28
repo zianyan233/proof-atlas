@@ -1,0 +1,28 @@
+{
+  "id": "kernelshap-iq-precision-matrix",
+  "topic": "learning",
+  "title": "The limiting precision matrix of KernelSHAP-IQ",
+  "zh": "KernelSHAP-IQ 的极限精度矩阵",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25264603"
+  ],
+  "repository": "https://github.com/zianyan233/kernelshap-iq-precision-matrix",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[ICML 2024 · Fumagalli et al., §3.2, p. 6, Conjecture 3.8](https://raw.githubusercontent.com/mlresearch/v235/main/assets/fumagalli24a/fumagalli24a.pdf#page=6). Proves the entry formula in Conjecture 3.8, not the estimator identity in 3.9. Lean checks invertibility, the limit and its entries; the convergence rate is proved on paper.",
+  "scope_zh": "[ICML 2024 · Fumagalli et al., §3.2, p. 6, Conjecture 3.8](https://raw.githubusercontent.com/mlresearch/v235/main/assets/fumagalli24a/fumagalli24a.pdf#page=6). 证明猜想 3.8 的逐项公式，未处理 3.9 的估计量恒等式。Lean 核验可逆性、极限及其元素，收敛速度见正文。",
+  "verification": "Lean 4.33.1 checks positive-penalty invertibility, the matrix limit and the entrywise formula with an explicit Bernoulli recursion. Sixteen axiom reports use only standard axioms. The rate estimate and generalized coefficients are paper results.",
+  "sources": [
+    {
+      "label": "ICML 2024 · Fumagalli et al., §3.2, p. 6, Conjecture 3.8",
+      "url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/fumagalli24a/fumagalli24a.pdf#page=6"
+    }
+  ],
+  "archive_line": 96,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "743c0a3f53c9c48fa665ce0aef8211b2d3fa04cc"
+}

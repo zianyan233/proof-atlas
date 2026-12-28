@@ -1,0 +1,23 @@
+{
+  "id": "semple-steel-six-states",
+  "topic": "graphs",
+  "title": "The Semple–Steel Threshold for Six-State Characters Is $n_6 = 19$",
+  "zh": "The Semple–Steel Threshold for Six-State Characters Is $n_6 = 19$",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25120741"
+  ],
+  "repository": "https://github.com/zianyan233/semple-steel-six-states",
+  "pdf": "paper/main.pdf",
+  "lean_files": 27,
+  "scope": "Proves the exact Semple–Steel six-state phylogenetic tree threshold $n_6 = 19$ via Lean 4 formalization of the DP upper-bound certificate combined with published lower bounds and independent finite checks.",
+  "scope_zh": "证明 Semple–Steel 六状态系统发育树定义阈值为精确值 $n_6 = 19$，附完整 DP 上界证书 Lean 4 形式化、已发表下界衔接与独立有限校验。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 207,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "c12e7e99771a3f6f8b127ed4aa77920800be971a"
+}

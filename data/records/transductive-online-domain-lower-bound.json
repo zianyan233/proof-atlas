@@ -1,0 +1,28 @@
+{
+  "id": "transductive-online-domain-lower-bound",
+  "topic": "learning",
+  "title": "The domain-size tradeoff in transductive online learning",
+  "zh": "转导式在线学习中的定义域大小与错误次数权衡",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25278741"
+  ],
+  "repository": "https://github.com/zianyan233/transductive-online-domain-lower-bound",
+  "pdf": "paper/main.pdf",
+  "lean_files": 19,
+  "scope": "[NeurIPS 2025 · Chase, Hanneke, Moran and Shafer, §3 item 2, p. 10](https://proceedings.neurips.cc/paper_files/paper/2025/file/df59090e951681e0f98d40f131c4b628-Paper-Conference.pdf#page=10). Gives the matching upper bound for the optimal class design over N points at Littlestone dimension d, answering §3 item 2. Prior lower bounds, query repetitions and all integer parameters are formalized.",
+  "scope_zh": "[NeurIPS 2025 · Chase, Hanneke, Moran and Shafer, §3 item 2, p. 10](https://proceedings.neurips.cc/paper_files/paper/2025/file/df59090e951681e0f98d40f131c4b628-Paper-Conference.pdf#page=10). 在 N 点、Littlestone 维数恰为 d 的最优概念类设计下给出匹配上界，回答 §3 第 2 问。Lean 核验已有下界、重复查询和所有整数参数。",
+  "verification": "Lean 4.33.1 and Mathlib check the integer extremal theorem, including the existence of the compressed class, the game with repeated queries and both lower bounds. All 93 theorem reports use only standard axioms. The link to the published definitions, real-valued rounding and asymptotic consequences are explained in the paper. Python independently checks finite cases.",
+  "sources": [
+    {
+      "label": "NeurIPS 2025 · Chase, Hanneke, Moran and Shafer, §3 item 2, p. 10",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/df59090e951681e0f98d40f131c4b628-Paper-Conference.pdf#page=10"
+    }
+  ],
+  "archive_line": 86,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "2f558009fa443c87d705637e4f1477bf990da2c1"
+}

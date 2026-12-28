@@ -1,0 +1,23 @@
+{
+  "id": "random-population-cutoff",
+  "topic": "logic",
+  "title": "A Doubly Exponential Cut-off for Random Population Control",
+  "zh": "随机种群控制的双指数临界规模",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25134899"
+  ],
+  "repository": "https://github.com/zianyan233/random-population-cutoff",
+  "pdf": "paper/main.pdf",
+  "lean_files": 34,
+  "scope": "Answers the cutoff question in ICALP 2026 article 180 §8: the least losing population, if finite, is at most doubly exponential in the state count. The lower bound matches the tower height, not the inner exponent.",
+  "scope_zh": "回答 ICALP 2026 第 180 篇 §8：若存在首次失败规模，其大小至多是状态数的双指数。上下界匹配指数塔高度，不是内层最优指数。",
+  "verification": "34 Lean 4.33.1 modules and 91 standard-only probes check the quantitative upper argument under explicitly stated finite-MDP and published fair-flow interfaces; the paper justifies those interfaces and the lower construction. Independently cold replayed and five exact scripts passed.",
+  "sources": [],
+  "archive_line": 171,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "47c0990548c66d316ad8c00fadc716865d5ec269"
+}

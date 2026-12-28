@@ -1,0 +1,28 @@
+{
+  "id": "graph-sandwich-tractability",
+  "topic": "graphs",
+  "title": "Undecidability of tractability for graph sandwich problems",
+  "zh": "图夹心问题的易解性不可判定",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707017"
+  ],
+  "repository": "https://github.com/zianyan233/graph-sandwich-tractability",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[SODA 2026 · Bodirsky and Guzmán-Pro, full version §10, third question](https://arxiv.org/html/2510.09128v2#S10). Assuming P ≠ NP, tractability is undecidable for finite lists of connected point-determining forbidden induced subgraphs. Lean checks the separated Boolean criterion and twin folding; the compiler and complexity reduction are paper proofs.",
+  "scope_zh": "[SODA 2026 · 完整版第 10 节第三问](https://arxiv.org/html/2510.09128v2#S10). 假设 P ≠ NP，不能从有限个连通且开邻域互异的禁诱导子图判定相应图夹心问题是否属于 P。Lean 核验分离后的布尔赋值准则和孪生点折叠；图编码与复杂度归约为纸面证明。",
+  "verification": "Lean checks a separated Boolean feasibility criterion and folding under adjacency equivalence. The graph encoding, grammar reduction and complexity arguments are paper proofs. Node.js checks finite instances.",
+  "sources": [
+    {
+      "label": "SODA 2026 · Bodirsky and Guzmán-Pro, full version §10, third question",
+      "url": "https://arxiv.org/html/2510.09128v2#S10"
+    }
+  ],
+  "archive_line": 70,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "e48076e2edf94c00897dc8c96cc12cdfcd30f12b"
+}

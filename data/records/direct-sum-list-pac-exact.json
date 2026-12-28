@@ -1,0 +1,23 @@
+{
+  "id": "direct-sum-list-pac-exact",
+  "topic": "learning",
+  "title": "Minimum PAC list size is multiplicative",
+  "zh": "最小 PAC 列表规模的可乘性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554466"
+  ],
+  "repository": "https://github.com/zianyan233/direct-sum-list-pac-exact",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "Exact product law $k = k_1 k_2$ for minimum list size in Cartesian-product list PAC learning (COLT 2024 Open Question 4), with Lean 4 + Mathlib proof and exact checks.",
+  "scope_zh": "笛卡尔积列表 PAC 学习的精确乘积律 $k = k_1 k_2$（COLT 2024 开放问题 4），附 Lean 4 + Mathlib 证明与精确检验。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 82,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "8cc37d1f84805d1f3df1dff13c7ec92124870ef9"
+}

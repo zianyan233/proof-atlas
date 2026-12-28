@@ -1,0 +1,28 @@
+{
+  "id": "regret-matching-equilibrium-selection",
+  "topic": "markets",
+  "title": "Equilibrium Selection by the First Round of Regret Matching",
+  "zh": "遗憾匹配首轮决定均衡选择",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25223342"
+  ],
+  "repository": "https://github.com/zianyan233/regret-matching-equilibrium-selection",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[ICML 2025 · Ju et al., §3.2, Conjecture 3.1](https://raw.githubusercontent.com/mlresearch/v267/main/assets/ju25b/ju25b.pdf#page=4). A three-action game selects distinct equilibrium limits from different starts. Refutes the initialization-independent reading, not convergence of individual trajectories. Lean checks the core calculation.",
+  "scope_zh": "[ICML 2025 · Ju et al., §3.2, Conjecture 3.1](https://raw.githubusercontent.com/mlresearch/v267/main/assets/ju25b/ju25b.pdf#page=4). 三动作博弈从不同初始策略收敛到不同均衡。反驳与初始化无关的解读，不否定单条轨迹收敛。Lean 核验核心计算。",
+  "verification": "Lean 4.33.1 checks the Nash segment, exact regret dynamics, convergence and distinct initialized limits; this does not cover Preference-CFR or an experimental claim.",
+  "sources": [
+    {
+      "label": "ICML 2025 · Ju et al., §3.2, Conjecture 3.1",
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ju25b/ju25b.pdf#page=4"
+    }
+  ],
+  "archive_line": 116,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "a5260f7e15fb4fdbad4b85247cc97256c5d5f3e8"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "dimension-free-grid-sampling",
+  "topic": "learning",
+  "title": "Sharp grid-size dependence in dimension-free polynomial sampling",
+  "zh": "无维数依赖的多项式采样中网格规模的最优渐近阶",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25263574"
+  ],
+  "repository": "https://github.com/zianyan233/dimension-free-grid-sampling",
+  "pdf": "paper/main.pdf",
+  "lean_files": 20,
+  "scope": "[Inventiones mathematicae · Becker, Klein, Slote, Volberg and Zhang, §2, Question 1, p. 475](https://link.springer.com/content/pdf/10.1007/s00222-024-01306-9.pdf#page=7). For roots of unity, B_K^K ≍ K/log K; for η-separated grids the worst-case base is of order 1/(η√K). Lean checks six component statements, not the asymptotic argument or exact finite-K optima.",
+  "scope_zh": "[Inventiones mathematicae · Becker, Klein, Slote, Volberg and Zhang, §2, Question 1, p. 475](https://link.springer.com/content/pdf/10.1007/s00222-024-01306-9.pdf#page=7). 单位根网格满足 B_K^K ≍ K/log K；η 分离网格的最坏情形底数为 1/(η√K) 量级。Lean 核验六个局部命题，渐近论证见正文，未声称给出有限 K 的精确最优值。",
+  "verification": "Lean 4.33.1 checks six exact declarations for analytic transfer, cyclic positivity and upper bounds, the diagonal and rotated-grid witness estimates, and the separated-grid reflection identity. Witness degree/rotation, the dimension limit, the Fekete/product argument, and the sharp asymptotic estimates remain paper-level. All six axiom reports use only standard axioms.",
+  "sources": [
+    {
+      "label": "Inventiones mathematicae · Becker, Klein, Slote, Volberg and Zhang, §2 Question 1, printed p. 475 (PDF p. 7)",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00222-024-01306-9.pdf#page=7"
+    }
+  ],
+  "archive_line": 101,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "5c7bacb0390edb0204ca23faaf0818cc77b266d6"
+}

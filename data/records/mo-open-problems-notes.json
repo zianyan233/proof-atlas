@@ -1,0 +1,23 @@
+{
+  "id": "mo-open-problems-notes",
+  "topic": "notes",
+  "title": "Open problems · MO / TCS",
+  "zh": "Open problems · MO / TCS",
+  "evidence": "collection",
+  "doi": [
+    "10.5281/zenodo.24922207"
+  ],
+  "repository": "https://github.com/zianyan233/mo-open-problems-notes",
+  "pdf": null,
+  "lean_files": 12,
+  "scope": "Partial results, literature audits, and exact computational bounds on open MathOverflow / TCS problems.",
+  "scope_zh": "- [**zianyan233/mo-open-problems-notes**](https://github.com/zianyan233/mo-open-problems-notes)（[DOI: 10.5281/zenodo.24922207](https://doi.org/10.5281/zenodo.24922207)）— 面向 MathOverflow / TCS 开放问题的部分结果、文献审计与精确计算边界记录。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 263,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "ecf798486003fe5f9180364b9d18e3ba8e11fba7"
+}

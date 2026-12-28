@@ -1,0 +1,23 @@
+{
+  "id": "sharp-competitive-information-disclosure",
+  "topic": "markets",
+  "title": "A sharp welfare bound for competitive information disclosure",
+  "zh": "竞争性信息披露的紧福利损失界",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25530422"
+  ],
+  "repository": "https://github.com/zianyan233/sharp-competitive-information-disclosure",
+  "pdf": "paper/paper.pdf",
+  "lean_files": 12,
+  "scope": "Independent STOC 2026 problem-source preprint: sharp welfare loss factor $1 + \\sqrt{2}$ in competitive information disclosure; Lean 4 scalar core and exact checks.",
+  "scope_zh": "独立 STOC 2026 问题源预印本：竞争性信息披露的精确福利损失因子为 $1 + \\sqrt{2}$，附 Lean 4 标量核心与精确检验。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 84,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "45f34dd82415f798cf06f9fc65ce046c636d4fa4"
+}

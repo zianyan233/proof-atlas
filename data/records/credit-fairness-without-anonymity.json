@@ -1,0 +1,23 @@
+{
+  "id": "credit-fairness-without-anonymity",
+  "topic": "choice",
+  "title": "Credit Fairness Without Anonymity",
+  "zh": "不要求匿名性的信用公平",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25132526"
+  ],
+  "repository": "https://github.com/zianyan233/credit-fairness-without-anonymity",
+  "pdf": "paper/credit.pdf",
+  "lean_files": 7,
+  "scope": "Answers the anonymity question in IJCAI 2026 §4.2. Every online Pareto-efficient credit-fair rule for three agents admits a beneficial unilateral deviation; the gain grows linearly in the horizon.",
+  "scope_zh": "回答 IJCAI 2026 §4.2：对三人，满足帕累托效率与信用公平的在线机制即使不匿名，也可被单方操纵，且获益随轮数线性增长。",
+  "verification": "Seven Lean 4.33.1 modules with 37 standard-only axiom probes, exact real arithmetic checks, and independent cold replay.",
+  "sources": [],
+  "archive_line": 162,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "f4d2517a81116a58f352f9af61a053566c8c4d7c"
+}

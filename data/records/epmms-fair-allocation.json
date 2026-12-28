@@ -1,0 +1,23 @@
+{
+  "id": "epmms-fair-allocation",
+  "topic": "division",
+  "title": "A Polynomial-Time 5/6-EPMMS Algorithm and Improved Simultaneous PMMS–EFX Guarantees",
+  "zh": "A Polynomial-Time 5/6-EPMMS Algorithm and Improved Simultaneous PMMS–EFX Guarantees",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.24930288"
+  ],
+  "repository": "https://github.com/zianyan233/epmms-fair-allocation",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "Formalizes finite additive instances, `PMMS`, `EPMMS`, `EpistemicEFX`, and the constructive allocation function, covering **all 7 numbered results**: Theorems 1–6 ($\\frac{4}{2+3\\beta}$-EPMMS and $\\beta$-EEFX for $\\beta \\in [14/15, 1]$, including $5/6$-EPMMS) and Theorem 7 (13-good unique optimum $333691/334720$ and no-exact-PMMS pruning tree). Machine bit-complexity is outside the formalization.",
+  "scope_zh": "从任意有限非负加性实例、`PMMS`、`EPMMS`、`EpistemicEFX` 及构造性分配函数出发，**覆盖全部 7 条编号结果**：Theorems 1–6（对任意 $\\beta \\in [14/15, 1]$ 同时保证 $\\frac{4}{2+3\\beta}$-EPMMS 与 $\\beta$-EEFX，含 $5/6$-EPMMS）与 Theorem 7（13 物品唯一最优因子 $333691/334720$ 与无精确 PMMS 剪枝树）。图灵机比特复杂度未在 Lean 内形式化。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 196,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "74394b75387477a6dbdc4eb9727b6634d75142ad"
+}

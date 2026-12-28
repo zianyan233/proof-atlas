@@ -1,0 +1,23 @@
+{
+  "id": "integer-loops-unbounded-cycle-length",
+  "topic": "logic",
+  "title": "Unbounded shortest cycles in two-variable integer linear-constraint loops",
+  "zh": "两变量整数线性循环的最短周期无界",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25136508"
+  ],
+  "repository": "https://github.com/zianyan233/integer-loops-unbounded-cycle-length",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Integer single-path linear-constraint loops can have arbitrarily long shortest positive cycles even with two state variables and two inequality rows. A bounded full-dimensional five-facet simplex can also have exactly the transitions of one prescribed cycle. This answers Carelli's ICALP 2026 Question 12.",
+  "scope_zh": "回答 ICALP 2026 第 175 篇问题 12：仅两个状态变量、两条线性不等式就能得到任意长的最短正周期；也给出整点恰为完整环的五面有界单纯形。",
+  "verification": "Lean 4.33.1 checks the exact cycle spectrum, integer transition matrices and geometry through 36 standard-only probes. Two exact suites and independent clean replay passed. The published one-variable upper bound is attributed to Carelli.",
+  "sources": [],
+  "archive_line": 182,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "0c7f15d6989429e164159567c47f45b4ccb5bfff"
+}

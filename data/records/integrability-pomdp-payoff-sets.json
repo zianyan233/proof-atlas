@@ -1,0 +1,23 @@
+{
+  "id": "integrability-pomdp-payoff-sets",
+  "topic": "logic",
+  "title": "Universal Integrability Does Not Close Payoff Sets",
+  "zh": "普遍可积不保证收益集合闭合",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25134901"
+  ],
+  "repository": "https://github.com/zianyan233/integrability-pomdp-payoff-sets",
+  "pdf": "paper/main.pdf",
+  "lean_files": 8,
+  "scope": "A two-state counterexample to the proposed universal-first-moment extension in LICS 2026 article 68 §6. Neither pure nor full payoff/achievable sets need be compact.",
+  "scope_zh": "用两状态反例否定 LICS 2026 第 68 篇 §6 的一阶矩推广。纯策略和全策略的收益及可达集合都未必紧。",
+  "verification": "Eight Lean 4.33.1 modules and 31 standard-only probes verify the explicit probability, topology, and expectation calculation. Two independent hostile readers checked the precise source assumptions; the exact Python checks reproduce.",
+  "sources": [],
+  "archive_line": 172,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "f1715b9a4edb9124f2695e75e66172f5f8351851"
+}

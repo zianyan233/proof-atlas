@@ -1,0 +1,23 @@
+{
+  "id": "h3-free-induced-disjoint-paths",
+  "topic": "graphs",
+  "title": "Two Induced Disjoint Paths without an H₃ Subgraph",
+  "zh": "无 H₃ 子图的导出不交路径",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25132534"
+  ],
+  "repository": "https://github.com/zianyan233/h3-free-induced-disjoint-paths",
+  "pdf": "paper/main.pdf",
+  "lean_files": 8,
+  "scope": "Answers Dagstuhl 25041 §4.7: NP-complete for every fixed k≥2 excluding H₃ as an ordinary subgraph, with polynomial-time solvability for k=1.",
+  "scope_zh": "回答 Dagstuhl 25041 §4.7：排除普通 H₃ 子图时，每个固定 k≥2 的判定问题 NP 完全；k=1 为多项式时间。",
+  "verification": "Seven Lean 4.33.1 modules check the gadget reasoning and local reductions. The manuscript gives the global complexity argument; independent exact checks cover the finite gadget conditions.",
+  "sources": [],
+  "archive_line": 165,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "26f77143d540b7a773a47bc47037a85aaa81f71f"
+}

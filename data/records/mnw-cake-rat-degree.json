@@ -1,0 +1,28 @@
+{
+  "id": "mnw-cake-rat-degree",
+  "topic": "division",
+  "title": "The RAT-degree of maximum Nash welfare cake cutting",
+  "zh": "最大纳什福利切蛋糕的 RAT 次数",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554441"
+  ],
+  "repository": "https://github.com/zianyan233/mnw-cake-rat-degree",
+  "pdf": "paper/main.pdf",
+  "lean_files": 5,
+  "scope": "Independent preprint on the RAT-degree of maximum Nash welfare cake cutting, with scoped Lean 4 proofs and exact verification.",
+  "scope_zh": "关于最大纳什福利切蛋糕 RAT 次数的独立预印本，附限定范围的 Lean 4 证明与精确验证。",
+  "verification": "A finite-market core in Lean 4.33.1 with Mathlib derives the no-profit comparison given four market certificates and the exposure conditions. All 37 axiom reports contain only standard axioms. The manuscript supplies the optimality, limiting and strategy interfaces. Exact rational tests cover ties, prices, zero reports and the full-information example.",
+  "sources": [
+    {
+      "label": "EC 2025 · Hartman, Segal-Halevi and Tao, §6, Open Question 6.3",
+      "url": "https://arxiv.org/pdf/2502.18805v3#page=18"
+    }
+  ],
+  "archive_line": 72,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "a80e5be6da5f88555c9ae4ad0aa8adc70801bca3"
+}

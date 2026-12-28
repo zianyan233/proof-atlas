@@ -1,0 +1,28 @@
+{
+  "id": "extensional-snp-connected-counterexample",
+  "topic": "logic",
+  "title": "A finitely bounded CSP without a connected monotone extensional SNP definition",
+  "zh": "原签名下不能以连通单调外延 SNP 定义的有限有界 CSP",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25263658"
+  ],
+  "repository": "https://github.com/zianyan233/extensional-snp-connected-counterexample",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[LICS 2026 · Bodirsky and Guzmán-Pro, §8, open problem 5, p. 20:24](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.20/LIPIcs.LICS.2026.20.pdf#page=24). Answers Problem 5 negatively on the original signature. Lean checks the template, finite induced bounds and equality-free normal form; the syntax translation is on paper.",
+  "scope_zh": "[LICS 2026 · Bodirsky and Guzmán-Pro, §8, open problem 5, p. 20:24](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.20/LIPIcs.LICS.2026.20.pdf#page=24). 在原签名下否定问题 5。Lean 核验模板、有限诱导禁形界与无等号正规形的不可定义性，语法转换由正文证明。",
+  "verification": "Lean 4.33.1 checks template validity, its finite age and induced bounds, and nondefinability in the equality-free connected extensional normal form. The paper gives the countability argument and the translation from the published syntax.",
+  "sources": [
+    {
+      "label": "LICS 2026 · Bodirsky and Guzmán-Pro, §8, open problem 5, p. 20:24",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.20/LIPIcs.LICS.2026.20.pdf#page=24"
+    }
+  ],
+  "archive_line": 100,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "b95c61abbe0c744359dd14d3bf2b1ab6afe44251"
+}

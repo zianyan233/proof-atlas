@@ -1,0 +1,23 @@
+{
+  "id": "mmisr-logarithmic-treewidth",
+  "topic": "graphs",
+  "title": "Reconfiguring Independent Sets at Logarithmic Treewidth",
+  "zh": "对数树宽下独立集重构的近似方案",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25136339"
+  ],
+  "repository": "https://github.com/zianyan233/mmisr-logarithmic-treewidth",
+  "pdf": "paper/main.pdf",
+  "lean_files": 15,
+  "scope": "A deterministic path-producing PTAS for MaxMin Independent Set Reconfiguration on graphs of logarithmic treewidth, and an EPTAS for effectively sublogarithmic width. Answers ICALP 2026 article 108, §1.1. No EPTAS is claimed at the full logarithmic width bound.",
+  "scope_zh": "回答 ICALP 2026 第 108 篇 §1.1：对数树宽有多项式时间近似方案，能构造实际重构路径；对可有效界定的次对数树宽有 EPTAS。",
+  "verification": "15 Lean 4.33.1 modules and 64 standard-only probes verify the search, approximation, path and size bounds. Five exact Python suites and independent clean replay passed. Dynamic programming and running time are justified in the paper.",
+  "sources": [],
+  "archive_line": 180,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "604dde3829ffd3e613609161e93ce448f2e3d879"
+}

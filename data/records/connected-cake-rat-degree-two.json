@@ -1,0 +1,28 @@
+{
+  "id": "connected-cake-rat-degree-two",
+  "topic": "division",
+  "title": "Connected Proportional Cake Cutting with RAT-Degree at Least Two",
+  "zh": "Connected Proportional Cake Cutting with RAT-Degree at Least Two",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707165"
+  ],
+  "repository": "https://github.com/zianyan233/connected-cake-rat-degree-two",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean checks eight key lemmas on the common target, half-value bound, split, residual race, block coverage, averaging and safety logic, with arithmetic in integer units. Python checks rational fallback profiles, paired plans for three to six agents, six shared completions and a full-information gain. Quantile geometry, the existence of the shared completion, and the general theorem rely on the written proof, not a full Lean formalization.",
+  "sources": [
+    {
+      "label": "Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, EC 2025, extended version v3, Open Question 6.1, page 17",
+      "url": "https://arxiv.org/pdf/2502.18805v3"
+    }
+  ],
+  "archive_line": 52,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "b7c8c3302e6d365639241a949ad5c1fa10c45399"
+}

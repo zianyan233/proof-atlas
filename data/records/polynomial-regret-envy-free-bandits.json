@@ -1,0 +1,23 @@
+{
+  "id": "polynomial-regret-envy-free-bandits",
+  "topic": "division",
+  "title": "Polynomial player dependence for envy-free bandit allocation",
+  "zh": "无嫉妒多臂老虎机分配的多项式玩家遗憾界",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554447"
+  ],
+  "repository": "https://github.com/zianyan233/polynomial-regret-envy-free-bandits",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Affirmative answer to Procaccia–Schiffer–Zhang (NeurIPS 2024 §6): polynomial-in-$n$ regret $\\tilde{O}(n^{5/3} m^{4/3} T^{2/3})$ under envy-freeness in expectation, with Lean 4 + Mathlib proof and exact checks.",
+  "scope_zh": "肯定回答 Procaccia–Schiffer–Zhang（NeurIPS 2024 §6）：期望无嫉妒下多项式 $n$ 遗憾界 $\\tilde{O}(n^{5/3} m^{4/3} T^{2/3})$，附 Lean 4 + Mathlib 证明与精确检验。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 74,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "5eefd8132050d655a52eb78fa8d8cf54440e851c"
+}

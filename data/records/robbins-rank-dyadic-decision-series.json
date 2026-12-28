@@ -1,0 +1,86 @@
+{
+  "id": "robbins-rank-dyadic-decision-series",
+  "topic": "online",
+  "title": "A dyadic series and polynomial-cost randomized approximation for the Robbins minimum rank constant",
+  "zh": "A dyadic series and polynomial-cost randomized approximation for the Robbins minimum rank constant",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707492"
+  ],
+  "repository": "https://github.com/zianyan233/robbins-rank-dyadic-decision-series",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean checks the scaled cutoff, telescoping, geometric sums, the error majorant for all depths, one-step loss and nesting. Python checks exact small grid trees against jump recursion and realized ranks, a finite multilevel law with bias, two histories with opposite decisions, and sample parameter inequalities. The horizon comparison, probabilistic compression, multilevel error analysis, bit complexity and limit identity are paper proofs. This is not a full Lean formalization.",
+  "sources": [
+    {
+      "label": "Herbert Robbins at Amherst in 1990, recorded by F. Thomas Bruss and Thomas S. Ferguson in Journal of Applied Probability 30 (1993), pages 616-626, author version pages 1-2, equations (1.1) and (1.2)",
+      "url": "https://www.math.ucla.edu/~tom/papers/exprank.pdf"
+    }
+  ],
+  "archive_line": 24,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [
+    {
+      "key": "rank.geom-exact",
+      "status": "source",
+      "statement": "Closed dyadic sum.",
+      "path": "lean/Key.lean",
+      "lines": "32-35",
+      "requires": [],
+      "declaration": "SparseRank.geom_exact",
+      "module": "Key"
+    },
+    {
+      "key": "rank.rms-step",
+      "status": "source",
+      "statement": "Rescaled RMS majorant for one step.",
+      "path": "lean/Key.lean",
+      "lines": "37-41",
+      "requires": [
+        "rank.geom-exact"
+      ],
+      "declaration": "SparseRank.rms_step",
+      "module": "Key"
+    },
+    {
+      "key": "rank.work-step",
+      "status": "source",
+      "statement": "Work majorant for one step.",
+      "path": "lean/Key.lean",
+      "lines": "43-47",
+      "requires": [
+        "rank.geom-exact"
+      ],
+      "declaration": "SparseRank.work_step",
+      "module": "Key"
+    },
+    {
+      "key": "rank.group-bound",
+      "status": "source",
+      "statement": "Grouped multilevel differences.",
+      "path": "lean/Key.lean",
+      "lines": "66-76",
+      "requires": [],
+      "declaration": "SparseRank.group_bound",
+      "module": "Key"
+    },
+    {
+      "key": "rank.all-depths",
+      "status": "source",
+      "statement": "Natural-number majorant at all depths, not the full approximation theorem.",
+      "path": "lean/Key.lean",
+      "lines": "78-93",
+      "requires": [
+        "rank.group-bound",
+        "rank.rms-step"
+      ],
+      "declaration": "SparseRank.all_depths",
+      "module": "Key"
+    }
+  ],
+  "revision": "562538ed3f6c4659069415dfbe5ae6939f0bca1c"
+}

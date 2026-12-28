@@ -1,0 +1,32 @@
+{
+  "id": "colour-refinement-constant-gap",
+  "topic": "graphs",
+  "title": "A Constant Additive Gap for Distinguishing Graphs by Colour Refinement",
+  "zh": "颜色细化区分图的固定加性差距",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25161099"
+  ],
+  "repository": "https://github.com/zianyan233/colour-refinement-constant-gap",
+  "pdf": "paper/main.pdf",
+  "lean_files": 15,
+  "scope": "Answers the fixed-gap question in [Kiefer–de Mel, SODA 2026, §8](https://arxiv.org/pdf/2510.20802v1#page=39): for every n≥81, two simple n-vertex graphs are first distinguished in round n−66. Lean 4.33.1 checks the construction and first-distinction theorem; 66 is not claimed optimal.",
+  "scope_zh": "解答 [Kiefer–de Mel，SODA 2026，§8](https://arxiv.org/pdf/2510.20802v1#page=39) 的固定差距问题：对每个 n≥81，构造两张 n 顶点简单图，恰在第 n−66 轮首次被区分。Lean 4.33.1 核验构造与首次区分定理，不声称 66 最优。",
+  "verification": "Lean 4.33.1: all 11 modules compiled from fresh project output, 37 standard-only core axiom reports and three axiom-free Mathlib equivalences. Two exact Python checks for n = 81 to 200; 20 base schedules.",
+  "sources": [
+    {
+      "label": "SODA 2026 · Kiefer and de Mel",
+      "url": "https://doi.org/10.1137/1.9781611978971.18"
+    },
+    {
+      "label": "Authors’ full version · arXiv:2510.20802v1, §8, pp. 39–40",
+      "url": "https://arxiv.org/pdf/2510.20802v1#page=39"
+    }
+  ],
+  "archive_line": 135,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "92baafb17491e50474fe4e4d0338764a4413f071"
+}

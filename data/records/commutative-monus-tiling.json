@@ -1,0 +1,23 @@
+{
+  "id": "commutative-monus-tiling",
+  "topic": "logic",
+  "title": "Wang Tiles and Monus Extensions of Finite Commutative Semirings",
+  "zh": "王氏瓦片与有限交换半环的 Monus 扩张",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25133654"
+  ],
+  "repository": "https://github.com/zianyan233/commutative-monus-tiling",
+  "pdf": "paper/main.pdf",
+  "lean_files": 15,
+  "scope": "A separate tiling construction proves undecidability even for finite commutative inputs, for commuting or unrestricted, finite or unrestricted targets.",
+  "scope_zh": "独立的平铺归约证明，即使有限输入交换，嵌入判定仍不可判定。覆盖目标是否限定为有限或交换的四种组合。",
+  "verification": "15 Lean 4.33.1 modules with 54 standard-only axiom checks verify the finite-table and tiling bridges. The cited tiling undecidability and metacomputability steps are given in prose.",
+  "sources": [],
+  "archive_line": 168,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "6c5ed066da46e3bf371e64c7c0d8515b701be327"
+}

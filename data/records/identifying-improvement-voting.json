@@ -1,0 +1,32 @@
+{
+  "id": "identifying-improvement-voting",
+  "topic": "choice",
+  "title": "Identifying Voting Winners from Improvement Feedback",
+  "zh": "改进反馈下的选举胜者识别",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25155142"
+  ],
+  "repository": "https://github.com/zianyan233/identifying-improvement-voting",
+  "pdf": "paper/main.pdf",
+  "lean_files": 13,
+  "scope": "[Micha–Varsamis, ICML 2025, §7 first question.](https://raw.githubusercontent.com/mlresearch/v267/main/assets/micha25a/micha25a.pdf#page=9) For the exact, fixed known-kernel experiment, classifies positional and strict Condorcet winner identification. Some admissible bandwidth-t kernel preserves Borda exactly iff m≤4t−1 (m≥3).",
+  "scope_zh": "[Micha–Varsamis，ICML 2025，§7 第一问。](https://raw.githubusercontent.com/mlresearch/v267/main/assets/micha25a/micha25a.pdf#page=9) 给定固定已知反馈核和精确反馈，刻画位置计分与严格 Condorcet 胜者的可识别性；当 m≥3 时，存在能恢复 Borda 的带宽 t 核，当且仅当 m≤4t−1。",
+  "verification": "Lean 4 checks the identifiability theorems in the abstract ballot model and the bandwidth threshold in rank coordinates. The interface and finite-electorate interpretation are described in the manuscript.",
+  "sources": [
+    {
+      "label": "Micha–Varsamis, ICML 2025, §7 first question (p. 9)",
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/micha25a/micha25a.pdf#page=9"
+    },
+    {
+      "label": "Source paper in PMLR",
+      "url": "https://proceedings.mlr.press/v267/micha25a.html"
+    }
+  ],
+  "archive_line": 137,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "a3365a66a336b4cddcd25be916e891338d081cab"
+}

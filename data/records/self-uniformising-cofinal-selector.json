@@ -1,0 +1,28 @@
+{
+  "id": "self-uniformising-cofinal-selector",
+  "topic": "logic",
+  "title": "A self-uniformising cofinal selector on countable ordinals",
+  "zh": "可自我一致化的可数序数共终选择器",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25225346"
+  ],
+  "repository": "https://github.com/zianyan233/self-uniformising-cofinal-selector",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[LICS 2026 · Colcombet–Rabinovich, §6, Open Question 2 (p. 30:20)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/html/LIPIcs.LICS.2026.30/LIPIcs.LICS.2026.30.html#Thmopenquestion2). One cofinal selector makes its own monadic second-order expansion uniformising on countable ordinals, answering the existence question only. Lean checks the coding and least-witness core.",
+  "scope_zh": "[LICS 2026 · Colcombet–Rabinovich, §6, Open Question 2 (p. 30:20)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/html/LIPIcs.LICS.2026.30/LIPIcs.LICS.2026.30.html#Thmopenquestion2). 给出一个使其自身单子二阶扩展具有一致化性质的共终选择器；只回答存在性，不涉及判定问题。Lean 核验编码与最小见证引理。",
+  "verification": "Lean 4.33.1 checks cofinal sequences, coding and decoding, and least-witness selection; seven axiom queries report only standard axioms. The MSO syntax and ordinal interpretation are proved on paper. Exact Python fixtures check the coding and comparison rules.",
+  "sources": [
+    {
+      "label": "LICS 2026 · Colcombet–Rabinovich, §6, Open Question 2 (p. 30:20)",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/html/LIPIcs.LICS.2026.30/LIPIcs.LICS.2026.30.html#Thmopenquestion2"
+    }
+  ],
+  "archive_line": 109,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "ced341ba1e3ba4a878e603eb35c66f3f63832aac"
+}

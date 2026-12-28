@@ -1,0 +1,23 @@
+{
+  "id": "hedonic-pareto-large-ties",
+  "topic": "choice",
+  "title": "Finding Pareto Partitions with Large Ties",
+  "zh": "含大并列偏好的联盟帕累托分组",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25136822"
+  ],
+  "repository": "https://github.com/zianyan233/hedonic-pareto-large-ties",
+  "pdf": "paper/main.pdf",
+  "lean_files": 15,
+  "scope": "Pareto-optimal individually rational coalition partitions can be constructed in 2^k polynomial time when k exceptional agents and coalitions cover all ties of size ≥3. This answers the three indifference parameters in IJCAI 2026 article 5, Section 4. Width-three hardness is a credited consequence of earlier work.",
+  "scope_zh": "回答 IJCAI 2026 第 5 篇 §4 的三个无差别偏好参数：标记少量例外代理和联盟即可固定参数求解帕累托最优分组；并列宽度三的困难性注明已有出处。",
+  "verification": "14 Lean 4.33.1 modules and 84 standard-only reports verify prefix feasibility, exact counting and Pareto optimality. Independent clean Lean and exact Python replay passed; computation and source hardness are justified in the paper.",
+  "sources": [],
+  "archive_line": 185,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "e1ca1f4bf5f9c7623e21a057cb602155ef15dfab"
+}

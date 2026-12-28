@@ -1,0 +1,28 @@
+{
+  "id": "non-ferromagnetic-clique-maximizing-model",
+  "topic": "graphs",
+  "title": "A clique-maximizing model with a negative eigenvalue",
+  "zh": "具有负特征值的团极值模型",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25265344"
+  ],
+  "repository": "https://github.com/zianyan233/non-ferromagnetic-clique-maximizing-model",
+  "pdf": "paper/main.pdf",
+  "lean_files": 6,
+  "scope": "[Inventiones mathematicae 2020 · Sah–Sawhney–Stoner–Zhao, §1.4, converse after Theorem 1.14](https://arxiv.org/pdf/1809.09462v3#page=6). Refutes the converse for a fixed three-spin model, not arbitrary vertex fugacities. Lean checks the negative quadratic form and clique bound; equality and minimality are proved on paper.",
+  "scope_zh": "[Inventiones mathematicae 2020 · Sah–Sawhney–Stoner–Zhao, §1.4, converse after Theorem 1.14](https://arxiv.org/pdf/1809.09462v3#page=6). 以固定三自旋模型反驳逆命题，不涉及任意顶点逸度。Lean 核验负二次型与团界，取等条件和最小性见正文。",
+  "verification": "Lean 4.33.1 checks the negative quadratic form and the clique inequality with roots defined by their unique nonnegative values. Equality and spin minimality are proved on paper. Exact Python checks cover 1,100 small graphs and five larger examples. All 3 axiom queries report only standard axioms.",
+  "sources": [
+    {
+      "label": "Inventiones mathematicae 2020 · Sah–Sawhney–Stoner–Zhao, §1.4, converse after Theorem 1.14",
+      "url": "https://arxiv.org/pdf/1809.09462v3#page=6"
+    }
+  ],
+  "archive_line": 91,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "3b43d8cb013e8afa4e406f70db1e50a0a142f86f"
+}

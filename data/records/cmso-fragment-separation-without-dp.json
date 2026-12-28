@@ -1,0 +1,28 @@
+{
+  "id": "cmso-fragment-separation-without-dp",
+  "topic": "graphs",
+  "title": "Functionally Equivalent Annotated Parameters Can Define Different Logics",
+  "zh": "函数等价的带标注参数可以定义不同的逻辑",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25264627"
+  ],
+  "repository": "https://github.com/zianyan233/cmso-fragment-separation-without-dp",
+  "pdf": "paper/main.pdf",
+  "lean_files": 4,
+  "scope": "[LICS 2026 · Sau et al., §11, item 2 (p. 80:23), functional equivalence without dp](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.80/LIPIcs.LICS.2026.80.pdf#page=23). Separates the general CMSO implication without disjoint paths, not the two example pairs. Lean checks monotonicity, a translation and the separating sentence; the reverse translation is on paper.",
+  "scope_zh": "[LICS 2026 · Sau et al., §11, item 2 (p. 80:23), functional equivalence without dp](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.80/LIPIcs.LICS.2026.80.pdf#page=23). 在不含不交路径谓词的 CMSO 中反驳一般蕴涵，不处理两个指定实例。Lean 核验单调性、正向翻译与区分句，逆向翻译见正文。",
+  "verification": "Lean 4.33.1 checks the parameter bounds and monotonicity, the size-fragment translation, the back-and-forth obstruction and the separating sentence. The reverse translation and annotated-extension description are proved on paper. Python checks 1,100 graphs, 586,243 minor operations and three finite games. All 6 axiom queries report only standard axioms.",
+  "sources": [
+    {
+      "label": "LICS 2026 · Sau et al., §11, item 2 (p. 80:23), functional equivalence without dp",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.80/LIPIcs.LICS.2026.80.pdf#page=23"
+    }
+  ],
+  "archive_line": 95,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "c238a020d069b89c93c8adab7ad940faa0754149"
+}

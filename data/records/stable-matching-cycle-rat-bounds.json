@@ -1,0 +1,28 @@
+{
+  "id": "stable-matching-cycle-rat-bounds",
+  "topic": "choice",
+  "title": "Constant RAT-Degree Bounds for Stable Matching",
+  "zh": "Constant RAT-Degree Bounds for Stable Matching",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707190"
+  ],
+  "repository": "https://github.com/zianyan233/stable-matching-cycle-rat-bounds",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean proves the two possible partners on a local cycle, forcing the first choice by truncation or insertion, and a safe profitable witness from a common reference outcome and two forcing guarantees. Python enumerates partial matchings and completions for fixed cycle lists up to three by four and four by three, checks deferred acceptance, and tests all deviations on complete two by three profiles. The general embedding, knowledge counts, deferred acceptance invariant and small-side classification rely on the paper proof. This is not a full Lean formalization.",
+  "sources": [
+    {
+      "label": "Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, ACM EC 2025, extended version arXiv:2502.18805v3, Open Question 8.1, page 28",
+      "url": "https://arxiv.org/pdf/2502.18805v3"
+    }
+  ],
+  "archive_line": 46,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "e5ce15edb5f458574fee6a6a942eed7a220f4f36"
+}

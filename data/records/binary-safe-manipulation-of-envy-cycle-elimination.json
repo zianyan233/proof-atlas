@@ -1,0 +1,28 @@
+{
+  "id": "binary-safe-manipulation-of-envy-cycle-elimination",
+  "topic": "division",
+  "title": "The RAT-Degree of Envy-Cycle Elimination",
+  "zh": "The RAT-Degree of Envy-Cycle Elimination",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707310"
+  ],
+  "repository": "https://github.com/zianyan233/binary-safe-manipulation-of-envy-cycle-elimination",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean checks nine conditional lemmas on source sets, retention, acyclic priority, induction and safe gains. Python enumerates small additive profiles, all legal rotations, all stationary source maps for three agents with three goods, and two-good exceptions. The paper proves the allocation invariants, witness constructions, timing cases and general theorems. The mechanism and full results are not formalized in Lean.",
+  "sources": [
+    {
+      "label": "Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, ACM EC 2025, extended version, Open Question 5.2, page 11",
+      "url": "https://arxiv.org/pdf/2502.18805v3"
+    }
+  ],
+  "archive_line": 36,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "0bad4bf698267750eb7b3b604176afabac20fa72"
+}

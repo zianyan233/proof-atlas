@@ -1,0 +1,23 @@
+{
+  "id": "aaai-position-fair-allocation",
+  "topic": "division",
+  "title": "Position Fairness and the Instability of Nash-Optimal Allocations",
+  "zh": "位置公平与纳什最优分配的不稳定性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25139864"
+  ],
+  "repository": "https://github.com/zianyan233/aaai-position-fair-allocation",
+  "pdf": "paper/main.pdf",
+  "lean_files": 6,
+  "scope": "Answers both AAAI 2026 §7 questions. For three agents, the gap between Nash-optimal allocations may require arbitrarily many deletions. A scale-invariant PEF1 rule always produces an EF1 and integrally Pareto-optimal allocation. No polynomial-time claim.",
+  "scope_zh": "回答 AAAI 2026 §7 两问：三人情形下，两份纳什最优分配的差距可能需要删任意多件才能消除；存在保持估值独立缩放不变的 PEF1 规则，始终给出 EF1 且帕累托最优的整数分配。不主张多项式时间。",
+  "verification": "An independent fresh-project replay verified six Lean 4.33.1 modules, 61 axiom reports using only standard axioms, and two exact Python suites. The result concerns integral allocations and does not claim polynomial-time running time.",
+  "sources": [],
+  "archive_line": 155,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "88928bf2f5cae30b1b55bc8f669330d540596de7"
+}

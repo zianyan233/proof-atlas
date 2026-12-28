@@ -1,0 +1,23 @@
+{
+  "id": "efkx-ef1-fair-allocation",
+  "topic": "division",
+  "title": "Sharp Guarantees for Layered Drafting, Penalized Nash Welfare, and Fixed-Agent Exact EF1 with EFkX",
+  "zh": "Sharp Guarantees for Layered Drafting, Penalized Nash Welfare, and Fixed-Agent Exact EF1 with EFkX",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.24931478"
+  ],
+  "repository": "https://github.com/zianyan233/efkx-ef1-fair-allocation",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Selected algebraic or finite checks only. The general argument is on paper.",
+  "scope_zh": "局部代数引理或有限实例核验；一般论证依赖纸面证明。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 243,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "b07378612a57330d44ba5527dd98377c58545a5c"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "triply-exponential-cq-bases",
+  "topic": "logic",
+  "title": "Sharp growth of fitting CQ bases",
+  "zh": "拟合合取查询的最优三重指数基数",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25145574",
+    "10.5281/zenodo.25144034"
+  ],
+  "repository": "https://github.com/zianyan233/triply-exponential-cq-bases",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Matching worst-case orders after three logarithms, for three fixed-schema CQ classes admitting a finite basis. The upper bound allows arbitrary negatives; the lower bound needs one fixed seven-point negative. Counts basis members, not query size.",
+  "scope_zh": "固定签名下三类有限拟合基的最坏基数，上下界在取三次对数后同阶。上界允许任意负例，下界只需一个固定七点负例。结论针对成员数量，不是单条查询大小。",
+  "verification": "Lean 4.33.1 mathematical core: 174 declarations with only standard axioms. Paper-level asymptotic and cited-duality arguments were independently reviewed; exact Python checks accompany the preprint.",
+  "sources": [
+    {
+      "label": "JACM author version v3 · §3.3 and §5 (basis bounds)",
+      "url": "https://arxiv.org/pdf/2206.05080v3#page=24"
+    }
+  ],
+  "archive_line": 147,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "0c371da09b4343d6f5533630c4765503a2e27a18"
+}

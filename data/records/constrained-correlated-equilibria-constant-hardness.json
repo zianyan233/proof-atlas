@@ -1,0 +1,28 @@
+{
+  "id": "constrained-correlated-equilibria-constant-hardness",
+  "topic": "markets",
+  "title": "Constant-Accuracy Hardness of Constrained Correlated Equilibria",
+  "zh": "Constant-Accuracy Hardness of Constrained Correlated Equilibria",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25215994"
+  ],
+  "repository": "https://github.com/zianyan233/constrained-correlated-equilibria-constant-hardness",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[NeurIPS 2025 · Bernasconi–Castiglioni–Celli–Farina, §3.2, p. 8](https://arxiv.org/pdf/2506.01899v2#page=8). Constant-accuracy PPAD-hardness with two actions and at most two costs per player, for constrained CE and CCE. Three Lean checks cover arithmetic transfer, not the whole reduction.",
+  "scope_zh": "[NeurIPS 2025 · Bernasconi–Castiglioni–Celli–Farina, §3.2, p. 8](https://arxiv.org/pdf/2506.01899v2#page=8). 对每人两动作、至多两个成本约束的受限 CE/CCE，证明常数精度 PPAD-hard；三项 Lean 检查覆盖误差传递。",
+  "verification": "Constant-accuracy PPAD-hardness with two actions and at most two costs per player, for constrained CE and CCE. Three Lean checks cover arithmetic transfer, not the whole reduction.",
+  "sources": [
+    {
+      "label": "NeurIPS 2025 · Bernasconi–Castiglioni–Celli–Farina, §3.2, p. 8",
+      "url": "https://arxiv.org/pdf/2506.01899v2#page=8"
+    }
+  ],
+  "archive_line": 127,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "6c3af93d42d00e144f6052f0ae664c9f79b29095"
+}

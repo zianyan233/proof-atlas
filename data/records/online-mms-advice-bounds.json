@@ -1,0 +1,23 @@
+{
+  "id": "online-mms-advice-bounds",
+  "topic": "division",
+  "title": "Tightened Bounds for Online Maximin Share Allocations with Advice",
+  "zh": "Tightened Bounds for Online Maximin Share Allocations with Advice",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.24963161"
+  ],
+  "repository": "https://github.com/zianyan233/online-mms-advice-bounds",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Formalizes online arrival trees, `goodsMMS`/`choresMMS`, interval advice, and randomized oblivious allocators: proves deterministic 2-agent goods upper bound $5/8 < 12/19$, oblivious expected full-MMS exact optima ($1$ at $n=2$, $2$ at $n=3$), universal queue-weighted interval bound $(1+(47/17)(n-1)\\sqrt{Q})^{-1}$, and sharp chore removal threshold. Exact small-$n$ rational LPs are in `scripts/verify.py`.",
+  "scope_zh": "从在线到达树、`goodsMMS`/`choresMMS`、区间建议与无知随机分配器出发，证明 2 人确定性上界 $5/8 < 12/19$、无知期望满 MMS 最优值（$n=2$ 为 $1$、$n=3$ 为 $2$）、全维度队列加权区间下界 $(1+(47/17)(n-1)\\sqrt{Q})^{-1}$ 与坏物删除精确阈值。小 $n$ 精确有理 LP 在 `scripts/verify.py` 复现。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 200,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "bb41df55ae8e36dda01b9aedf7a7aca0d874877d"
+}

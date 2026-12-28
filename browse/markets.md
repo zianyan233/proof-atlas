@@ -1,0 +1,241 @@
+[Proof Atlas](../README.md) · [中文](../README.zh-CN.md) · [CSV](catalog.csv) · [Map](claims.md) · [Topics](README.md)
+
+# Games, mechanisms & markets · 博弈、机制设计与市场
+
+17 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+
+## A Query Lower Bound for Computing One Vector of Approximate XOS Median Prices (FOCS 2024 §§II, IV.E)
+
+A Query Lower Bound for Computing One Vector of Approximate XOS Median Prices（FOCS 2024 §§II, IV.E）
+
+**Lean module · 模块** · [Repository](https://github.com/zianyan233/xos-fixed-median-price-query-lower-bound) · [Record](../data/records/xos-fixed-median-price-query-lower-bound.json) · [PDF](https://github.com/zianyan233/xos-fixed-median-price-query-lower-bound/blob/b057b50df5b68e1aa592e5b65f381875af76742f/paper/main.pdf) · [Tree · 31 Lean](https://github.com/zianyan233/xos-fixed-median-price-query-lower-bound/tree/b057b50df5b68e1aa592e5b65f381875af76742f) · [10.5281/zenodo.25121768](https://doi.org/10.5281/zenodo.25121768)
+
+Yuanhongde Wang
+
+Proves a $2^{\Omega(\sqrt{m})}$ valuation-query lower bound for computing one approximate median price vector for two independent buyers (additive + monotone XOS), conditional on Babichenko's external Brouwer fixed-point query bound (`PaperAFP`).
+
+针对两位独立买家（加性 + 单调 XOS），在 Babichenko 外部 Brouwer 不动点查询下界（`PaperAFP`）条件下证明计算单一近似中位价向量的 $2^{\Omega(\sqrt{m})}$ 估值查询下界。
+
+## A sharp welfare bound for competitive information disclosure
+
+竞争性信息披露的紧福利损失界
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/sharp-competitive-information-disclosure) · [Record](../data/records/sharp-competitive-information-disclosure.json) · [PDF](https://github.com/zianyan233/sharp-competitive-information-disclosure/blob/45f34dd82415f798cf06f9fc65ce046c636d4fa4/paper/paper.pdf) · [Tree · 12 Lean](https://github.com/zianyan233/sharp-competitive-information-disclosure/tree/45f34dd82415f798cf06f9fc65ce046c636d4fa4) · [10.5281/zenodo.25530422](https://doi.org/10.5281/zenodo.25530422)
+
+Yuanhongde Wang
+
+Independent STOC 2026 problem-source preprint: sharp welfare loss factor $1 + \sqrt{2}$ in competitive information disclosure; Lean 4 scalar core and exact checks.
+
+独立 STOC 2026 问题源预印本：竞争性信息披露的精确福利损失因子为 $1 + \sqrt{2}$，附 Lean 4 标量核心与精确检验。
+
+## An Exact Sublinear-Exponent Characterization for Approximately Truthful Calibration Measures
+
+**Lean module · 模块** · [Repository](https://github.com/zianyan233/truthful-calibration-threshold) · [Record](../data/records/truthful-calibration-threshold.json) · [PDF](https://github.com/zianyan233/truthful-calibration-threshold/blob/eb8cc909c361800ce28c468bb97afc27aa2108e1/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/truthful-calibration-threshold/tree/eb8cc909c361800ce28c468bb97afc27aa2108e1) · [10.5281/zenodo.24934448](https://doi.org/10.5281/zenodo.24934448)
+
+Yuanhongde Wang
+
+Formalizes forecast transcripts, joint/product outcome laws, completeness, soundness, and approximate truthfulness, proving **Theorem 1** ($h(T)/T \to 0$ iff dichotomy), **Theorem 2** (finite certificate), and **Corollary 3** (sharp coefficient $((1+q)^T-1)^{-1}$). Note: Lemma 4 and Theorem 5 remain outside `EndToEnd.lean`.
+
+从预测转录、联合/乘积分布、完备性、可靠性与近似诚实定义出发，端到端证明 **Theorem 1**（$h(T)/T \to 0$ 充要二分）、**Theorem 2**（有限轮证书）与 **Corollary 3**（最优端点系数 $((1+q)^T-1)^{-1}$）。注：Lemma 4 与 Theorem 5 仍在 `EndToEnd.lean` 之外。
+
+## Calibrated Refinement Can Lower Revenue and Welfare at Every Pure Equilibrium
+
+校准细化可使所有纯均衡的收入与福利下降
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/calibrated-pacing-selection) · [Record](../data/records/calibrated-pacing-selection.json) · [PDF](https://github.com/zianyan233/calibrated-pacing-selection/blob/ec08983df6589fbd263622b894007d93d2a90e07/paper/main.pdf) · [Tree · 11 Lean](https://github.com/zianyan233/calibrated-pacing-selection/tree/ec08983df6589fbd263622b894007d93d2a90e07) · [10.5281/zenodo.25156454](https://doi.org/10.5281/zenodo.25156454)
+
+Yuanhongde Wang
+
+[Badanidiyuru, ICML 2026, Appendix C, question 5](https://raw.githubusercontent.com/mlresearch/v306/main/assets/badanidiyuru26a/badanidiyuru26a.pdf#page=18): An unbudgeted first-price MAX-CPA market with three advertisers and three users loses both revenue and welfare under calibrated refinement for every choice of pure equilibria. Also gives a sharp finite-K welfare floor. No universal equilibrium-existence claim.
+
+回答 [Badanidiyuru，ICML 2026，附录 C 第 5 问](https://raw.githubusercontent.com/mlresearch/v306/main/assets/badanidiyuru26a/badanidiyuru26a.pdf#page=18)的均衡选择部分：在三广告商、三用户的无预算一价 MAX-CPA 例子中，校准细化使任意纯均衡选择下的收入与福利均严格下降；另给出有限 K 的尖锐福利下界。不声称普遍存在纯均衡。
+
+**Reported checks** · Lean 4.33.1 checks the explicit all-selection pure-equilibrium comparison against all real unilateral multipliers, and the general finite-K welfare lower bound. The paper proves the parameter families, minimality, sharpness and nonattainment.
+
+[Source · Badanidiyuru, ICML 2026, Appendix C, question 5 (p. 18)](https://raw.githubusercontent.com/mlresearch/v306/main/assets/badanidiyuru26a/badanidiyuru26a.pdf#page=18)
+
+[Source · Source paper in PMLR](https://proceedings.mlr.press/v306/badanidiyuru26a.html)
+
+## Constant-Accuracy Hardness of Constrained Correlated Equilibria
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/constrained-correlated-equilibria-constant-hardness) · [Record](../data/records/constrained-correlated-equilibria-constant-hardness.json) · [PDF](https://github.com/zianyan233/constrained-correlated-equilibria-constant-hardness/blob/6c3af93d42d00e144f6052f0ae664c9f79b29095/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/constrained-correlated-equilibria-constant-hardness/tree/6c3af93d42d00e144f6052f0ae664c9f79b29095) · [10.5281/zenodo.25215994](https://doi.org/10.5281/zenodo.25215994)
+
+Yuanhongde Wang
+
+[NeurIPS 2025 · Bernasconi–Castiglioni–Celli–Farina, §3.2, p. 8](https://arxiv.org/pdf/2506.01899v2#page=8). Constant-accuracy PPAD-hardness with two actions and at most two costs per player, for constrained CE and CCE. Three Lean checks cover arithmetic transfer, not the whole reduction.
+
+[NeurIPS 2025 · Bernasconi–Castiglioni–Celli–Farina, §3.2, p. 8](https://arxiv.org/pdf/2506.01899v2#page=8). 对每人两动作、至多两个成本约束的受限 CE/CCE，证明常数精度 PPAD-hard；三项 Lean 检查覆盖误差传递。
+
+**Reported checks** · Constant-accuracy PPAD-hardness with two actions and at most two costs per player, for constrained CE and CCE. Three Lean checks cover arithmetic transfer, not the whole reduction.
+
+[Source · NeurIPS 2025 · Bernasconi–Castiglioni–Celli–Farina, §3.2, p. 8](https://arxiv.org/pdf/2506.01899v2#page=8)
+
+## Equilibrium Selection by the First Round of Regret Matching
+
+遗憾匹配首轮决定均衡选择
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/regret-matching-equilibrium-selection) · [Record](../data/records/regret-matching-equilibrium-selection.json) · [PDF](https://github.com/zianyan233/regret-matching-equilibrium-selection/blob/a5260f7e15fb4fdbad4b85247cc97256c5d5f3e8/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/regret-matching-equilibrium-selection/tree/a5260f7e15fb4fdbad4b85247cc97256c5d5f3e8) · [10.5281/zenodo.25223342](https://doi.org/10.5281/zenodo.25223342)
+
+Yuanhongde Wang
+
+[ICML 2025 · Ju et al., §3.2, Conjecture 3.1](https://raw.githubusercontent.com/mlresearch/v267/main/assets/ju25b/ju25b.pdf#page=4). A three-action game selects distinct equilibrium limits from different starts. Refutes the initialization-independent reading, not convergence of individual trajectories. Lean checks the core calculation.
+
+[ICML 2025 · Ju et al., §3.2, Conjecture 3.1](https://raw.githubusercontent.com/mlresearch/v267/main/assets/ju25b/ju25b.pdf#page=4). 三动作博弈从不同初始策略收敛到不同均衡。反驳与初始化无关的解读，不否定单条轨迹收敛。Lean 核验核心计算。
+
+**Reported checks** · Lean 4.33.1 checks the Nash segment, exact regret dynamics, convergence and distinct initialized limits; this does not cover Preference-CFR or an experimental claim.
+
+[Source · ICML 2025 · Ju et al., §3.2, Conjecture 3.1](https://raw.githubusercontent.com/mlresearch/v267/main/assets/ju25b/ju25b.pdf#page=4)
+
+## Exact Horizon-Free Myerson Revenue Caps and Regret Separations in Strategically Robust Bidding
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/exact-myerson-cap-bidding) · [Record](../data/records/exact-myerson-cap-bidding.json) · [PDF](https://github.com/zianyan233/exact-myerson-cap-bidding/blob/bf65e551f1b78426a697a7facaa5a78f5410a2f1/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/exact-myerson-cap-bidding/tree/bf65e551f1b78426a697a7facaa5a78f5410a2f1) · [10.5281/zenodo.24940178](https://doi.org/10.5281/zenodo.24940178)
+
+Yuanhongde Wang
+
+Selected algebraic or finite checks only. The general argument is on paper.
+
+局部代数引理或有限实例核验；一般论证依赖纸面证明。
+
+## Exact Tightness of the Repair-LP Template for Symmetric Approximate Nash Equilibria
+
+**Lean module · 模块** · [Repository](https://github.com/zianyan233/symmetric-nash-tightness) · [Record](../data/records/symmetric-nash-tightness.json) · [PDF](https://github.com/zianyan233/symmetric-nash-tightness/blob/6e60c306dfaf0647733afde87f75d29d8c7c0dbc/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/symmetric-nash-tightness/tree/6e60c306dfaf0647733afde87f75d29d8c7c0dbc) · [10.5281/zenodo.24934658](https://doi.org/10.5281/zenodo.24934658)
+
+Yuanhongde Wang
+
+Formalizes $[0,1]$ symmetric bimatrix games, simplex mixed strategies, $\varepsilon$-Nash regret, and Algorithm 2 prefix/repair-LP semantics, proving **Theorem 1** (exact threshold $T_{K,D}$ for all $K,D \ge 1$, rational $(K+3)$-action defeating game, and $\inf T_{K,D} = 1-1/\sqrt{2}$) and **Lemmas 3–4**. Note: Theorem 2, Lemma 5, Corollary 6, Theorem 7, and Proposition 8 remain outside `EndToEnd.lean`.
+
+从 $[0,1]$ 对称双矩阵博弈、单纯形混合策略、$\varepsilon$-Nash 遗憾值与 Algorithm 2 前缀/修复 LP 语义出发，端到端证明 **Theorem 1**（任意 $K,D \ge 1$ 精确阈值 $T_{K,D}$、$(K+3)$ 策略有理反例博弈与 $\inf T_{K,D} = 1-1/\sqrt{2}$）与 **Lemmas 3–4**。注：Theorem 2、Lemma 5、Corollary 6、Theorem 7 与 Proposition 8 仍在 `EndToEnd.lean` 之外。
+
+## Hidden Parities in Multi-Follower Bayesian Stackelberg Games
+
+多跟随者贝叶斯 Stackelberg 博弈中的隐藏奇偶性
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stackelberg-hidden-parities) · [Record](../data/records/stackelberg-hidden-parities.json) · [PDF](https://github.com/zianyan233/stackelberg-hidden-parities/blob/9d22dec91ecdbea7fece4cecfa5d2e87ec8f4db4/paper/main.pdf) · [Tree · 7 Lean](https://github.com/zianyan233/stackelberg-hidden-parities/tree/9d22dec91ecdbea7fece4cecfa5d2e87ec8f4db4) · [10.5281/zenodo.25140879](https://doi.org/10.5281/zenodo.25140879)
+
+Yuanhongde Wang
+
+Answers the action-feedback regret question in ICLR 2026 §5 for general joint type distributions: there is no uniform polynomial-in-game-size square-root regret bound, even with known payoffs. Independent follower types are outside scope.
+
+回答 ICLR 2026 §5 的动作反馈问题：在一般联合类型分布下，即使收益已知，也不存在对博弈规模只有多项式依赖的统一平方根遗憾界。未处理独立类型。
+
+**Reported checks** · Lean 4.33.1 + Mathlib: six modules and 71 standard-only axiom probes. Exact game and Bellman checks and an independent finite-policy verification. The private-tape to finite-policy-law passage is proved in the manuscript.
+
+[Source · ICLR 2026 · §5, p. 10](https://proceedings.iclr.cc/paper_files/paper/2026/file/abec40b2dce2284c2376a411de44e8f8-Paper-Conference.pdf#page=10)
+
+## Linear last-iterate convergence without restarts for two regret-matching algorithms
+
+两种遗憾匹配算法在不重启时的末次迭代线性收敛
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/regret-matching-linear-last-iterate) · [Record](../data/records/regret-matching-linear-last-iterate.json) · [PDF](https://github.com/zianyan233/regret-matching-linear-last-iterate/blob/bd2f7552ba8498e57ea91862f01b3ff4e14bc1d4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/regret-matching-linear-last-iterate/tree/bd2f7552ba8498e57ea91862f01b3ff4e14bc1d4) · [10.5281/zenodo.25707040](https://doi.org/10.5281/zenodo.25707040)
+
+Yuanhongde Wang
+
+ExRM+ and SPRM+ in fixed two-player zero-sum matrix games. Lean checks eight scalar lemmas, not the full theorem.
+
+固定二人零和矩阵博弈中的 ExRM+ 与 SPRM+。Lean 验证了 8 条标量引理，未形式化完整定理。
+
+**Reported checks** · Lean 4 checks eight scalar lemmas, not the full convergence theorem. Exact Python checks cover finite examples. The vector estimates, equilibrium error bound, limiting argument and worst-case lower bound are proved in the manuscript.
+
+[Source · ICLR 2025 · Cai et al., Section 7, p. 10: rates for non-restarted ExRM+ and SPRM+](https://proceedings.iclr.cc/paper_files/paper/2025/file/7c20cba1f6aeeb219f9f9cbdde5c7382-Paper-Conference.pdf#page=10)
+
+## Pairwise Shared Randomness in Matching Pennies
+
+配对共享随机性的猜硬币博弈
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dicey-matching-pennies-parity) · [Record](../data/records/dicey-matching-pennies-parity.json) · [PDF](https://github.com/zianyan233/dicey-matching-pennies-parity/blob/c6ae78b21e66383692b18135e5a29300ac6424d6/paper/main.pdf) · [Tree · 16 Lean](https://github.com/zianyan233/dicey-matching-pennies-parity/tree/c6ae78b21e66383692b18135e5a29300ac6424d6) · [10.5281/zenodo.25133650](https://doi.org/10.5281/zenodo.25133650)
+
+Yuanhongde Wang
+
+Proves the even-size formula of LICS 2026 Conjecture 36; an exact five-player counterexample defeats the proposed value for every odd size at least five. The new odd optima are not determined.
+
+证明 LICS 2026 猜想 36 的偶数公式；一个精确五人反例否定所有至少五人的奇数公式。并未确定新的奇数最优值。
+
+**Reported checks** · 16 Lean 4.33.1 modules with 50 standard-only axiom probes. Independently verified exact probability enumeration and warning-strict cold replay.
+
+## PDF
+
+匿名充电站选址的联合参数困难性
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/anonymous-charging-station-hardness) · [Record](../data/records/anonymous-charging-station-hardness.json) · [PDF](https://github.com/zianyan233/anonymous-charging-station-hardness/blob/9ff476e8fb83213f890a578526816db1c9762694/paper/main.pdf) · [Tree · 14 Lean](https://github.com/zianyan233/anonymous-charging-station-hardness/tree/9ff476e8fb83213f890a578526816db1c9762694) · [10.5281/zenodo.25136295](https://doi.org/10.5281/zenodo.25136295)
+
+Yuanhongde Wang
+
+Anonymous Charging Station Placement is W[1]-hard with range one and maximum degree four on connected bipartite graphs, answering the joint-parameter question in IJCAI 2026 article 9, §7. The construction gives a one-to-one correspondence with ordered cliques.
+
+回答 IJCAI 2026 第 9 篇 §7：即使图连通二分、最大度 4、续航距离 1，仅约束站点预算依然 W[1]-hard。
+
+**Reported checks** · 14 Lean 4.33.1 modules and 61 standard-only probes prove the physical graph construction and exact correspondence. Independent clean build and exact reachability-and-matching replay passed.
+
+## Polynomial Last-Iterate Convergence in Harmonic Games
+
+调和博弈中的末次迭代多项式收敛
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/harmonic-games-sublinear-ftrl-plus) · [Record](../data/records/harmonic-games-sublinear-ftrl-plus.json) · [PDF](https://github.com/zianyan233/harmonic-games-sublinear-ftrl-plus/blob/ae5b1cc4f2949a8f3fba19756a349f8ea7529857/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/harmonic-games-sublinear-ftrl-plus/tree/ae5b1cc4f2949a8f3fba19756a349f8ea7529857) · [10.5281/zenodo.25277085](https://doi.org/10.5281/zenodo.25277085)
+
+Yuanhongde Wang
+
+[NeurIPS 2024 · Legacci–Mertikopoulos–Papadimitriou–Piliouras–Pradelski, §5, p. 10](https://proceedings.neurips.cc/paper_files/paper/2024/file/df5a8051be8bf4eaaabceb67c6d48332-Paper-Conference.pdf#page=10). A six-player counterexample to the unrestricted linear-rate conjecture. Lean verifies the core counterexample and all-time distance bounds; the asymptotic rate and higher-order family are proved in the paper.
+
+[NeurIPS 2024 · Legacci–Mertikopoulos–Papadimitriou–Piliouras–Pradelski, §5, p. 10](https://proceedings.neurips.cc/paper_files/paper/2024/file/df5a8051be8bf4eaaabceb67c6d48332-Paper-Conference.pdf#page=10). 给出无条件线性收敛猜想的六人反例。Lean 核验核心反例和全时距离界；渐近速率及高阶构造见正文。
+
+**Reported checks** · Lean 4.33.1 verifies the six-player game and trajectory, all-time two-sided distance bounds and failure of geometric convergence. The asymptotic equivalent, gap estimates and higher-order family are proved in the manuscript, not in Lean.
+
+[Source · NeurIPS 2024 · Legacci, Mertikopoulos, Papadimitriou, Piliouras and Pradelski, §5, p. 10, linear-rate conjecture](https://proceedings.neurips.cc/paper_files/paper/2024/file/df5a8051be8bf4eaaabceb67c6d48332-Paper-Conference.pdf#page=10)
+
+## Strong Nash Stability Under Shapley Sharing
+
+Shapley 分配下的强纳什稳定性
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/shapley-strong-stability) · [Record](../data/records/shapley-strong-stability.json) · [PDF](https://github.com/zianyan233/shapley-strong-stability/blob/df15a9c4a26d7f54327f360dab25ecded0dd9e93/paper/main.pdf) · [Tree · 13 Lean](https://github.com/zianyan233/shapley-strong-stability/tree/df15a9c4a26d7f54327f360dab25ecded0dd9e93) · [10.5281/zenodo.25134905](https://doi.org/10.5281/zenodo.25134905)
+
+Yuanhongde Wang
+
+Answers IJCAI 2026 article 60 §6 computational tractability for compact signed pair representations: Σ₂P-complete existence, coNP-complete verification, and #·coNP-complete counting. Explicit tables are a different model.
+
+回答 IJCAI 2026 第 60 篇 §6 的紧凑带符号二元输入问题：存在性 Σ₂P 完全，验证 coNP 完全，计数 #·coNP 完全。显式表是不同输入模型。
+
+**Reported checks** · Thirteen Lean 4.33.1 modules and 38 standard-only probes check the exact reduction, including a bijection of assignments and solutions. Complexity translations are justified in the paper; four exact Python checks and cold hostile review passed.
+
+## Sublinear Welfare Approximation for Truthful Auctions with Online Supply
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/record-surplus-auctions-online-supply-welfare) · [Record](../data/records/record-surplus-auctions-online-supply-welfare.json) · [PDF](https://github.com/zianyan233/record-surplus-auctions-online-supply-welfare/blob/0214ba9e520c7775950fae3cc814e10e71c3f18f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/record-surplus-auctions-online-supply-welfare/tree/0214ba9e520c7775950fae3cc814e10e71c3f18f) · [10.5281/zenodo.25707042](https://doi.org/10.5281/zenodo.25707042)
+
+Yuanhongde Wang
+
+Independent preprint with partial Lean checks.
+
+独立预印本，Lean 仅验证部分引理。
+
+**Reported checks** · Lean 4.37.0 with Std proves the integer fixed-menu utility comparison, truthful score, DSIC and IR inequalities, a score gap bound and pairwise exclusion. Python checks deviations and welfare gaps on finite grids, truncated first-hit identities, target probabilities and small exact color mixtures. The general real-valued auction, sampling analysis, matching argument and asymptotic guarantee rely on the paper proof, not a full Lean formalization.
+
+[Source · Nikhil R. Devanur, Balasubramanian Sivan and Vasilis Syrgkanis, SODA 2018, pp. 753-769, author version Section 4, p. 19, Randomized mechanisms](https://pages.cs.wisc.edu/~balu2901/papers/2018/impossibilities_online.pdf)
+
+## The exact price of non-discrimination near a linear payment ratio
+
+线性支付比例附近的非歧视合约代价
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/linear-payment-ratio-contracts) · [Record](../data/records/linear-payment-ratio-contracts.json) · [PDF](https://github.com/zianyan233/linear-payment-ratio-contracts/blob/87cc56d7f576cdf4804ab0e814438dff8329f24b/paper/main.pdf) · [Tree · 18 Lean](https://github.com/zianyan233/linear-payment-ratio-contracts/tree/87cc56d7f576cdf4804ab0e814438dff8329f24b) · [10.5281/zenodo.25136820](https://doi.org/10.5281/zenodo.25136820)
+
+Yuanhongde Wang
+
+The price of β-nondiscrimination in monotone submodular single-project contracts has an exact finite formula when β²≥(n−2)⌈(n−1)/2⌉. Every proportional regime β/n→ρ>0 has an explicit quartic limit. Answers the near-n question in IJCAI 2026 article 376, Section 6.
+
+回答 IJCAI 2026 第 376 篇 §6：给出非歧视支付比例接近 n 时的精确有限公式；β/n→ρ 的极限由四次方程刻画，含 β=n。
+
+**Reported checks** · 18 Lean 4.33.1 modules and 86 standard-only reports verify the finite price, lower-bound examples, and proportional limit. Two exact Python scripts and independent clean replay passed.
+
+## Verifying Nash equilibrium in multi-sender persuasion
+
+多发送者说服中的纳什均衡验证
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/multi-sender-persuasion-conp-hardness) · [Record](../data/records/multi-sender-persuasion-conp-hardness.json) · [PDF](https://github.com/zianyan233/multi-sender-persuasion-conp-hardness/blob/5f49a2bb676937fd74b3bc76fb7e19a7891c1b66/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/multi-sender-persuasion-conp-hardness/tree/5f49a2bb676937fd74b3bc76fb7e19a7891c1b66) · [10.5281/zenodo.25226399](https://doi.org/10.5281/zenodo.25226399)
+
+Yuanhongde Wang
+
+[ICML 2024 · Hossain et al., §3.1, p. 5, equilibrium verification conjecture](https://raw.githubusercontent.com/mlresearch/v235/main/assets/hossain24c/hossain24c.pdf#page=5). Verifying a given profile is coNP-hard even for two senders and three actions; with fixed priority tie-breaking it is coNP-complete. Lean checks the exact-one reduction for a pure best-action selector.
+
+[ICML 2024 · Hossain et al., §3.1, p. 5, equilibrium verification conjecture](https://raw.githubusercontent.com/mlresearch/v235/main/assets/hossain24c/hossain24c.pdf#page=5). 即使只有两个发送者、三个行动，验证给定策略组仍是 coNP-hard；固定优先级处理平局时达到 coNP-complete。Lean 核验核心归约。
+
+**Reported checks** · Lean 4.33.1 checks the exact-one reduction and Nash equivalence over real policies for a pure best-action selector. Complexity, mixed ties, local deviations, the alternative construction and membership are proved on paper. Sixteen axiom reports use only standard axioms.
+
+[Source · ICML 2024 · Hossain et al., §3.1, p. 5, equilibrium verification conjecture](https://raw.githubusercontent.com/mlresearch/v235/main/assets/hossain24c/hossain24c.pdf#page=5)

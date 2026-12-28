@@ -1,0 +1,23 @@
+{
+  "id": "dagstuhl-atoms-chordal-vertex-deletion",
+  "topic": "graphs",
+  "title": "Chordal Vertex Deletion Separates Atoms from Graphs Without Simplicial Vertices (Dagstuhl 25041 §4.3)",
+  "zh": "Chordal Vertex Deletion Separates Atoms from Graphs Without Simplicial Vertices（Dagstuhl 25041 §4.3）",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.25120743"
+  ],
+  "repository": "https://github.com/zianyan233/dagstuhl-atoms-chordal-vertex-deletion",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Resolves Dagstuhl 25041 §4.3: proves Chordal Vertex Deletion strictly separates clique-cutset atoms from graphs without simplicial vertices, with Lean 4 formalization and exhaustive small-graph verification.",
+  "scope_zh": "解决 Dagstuhl 25041 §4.3：证明弦图点删问题（Chordal Vertex Deletion）严格分离无团割原子与无单纯顶点图类，附 Lean 4 形式化与穷举小图验证。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 206,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "0c6fca3c7191db1b3bcc2cb32d0c09d62188786d"
+}

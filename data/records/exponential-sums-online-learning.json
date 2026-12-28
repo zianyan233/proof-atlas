@@ -1,0 +1,28 @@
+{
+  "id": "exponential-sums-online-learning",
+  "topic": "learning",
+  "title": "Exponential sums attain the full minimax loss in online learning of smooth functions",
+  "zh": "指数和达到光滑函数在线学习的完整极小极大损失",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554560"
+  ],
+  "repository": "https://github.com/zianyan233/exponential-sums-online-learning",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[COLT 2026 · Xie, §5, exponential sums (PDF p. 13)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/xie26a/xie26a.pdf#page=13). Answers the exponential-sum conjecture for signed real coefficients and exact feedback, not the separate trigonometric conjecture. Lean verifies comparisons and conditional equalities; interpolation is proved in the manuscript.",
+  "scope_zh": "[COLT 2026 · Xie, §5, exponential sums (PDF p. 13)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/xie26a/xie26a.pdf#page=13). 解决精确反馈与带符号实系数口径下的指数和分问，不包含三角多项式。Lean 核验比较和条件等式，插值步骤见正文。",
+  "verification": "Lean 4.33.1 and Mathlib check the minimax comparison polynomial ≤ exponential ≤ full, and the conditional equality under a polynomial benchmark or scaled interpolation. The paper proves the interpolation step and the positive-integer extension. Exact rational tests supplement the proof.",
+  "sources": [
+    {
+      "label": "COLT 2026 · Xie, §5, exponential sums (PDF p. 13)",
+      "url": "https://raw.githubusercontent.com/mlresearch/v336/main/assets/xie26a/xie26a.pdf#page=13"
+    }
+  ],
+  "archive_line": 87,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "1132c4aab919439d1b49d0311582e29eb14eabb7"
+}

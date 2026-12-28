@@ -1,0 +1,32 @@
+{
+  "id": "supported-permutation-bijection",
+  "topic": "structure",
+  "title": "A bijective proof for marked permutation factorizations",
+  "zh": "带指定交集的置换分解双射",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25151743"
+  ],
+  "repository": "https://github.com/zianyan233/supported-permutation-bijection",
+  "pdf": "paper/main.pdf",
+  "lean_files": 16,
+  "scope": "Answers [Karp–Purbhoo, Problem 5.24](https://arxiv.org/pdf/2309.04645v2#page=67) ([JAMS, in press](https://doi.org/10.1090/jams/1087)) by swapping the two prescribed cycle types while preserving the product, full union and specified intersection. No efficiency claim.",
+  "scope_zh": "解答 [Karp–Purbhoo 问题 5.24](https://arxiv.org/pdf/2309.04645v2#page=67)（[JAMS 待刊](https://doi.org/10.1090/jams/1087)）：交换两因子的指定循环型，保持乘积、支撑并集与指定交集；不主张高效。",
+  "verification": "The Lean 4 theorem checks the equivalence of the marked factorization sets. The reference map and its full-fiber search are separate; the claim does not require an efficient algorithm.",
+  "sources": [
+    {
+      "label": "Karp–Purbhoo, Problem 5.24 (arXiv v2, p. 67)",
+      "url": "https://arxiv.org/pdf/2309.04645v2#page=67"
+    },
+    {
+      "label": "Source article: Journal of the American Mathematical Society, in press",
+      "url": "https://doi.org/10.1090/jams/1087"
+    }
+  ],
+  "archive_line": 140,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "0357604ad1bb96b7ed7a5673d11599f28a9d3e60"
+}

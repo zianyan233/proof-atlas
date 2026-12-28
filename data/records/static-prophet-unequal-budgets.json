@@ -1,0 +1,28 @@
+{
+  "id": "static-prophet-unequal-budgets",
+  "topic": "online",
+  "title": "Static Thresholds for the Prophet Secretary Problem with Unequal Budgets",
+  "zh": "Static Thresholds for the Prophet Secretary Problem with Unequal Budgets",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707322"
+  ],
+  "repository": "https://github.com/zianyan233/static-prophet-unequal-budgets",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean proves a rational prefix crossing implication under sign and tail hypotheses and a rational payoff transfer under stated bounds. Python checks 766 Poisson calibration enclosures, 954 fixed-demand grid comparisons, 306 finite formula identities and a three-item counterexample with exact arithmetic. The probability model, log-concavity argument, sharpness, limits and demand characterization including termination rely on the paper proof. This is not a full Lean formalization.",
+  "sources": [
+    {
+      "label": "Mathieu Molina, Nicolas Gast, Patrick Loiseau and Vianney Perchet, SODA 2025, extended version arXiv 2408.07616v2, Section 6, page 18, unnumbered open question",
+      "url": "https://arxiv.org/pdf/2408.07616v2#page=18"
+    }
+  ],
+  "archive_line": 34,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "3cc78185c28139a88a1cc89f9e52d2ffa6e00bc3"
+}

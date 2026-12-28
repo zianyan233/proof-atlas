@@ -1,0 +1,113 @@
+{
+  "id": "erdos23-local-balance",
+  "topic": "graphs",
+  "title": "Locally Balanced Weighted Three-Colourings for Erdős Problem #23",
+  "zh": "Locally Balanced Weighted Three-Colourings for Erdős Problem #23",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25120749"
+  ],
+  "repository": "https://github.com/zianyan233/erdos23-local-balance",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Partial result for Erdős #23: proves the exact $1/25$ weighted bipartization bound for locally balanced weighted three-colourable triangle-free graphs (general #23 remains open).",
+  "scope_zh": "Erdős #23 部分结果：证明局部平衡加权三色无三角图满足精确 $1/25$ 二分删边界（一般 #23 仍开放）。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 224,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [
+    {
+      "key": "e23.low",
+      "status": "source",
+      "statement": "low: the case edge / 3 at most 1/25.",
+      "path": "lean/Tripartite.lean",
+      "lines": "288",
+      "requires": [],
+      "declaration": "LocalBalance23.Graph.low",
+      "module": "Tripartite"
+    },
+    {
+      "key": "e23.large",
+      "status": "source",
+      "statement": "large: some vertex has m at least 3/10.",
+      "path": "lean/Tripartite.lean",
+      "lines": "216",
+      "requires": [],
+      "declaration": "LocalBalance23.Graph.large",
+      "module": "Tripartite"
+    },
+    {
+      "key": "e23.avg",
+      "status": "source",
+      "statement": "avg_bound: upper estimate on average cut cost.",
+      "path": "lean/Tripartite.lean",
+      "lines": "449-455",
+      "requires": [],
+      "declaration": "LocalBalance23.Graph.avg_bound",
+      "module": "Tripartite"
+    },
+    {
+      "key": "e23.mask",
+      "status": "source",
+      "statement": "mask_cauchy: masked quadratic estimate.",
+      "path": "lean/Tripartite.lean",
+      "lines": "525-533",
+      "requires": [],
+      "declaration": "LocalBalance23.Graph.mask_cauchy",
+      "module": "Tripartite"
+    },
+    {
+      "key": "e23.mix",
+      "status": "source",
+      "statement": "mix_lower: integrate the masked bound to lower-bound mix.",
+      "path": "lean/Tripartite.lean",
+      "lines": "580-585",
+      "requires": [
+        "e23.mask"
+      ],
+      "declaration": "LocalBalance23.Graph.mix_lower",
+      "module": "Tripartite"
+    },
+    {
+      "key": "e23.tangent",
+      "status": "source",
+      "statement": "tangent_sum: summed tangent estimate under the pointwise bound.",
+      "path": "lean/Tripartite.lean",
+      "lines": "587-595",
+      "requires": [],
+      "declaration": "LocalBalance23.Graph.tangent_sum",
+      "module": "Tripartite"
+    },
+    {
+      "key": "e23.finish",
+      "status": "source",
+      "statement": "finish23: scalar implication yielding cost at most 1/25.",
+      "path": "lean/Tripartite.lean",
+      "lines": "98-103",
+      "requires": [],
+      "declaration": "finish23",
+      "module": "Tripartite"
+    },
+    {
+      "key": "e23.bound",
+      "status": "source",
+      "statement": "exact_bound: weighted 1/25 for a locally balanced proper three-colouring. Not unrestricted Erdos 23.",
+      "path": "lean/Tripartite.lean",
+      "lines": "597-611",
+      "requires": [
+        "e23.low",
+        "e23.large",
+        "e23.avg",
+        "e23.mix",
+        "e23.tangent",
+        "e23.finish"
+      ],
+      "declaration": "LocalBalance23.Graph.exact_bound",
+      "module": "Tripartite"
+    }
+  ],
+  "revision": "058ba2952e71fc619c6fc35410097762b4ae1d19"
+}

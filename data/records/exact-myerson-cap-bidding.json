@@ -1,0 +1,23 @@
+{
+  "id": "exact-myerson-cap-bidding",
+  "topic": "markets",
+  "title": "Exact Horizon-Free Myerson Revenue Caps and Regret Separations in Strategically Robust Bidding",
+  "zh": "Exact Horizon-Free Myerson Revenue Caps and Regret Separations in Strategically Robust Bidding",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.24940178"
+  ],
+  "repository": "https://github.com/zianyan233/exact-myerson-cap-bidding",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Selected algebraic or finite checks only. The general argument is on paper.",
+  "scope_zh": "局部代数引理或有限实例核验；一般论证依赖纸面证明。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 248,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "bf65e551f1b78426a697a7facaa5a78f5410a2f1"
+}

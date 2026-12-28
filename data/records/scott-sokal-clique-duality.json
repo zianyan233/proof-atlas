@@ -1,0 +1,28 @@
+{
+  "id": "scott-sokal-clique-duality",
+  "topic": "graphs",
+  "title": "Clique sums and planar duality for inverse powers of spanning-tree polynomials",
+  "zh": "Clique sums and planar duality for inverse powers of spanning-tree polynomials",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25216004"
+  ],
+  "repository": "https://github.com/zianyan233/scott-sokal-clique-duality",
+  "pdf": "paper/main.pdf",
+  "lean_files": 9,
+  "scope": "[Acta Mathematica · Scott–Sokal, §7.1 remarks (1)–(2), pp. 376–377](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf#page=54). Proves clique-sum closure and gives planar-duality counterexamples for non-half-integer exponents above one. The 34 Lean checks cover abstract finite differences and an octahedral certificate.",
+  "scope_zh": "[Acta Mathematica · Scott–Sokal, §7.1 remarks (1)–(2), pp. 376–377](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf#page=54). 证明任意阶团和封闭，并给出大于 1 的非半整数指数下平面对偶失效的反例。34 项 Lean 检查覆盖抽象有限差分和八面体证书。",
+  "verification": "Proves clique-sum closure and gives planar-duality counterexamples for non-half-integer exponents above one. The 34 Lean checks cover abstract finite differences and an octahedral certificate.",
+  "sources": [
+    {
+      "label": "Acta Mathematica · Scott–Sokal, §7.1 remarks (1)–(2), pp. 376–377",
+      "url": "https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf#page=54"
+    }
+  ],
+  "archive_line": 125,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "65b016d64abaef56fd0a572e2d54255c602d771b"
+}

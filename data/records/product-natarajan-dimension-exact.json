@@ -1,0 +1,23 @@
+{
+  "id": "product-natarajan-dimension-exact",
+  "topic": "learning",
+  "title": "The exact Natarajan dimension of a Cartesian product",
+  "zh": "笛卡尔积的精确 Natarajan 维数",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554455"
+  ],
+  "repository": "https://github.com/zianyan233/product-natarajan-dimension-exact",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Exact formula and sharp range for the Natarajan dimension of a Cartesian product (Hanneke–Moran–Waknine, COLT 2024 Open Question 6), with Lean 4 + Mathlib proof and exact checks.",
+  "scope_zh": "笛卡尔积 Natarajan 维数的精确公式与紧范围（Hanneke–Moran–Waknine，COLT 2024 开放问题 6），附 Lean 4 + Mathlib 证明与精确检验。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 77,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "1b346ac99966bc16e78c10b831348eea57f0e03f"
+}

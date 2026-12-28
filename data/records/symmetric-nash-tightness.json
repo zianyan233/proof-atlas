@@ -1,0 +1,23 @@
+{
+  "id": "symmetric-nash-tightness",
+  "topic": "markets",
+  "title": "Exact Tightness of the Repair-LP Template for Symmetric Approximate Nash Equilibria",
+  "zh": "Exact Tightness of the Repair-LP Template for Symmetric Approximate Nash Equilibria",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.24934658"
+  ],
+  "repository": "https://github.com/zianyan233/symmetric-nash-tightness",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "Formalizes $[0,1]$ symmetric bimatrix games, simplex mixed strategies, $\\varepsilon$-Nash regret, and Algorithm 2 prefix/repair-LP semantics, proving **Theorem 1** (exact threshold $T_{K,D}$ for all $K,D \\ge 1$, rational $(K+3)$-action defeating game, and $\\inf T_{K,D} = 1-1/\\sqrt{2}$) and **Lemmas 3–4**. Note: Theorem 2, Lemma 5, Corollary 6, Theorem 7, and Proposition 8 remain outside `EndToEnd.lean`.",
+  "scope_zh": "从 $[0,1]$ 对称双矩阵博弈、单纯形混合策略、$\\varepsilon$-Nash 遗憾值与 Algorithm 2 前缀/修复 LP 语义出发，端到端证明 **Theorem 1**（任意 $K,D \\ge 1$ 精确阈值 $T_{K,D}$、$(K+3)$ 策略有理反例博弈与 $\\inf T_{K,D} = 1-1/\\sqrt{2}$）与 **Lemmas 3–4**。注：Theorem 2、Lemma 5、Corollary 6、Theorem 7 与 Proposition 8 仍在 `EndToEnd.lean` 之外。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 198,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "6e60c306dfaf0647733afde87f75d29d8c7c0dbc"
+}

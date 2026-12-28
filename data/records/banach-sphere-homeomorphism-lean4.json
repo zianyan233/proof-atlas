@@ -1,0 +1,23 @@
+{
+  "id": "banach-sphere-homeomorphism-lean4",
+  "topic": "analysis",
+  "title": "A Machine-Checked Proof in Lean 4 that Every Infinite-Dimensional Banach Space is Homeomorphic to Its Unit Sphere",
+  "zh": "A Machine-Checked Proof in Lean 4 that Every Infinite-Dimensional Banach Space is Homeomorphic to Its Unit Sphere",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.24931561"
+  ],
+  "repository": "https://github.com/zianyan233/banach-sphere-homeomorphism-lean4",
+  "pdf": "paper/main.pdf",
+  "lean_files": 3,
+  "scope": "Complete end-to-end formalization in Lean 4 of the Klee / Bessaga–Pełczyński homeomorphism between every infinite-dimensional Banach space and its unit sphere.",
+  "scope_zh": "在 Lean 4 中完整端到端形式化证明任意无穷维 Banach 空间同胚于其单位球面（Klee / Bessaga–Pełczyński 定理）。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 217,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "98d0d0518a1a8a0b04ab3af7bcc1f9193ead0627"
+}

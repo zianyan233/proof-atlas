@@ -1,0 +1,28 @@
+{
+  "id": "amenable-infinite-ordered-products",
+  "topic": "analysis",
+  "title": "Infinite ordered products in amenable groups",
+  "zh": "可均群中的无穷有序乘积",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554445"
+  ],
+  "repository": "https://github.com/zianyan233/amenable-infinite-ordered-products",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Partial results on Kra–Moreira–Richter–Robertson (JAMS 2024, Question 8.6): infinite ordered products in amenable groups, with scoped Lean checks.",
+  "scope_zh": "Kra–Moreira–Richter–Robertson（JAMS 2024，问题 8.6）部分结果：可均群中的无穷有序乘积，附限定范围 Lean 核验。",
+  "verification": "Exact finite replay and Lean 4.33.1 checks of the extraction and final matching implications; the analytic proof is not fully formalized.",
+  "sources": [
+    {
+      "label": "JAMS 2024 · Kra–Moreira–Richter–Robertson, §8.3, Question 8.6",
+      "url": "https://par.nsf.gov/servlets/purl/10501685#page=43"
+    }
+  ],
+  "archive_line": 73,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "cf77313969c6ef7d34deaa08f562275930672597"
+}

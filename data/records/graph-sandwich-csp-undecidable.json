@@ -1,0 +1,28 @@
+{
+  "id": "graph-sandwich-csp-undecidable",
+  "topic": "graphs",
+  "title": "Recognizing Graph Sandwich CSPs Is Undecidable",
+  "zh": "识别图夹层问题是否为 CSP 不可判定",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25222656"
+  ],
+  "repository": "https://github.com/zianyan233/graph-sandwich-csp-undecidable",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[SODA 2026 · Bodirsky–Guzmán-Pro, full version §10](https://arxiv.org/html/2510.09128v2#S10). Undecidability of recognizing graph sandwich CSPs from finite forbidden induced-subgraph lists, even if all obstructions are point-determining. Lean checks the local obstruction and transfer lemmas.",
+  "scope_zh": "[SODA 2026 · Bodirsky–Guzmán-Pro, full version §10](https://arxiv.org/html/2510.09128v2#S10). 从有限集诱导禁图识别图夹层决策语言是否等于固定二色边模板的 CSP 不可判定，即使禁图均为点可区分图；Lean 核对局部构造与转移。",
+  "verification": "Lean 4.33.1 checks the bounded point-determining obstruction compiler, transfer under cofinality, and abstract tile-guard lemmas; the full tiling reduction is in the paper.",
+  "sources": [
+    {
+      "label": "SODA 2026 · Bodirsky–Guzmán-Pro, full version §10, second question",
+      "url": "https://arxiv.org/html/2510.09128v2#S10"
+    }
+  ],
+  "archive_line": 118,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "48afdd0c06aea863b1dc8784eb1bf32e1817a02b"
+}

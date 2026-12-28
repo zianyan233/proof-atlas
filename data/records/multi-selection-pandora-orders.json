@@ -1,0 +1,23 @@
+{
+  "id": "multi-selection-pandora-orders",
+  "topic": "online",
+  "title": "Unbounded Backup Identities and Logarithmic Inspection Menus in Multi-Selection Pandora Search",
+  "zh": "Unbounded Backup Identities and Logarithmic Inspection Menus in Multi-Selection Pandora Search",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.24963619"
+  ],
+  "repository": "https://github.com/zianyan233/multi-selection-pandora-orders",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Formalizes finite-support multi-selection Pandora's box instances, Bellman optima ($V_h, O_1, O_2$, menus, committing, fixed-sample), sharp $r/h$ closed-claim budget and reserve ratios, $0$ fixed-sample infimum, universal $[1-2e^{-2}, 30/31]$ ($O_1$) and $[1-2e^{-2}, 8/9]$ (committing) bounds. The 4-box minimax DP ($509633437/513515137$) and unbounded $m \\in \\{1,3,4,6\\}$ checks are in `scripts/verify.py`.",
+  "scope_zh": "从有限支集多选 Pandora 盒子与策略树出发，形式化 Bellman 最优值（$V_h, O_1, O_2$、菜单、committing、固定样本）、精确 $r/h$ 闭盒预算与预留比值、固定非自适应下确界 $0$ 及 $[1-2e^{-2}, 30/31]$（$O_1$）与 $[1-2e^{-2}, 8/9]$（committing）界。4 盒极大极小 DP（$509633437/513515137$）与无界族有限检验在 `scripts/verify.py` 复现。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 201,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "8c000cf7d6557c56f9f047de9afae031bf780a86"
+}

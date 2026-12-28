@@ -1,0 +1,28 @@
+{
+  "id": "record-surplus-auctions-online-supply-welfare",
+  "topic": "markets",
+  "title": "Sublinear Welfare Approximation for Truthful Auctions with Online Supply",
+  "zh": "Sublinear Welfare Approximation for Truthful Auctions with Online Supply",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707042"
+  ],
+  "repository": "https://github.com/zianyan233/record-surplus-auctions-online-supply-welfare",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean 4.37.0 with Std proves the integer fixed-menu utility comparison, truthful score, DSIC and IR inequalities, a score gap bound and pairwise exclusion. Python checks deviations and welfare gaps on finite grids, truncated first-hit identities, target probabilities and small exact color mixtures. The general real-valued auction, sampling analysis, matching argument and asymptotic guarantee rely on the paper proof, not a full Lean formalization.",
+  "sources": [
+    {
+      "label": "Nikhil R. Devanur, Balasubramanian Sivan and Vasilis Syrgkanis, SODA 2018, pp. 753-769, author version Section 4, p. 19, Randomized mechanisms",
+      "url": "https://pages.cs.wisc.edu/~balu2901/papers/2018/impossibilities_online.pdf"
+    }
+  ],
+  "archive_line": 56,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "0214ba9e520c7775950fae3cc814e10e71c3f18f"
+}

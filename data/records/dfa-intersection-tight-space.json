@@ -1,0 +1,28 @@
+{
+  "id": "dfa-intersection-tight-space",
+  "topic": "logic",
+  "title": "Tight space bounds for binary DFA intersection",
+  "zh": "显式二元 DFA 求交的紧空间界",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25144961"
+  ],
+  "repository": "https://github.com/zianyan233/dfa-intersection-tight-space",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Matching nondeterministic workspace scales and shortest-witness exponents for a variable list of explicit complete binary DFAs; strengthens Wehar §4, not the §7 fixed-k time question.",
+  "scope_zh": "给出可变数量显式完整二元 DFA 求交的紧非确定性空间界和最短见证指数。改进 Wehar §4；不解决 §7 固定 k 的时间问题。",
+  "verification": "Lean 4.33.1 + Mathlib verifies the automaton and combinatorial proof core; 92 standard-only axiom probes. Exact Python and independent replay; complexity-class transfer proved in the paper.",
+  "sources": [
+    {
+      "label": "Wehar · arXiv v2 §4, Theorem 4 (prior space bound)",
+      "url": "https://arxiv.org/pdf/2512.00297v2#page=5"
+    }
+  ],
+  "archive_line": 145,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "9da324a97046f8e0a6e7a08cd4e28dff624a4867"
+}

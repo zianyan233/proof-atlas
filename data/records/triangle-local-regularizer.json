@@ -1,0 +1,32 @@
+{
+  "id": "triangle-local-regularizer",
+  "topic": "learning",
+  "title": "A local regularizer for the triangle class",
+  "zh": "三角形类的局部正则化器",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554470"
+  ],
+  "repository": "https://github.com/zianyan233/triangle-local-regularizer",
+  "pdf": "paper/main.pdf",
+  "lean_files": 4,
+  "scope": "Solution to COLT 2024 Open Problem 2, with Lean 4 verification of the triangle-class regularizer.",
+  "scope_zh": "解决 COLT 2024 开放问题 2，附三角形类正则化器的 Lean 4 形式化验证。",
+  "verification": "Lean 4.33.1 verifies minimizer existence and pointwise correctness for every admissible tie; nine probes use only the three standard axioms. The full PAC probability argument and two-point lower bound are proved in the paper.",
+  "sources": [
+    {
+      "label": "COLT 2024 · Open Problem 2, PDF p. 4",
+      "url": "https://proceedings.mlr.press/v247/asilis24b/asilis24b.pdf#page=4"
+    },
+    {
+      "label": "COLT 2024 companion · Appendix C.2, PDF p. 30",
+      "url": "https://proceedings.mlr.press/v247/asilis24a/asilis24a.pdf#page=30"
+    }
+  ],
+  "archive_line": 83,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "d65760448f218d12d85ae7c187a34082eb02dda3"
+}

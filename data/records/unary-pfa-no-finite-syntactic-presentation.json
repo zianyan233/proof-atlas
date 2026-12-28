@@ -1,0 +1,23 @@
+{
+  "id": "unary-pfa-no-finite-syntactic-presentation",
+  "topic": "logic",
+  "title": "A Unary Probabilistic Language with No Finite Syntactic Presentation",
+  "zh": "一元概率语言无有限句法表示",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25129027"
+  ],
+  "repository": "https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation",
+  "pdf": "paper/main.pdf",
+  "lean_files": 13,
+  "scope": "ICALP 2025 §3.5 / Dagstuhl 25141 §3.17. A rational three-state automaton whose syntactic convex monoid has no finite presentation.",
+  "scope_zh": "ICALP 2025 §3.5 / Dagstuhl 25141 §3.17。一个三状态有理概率自动机识别的语言，其句法凸幺半群没有有限表示。",
+  "verification": "The proof is independently replayed in 13 Lean 4.33.1 modules, with 36 standard-only axiom checks and independent exact Python computations.",
+  "sources": [],
+  "archive_line": 187,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "13504a0dc746eaf29814fb22d134f9244e2ae00f"
+}

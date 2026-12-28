@@ -1,0 +1,23 @@
+{
+  "id": "comparison-based-mms-distortion",
+  "topic": "division",
+  "title": "Exact Distortion and Query Complexity Bounds for Comparison-Based Fair Division",
+  "zh": "Exact Distortion and Query Complexity Bounds for Comparison-Based Fair Division",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.24963154"
+  ],
+  "repository": "https://github.com/zianyan233/comparison-based-mms-distortion",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Formalizes additive valuations, `goodsMMS`/`choresMMS`, bundle-ranking equivalence classes, and deterministic comparison trees: proves $n=2$ exactness, $(3,9)$ lower bounds ($44/43$ chores, $40/39$ goods, $4/1677$ separation), exact $31/30$ $(4,11)$ v2 distortion, finite reduction $D_{n,n^{2n}}$, and variable-$n$ PROP1/EF1 depth lower bounds. Exhaustive $(3,8)$/$(3,9)$ polyhedral upper bounds & $(4,11)$ grid checks are in `scripts/verify.py`.",
+  "scope_zh": "从加性估值、`goodsMMS`/`choresMMS`、包比较等价类与确定性比较树出发，证明 $n=2$ 精确性、$(3,9)$ 下界（坏物 $44/43$、好物 $40/39$、严格分离 $4/1677$）、$(4,11)$ v2 精确扭曲度 $31/30$、有限约化 $D_{n,n^{2n}}$ 与变 $n$ PROP1/EF1 查询深度下界。$(3,8)$/$(3,9)$ 多面体上界枚举与 $(4,11)$ 网格搜索在 `scripts/verify.py` 复现。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 199,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "7824d3e16f98a887825f86d047250b7d8e3739dc"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "tournament-inversions-arc-connectivity",
+  "topic": "graphs",
+  "title": "Odd-size inversions and arc connectivity in tournaments",
+  "zh": "锦标赛中奇数规模反转与弧连通性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25222208"
+  ],
+  "repository": "https://github.com/zianyan233/tournament-inversions-arc-connectivity",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[MFCS 2026 · Hörsch–Picasarri-Arrieta, Question 17](https://drops.dagstuhl.de/storage/00lipics/lipics-vol386-mfcs2026/html/LIPIcs.MFCS.2026.52/LIPIcs.MFCS.2026.52.html#Thmtheorem17). A six-vertex tournament with underlying min-cut five cannot be made 2-arc-strong by triple inversions. Lean checks the existential witness; the general tournament threshold is proved in the manuscript.",
+  "scope_zh": "[MFCS 2026 · Hörsch–Picasarri-Arrieta, Question 17](https://drops.dagstuhl.de/storage/00lipics/lipics-vol386-mfcs2026/html/LIPIcs.MFCS.2026.52/LIPIcs.MFCS.2026.52.html#Thmtheorem17). 六顶点反例的底图最小割为 5，但任意序列的三顶点反转都无法使其达到 2 弧强连通。Lean 核对该存在性反例；一般锦标赛阈值见正文。",
+  "verification": "Lean 4.33.1 checks the six-vertex existential answer. The more general tournament-order theorem has a mathematical proof, not an end-to-end Lean verification.",
+  "sources": [
+    {
+      "label": "MFCS 2026 · Hörsch–Picasarri-Arrieta, §3, Question 17",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol386-mfcs2026/html/LIPIcs.MFCS.2026.52/LIPIcs.MFCS.2026.52.html#Thmtheorem17"
+    }
+  ],
+  "archive_line": 120,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "020929c95bcdb5b8d0677baff39e80f2b9de2aba"
+}

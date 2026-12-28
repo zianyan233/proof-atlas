@@ -1,0 +1,32 @@
+{
+  "id": "convex-flip-distance-subtwo",
+  "topic": "structure",
+  "title": "A Strictly Better-Than-Two Approximation for Convex Triangulation Flip Distance",
+  "zh": "A Strictly Better-Than-Two Approximation for Convex Triangulation Flip Distance",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25215990"
+  ],
+  "repository": "https://github.com/zianyan233/convex-flip-distance-subtwo",
+  "pdf": "paper/main.pdf",
+  "lean_files": 4,
+  "scope": "[FOCS 2026 · Joseph Dorfer, §2, p. 5](https://arxiv.org/pdf/2602.22874v2#page=5). Deterministic approximation strictly below two for unrestricted convex triangulation flip distance. Lean checks six local gate and arithmetic facts; the full algorithm is proved in the paper.",
+  "scope_zh": "[FOCS 2026 · Joseph Dorfer, §2, p. 5](https://arxiv.org/pdf/2602.22874v2#page=5). 给出无约束凸多边形三角剖分翻转距离严格小于 2 的确定性近似算法；Lean 核对六项局部门结构和算术。",
+  "verification": "Six Lean 4.33.1 standard-axiom checks cover cyclic gate-crossing compatibility and the final numerical ratio from the paper's route inequalities. Exact Python checks construct and replay actual flip paths. Correctness and complexity of the whole algorithm are paper proofs, not formalized.",
+  "sources": [
+    {
+      "label": "FOCS 2026 · Joseph Dorfer, §2, p. 5",
+      "url": "https://arxiv.org/pdf/2602.22874v2#page=5"
+    },
+    {
+      "label": "FOCS 2026 · Accepted-papers list",
+      "url": "https://focs.computer.org/2026/accepted-papers/"
+    }
+  ],
+  "archive_line": 128,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "248ddeb4609485ed2e0f8a9d70b587f91d84423c"
+}

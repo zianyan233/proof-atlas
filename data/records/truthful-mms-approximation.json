@@ -1,0 +1,23 @@
+{
+  "id": "truthful-mms-approximation",
+  "topic": "division",
+  "title": "Sharper Impossibilities and Public-Ranking Mechanisms for Truthful Maximin Share Allocation",
+  "zh": "Sharper Impossibilities and Public-Ranking Mechanisms for Truthful Maximin Share Allocation",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.24927845"
+  ],
+  "repository": "https://github.com/zianyan233/truthful-mms-approximation",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Selected algebraic or finite checks only. The general argument is on paper.",
+  "scope_zh": "局部代数引理或有限实例核验；一般论证依赖纸面证明。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 240,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "0e2c1973fcdd7190eca395b060b7705f1e322f8e"
+}

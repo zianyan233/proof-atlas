@@ -1,0 +1,32 @@
+{
+  "id": "modular-deficient-places",
+  "topic": "arithmetic",
+  "title": "Infinitely many finite deficient places for a fixed modular multiplier",
+  "zh": "Infinitely many finite deficient places for a fixed modular multiplier",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25215986"
+  ],
+  "repository": "https://github.com/zianyan233/modular-deficient-places",
+  "pdf": "paper/main.pdf",
+  "lean_files": 5,
+  "scope": "[JAMS · Calegari–Dimitrov–Tang, §7.4.8, p. 695](https://math.uchicago.edu/~fcale/papers/UDC.pdf#page=69). A fixed modular multiplier has infinitely many finite deficient places. Lean checks 33 coefficient-arithmetic probes; the analytic lift is a paper proof.",
+  "scope_zh": "[JAMS · Calegari–Dimitrov–Tang, §7.4.8, p. 695](https://math.uchicago.edu/~fcale/papers/UDC.pdf#page=69). 构造一个有无穷多个有限缺陷位置的固定模乘子；33 项 Lean 检查覆盖系数算术，解析提升见正文。",
+  "verification": "Thirty-three Lean 4.33.1 standard-only probes verify the exact coefficient valuation on the prime progression and the arbitrary-index estimate. Analytic lift, modular transport, and cofinite appendix use the paper proof.",
+  "sources": [
+    {
+      "label": "JAMS · Calegari–Dimitrov–Tang, §7.4.8, p. 695",
+      "url": "https://math.uchicago.edu/~fcale/papers/UDC.pdf#page=69"
+    },
+    {
+      "label": "Journal of the American Mathematical Society · Source paper",
+      "url": "https://doi.org/10.1090/jams/1053"
+    }
+  ],
+  "archive_line": 129,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "eabcd49959f47d51b9e85a25e4c7708585a7f862"
+}

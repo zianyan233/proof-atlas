@@ -1,0 +1,28 @@
+{
+  "id": "greenfeld-tao-non-weakly-periodic-tiling",
+  "topic": "structure",
+  "title": "A cubic tiling that is not weakly periodic",
+  "zh": "一个非弱周期的立方体铺砌",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25224782"
+  ],
+  "repository": "https://github.com/zianyan233/greenfeld-tao-non-weakly-periodic-tiling",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[Annals of Mathematics 2024 · Greenfeld and Tao, §10.5, Question 10.7](https://arxiv.org/pdf/2211.15847v3#page=48). A level-one cube tiling can fail to be weakly periodic. Lean verifies the dimension-three existence theorem; the extension to higher dimensions is proved in the paper. The same tile admits fully periodic tilings.",
+  "scope_zh": "[Annals of Mathematics 2024 · Greenfeld and Tao, §10.5, Question 10.7](https://arxiv.org/pdf/2211.15847v3#page=48). 单位重数的立方体铺砌可以不是弱周期的；Lean 核验三维存在性，高维推广见论文。同一砖块也有完全周期的铺砌。",
+  "verification": "Lean 4.33.1 checks the dimension-three existence theorem with six standard-axiom probes. The all-dimensions extension is a paper proof; Python replays finite consistency checks.",
+  "sources": [
+    {
+      "label": "Annals of Mathematics 2024 · Greenfeld and Tao, §10.5, Question 10.7",
+      "url": "https://arxiv.org/pdf/2211.15847v3#page=48"
+    }
+  ],
+  "archive_line": 111,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "b6b4a4a72fb440413c026d3bf437187229c71849"
+}

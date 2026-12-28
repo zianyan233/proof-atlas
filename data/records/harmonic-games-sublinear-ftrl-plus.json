@@ -1,0 +1,28 @@
+{
+  "id": "harmonic-games-sublinear-ftrl-plus",
+  "topic": "markets",
+  "title": "Polynomial Last-Iterate Convergence in Harmonic Games",
+  "zh": "调和博弈中的末次迭代多项式收敛",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25277085"
+  ],
+  "repository": "https://github.com/zianyan233/harmonic-games-sublinear-ftrl-plus",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[NeurIPS 2024 · Legacci–Mertikopoulos–Papadimitriou–Piliouras–Pradelski, §5, p. 10](https://proceedings.neurips.cc/paper_files/paper/2024/file/df5a8051be8bf4eaaabceb67c6d48332-Paper-Conference.pdf#page=10). A six-player counterexample to the unrestricted linear-rate conjecture. Lean verifies the core counterexample and all-time distance bounds; the asymptotic rate and higher-order family are proved in the paper.",
+  "scope_zh": "[NeurIPS 2024 · Legacci–Mertikopoulos–Papadimitriou–Piliouras–Pradelski, §5, p. 10](https://proceedings.neurips.cc/paper_files/paper/2024/file/df5a8051be8bf4eaaabceb67c6d48332-Paper-Conference.pdf#page=10). 给出无条件线性收敛猜想的六人反例。Lean 核验核心反例和全时距离界；渐近速率及高阶构造见正文。",
+  "verification": "Lean 4.33.1 verifies the six-player game and trajectory, all-time two-sided distance bounds and failure of geometric convergence. The asymptotic equivalent, gap estimates and higher-order family are proved in the manuscript, not in Lean.",
+  "sources": [
+    {
+      "label": "NeurIPS 2024 · Legacci, Mertikopoulos, Papadimitriou, Piliouras and Pradelski, §5, p. 10, linear-rate conjecture",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/df5a8051be8bf4eaaabceb67c6d48332-Paper-Conference.pdf#page=10"
+    }
+  ],
+  "archive_line": 88,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "ae5b1cc4f2949a8f3fba19756a349f8ea7529857"
+}

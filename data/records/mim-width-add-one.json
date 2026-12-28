@@ -1,0 +1,23 @@
+{
+  "id": "mim-width-add-one",
+  "topic": "graphs",
+  "title": "Adding One to Mim-Width",
+  "zh": "让 mim-width 恰好增加一的图变换",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25136458"
+  ],
+  "repository": "https://github.com/zianyan233/mim-width-add-one",
+  "pdf": "paper/main.pdf",
+  "lean_files": 18,
+  "scope": "An explicit polynomial graph operation adds exactly one to ordinary mim-width, with a separate exact increment for linear mim-width. This answers ICALP 2026 article 83 §5's additive question and gives recognition hardness for every fixed threshold c≥2. A separate quartet construction gives a fixed gap c versus 2c.",
+  "scope_zh": "回答 ICALP 2026 第 83 篇 §5 的加一问题：普通与线性 mim-width 分别有精确加一变换；所有固定阈值 c≥2 的识别为 NP 完全，另给固定 c 对 2c 的间隙。",
+  "verification": "17 Lean 4.33.1 theorem modules and 142 standard-only probes verify the graph operators, decomposition projection and fixed-threshold reduction core. Two exact test suites and independent clean replay passed. External hardness and ETH transfers are given in the paper.",
+  "sources": [],
+  "archive_line": 181,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "fb0178d39a0c9a400bac765a66732bb76d351a57"
+}

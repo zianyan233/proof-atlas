@@ -1,0 +1,23 @@
+{
+  "id": "linear-payment-ratio-contracts",
+  "topic": "markets",
+  "title": "The exact price of non-discrimination near a linear payment ratio",
+  "zh": "线性支付比例附近的非歧视合约代价",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25136820"
+  ],
+  "repository": "https://github.com/zianyan233/linear-payment-ratio-contracts",
+  "pdf": "paper/main.pdf",
+  "lean_files": 18,
+  "scope": "The price of β-nondiscrimination in monotone submodular single-project contracts has an exact finite formula when β²≥(n−2)⌈(n−1)/2⌉. Every proportional regime β/n→ρ>0 has an explicit quartic limit. Answers the near-n question in IJCAI 2026 article 376, Section 6.",
+  "scope_zh": "回答 IJCAI 2026 第 376 篇 §6：给出非歧视支付比例接近 n 时的精确有限公式；β/n→ρ 的极限由四次方程刻画，含 β=n。",
+  "verification": "18 Lean 4.33.1 modules and 86 standard-only reports verify the finite price, lower-bound examples, and proportional limit. Two exact Python scripts and independent clean replay passed.",
+  "sources": [],
+  "archive_line": 184,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "87cc56d7f576cdf4804ab0e814438dff8329f24b"
+}

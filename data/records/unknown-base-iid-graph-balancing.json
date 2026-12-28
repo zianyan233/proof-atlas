@@ -1,0 +1,29 @@
+{
+  "id": "unknown-base-iid-graph-balancing",
+  "topic": "online",
+  "title": "Online graph balancing with an unknown base graph",
+  "zh": "底图未知时的在线图平衡",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25142424",
+    "10.5281/zenodo.25142002"
+  ],
+  "repository": "https://github.com/zianyan233/unknown-base-iid-graph-balancing",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "FOCS 2026 §6, Direction 2: rules out an O(log log n) guarantee in the unknown-base i.i.d. model by an Ω(√log n) lower bound. The sample-based AOS branch and the special T = n model remain outside scope. The revision documents three failed AOS transfers in Section 6.",
+  "scope_zh": "FOCS 2026 §6 方向 2：对底图未知的独立同分布模型给出 Ω(√log n) 的竞争比下界，排除 O(log log n) 保证。未解基于样本的 AOS 分支，也不处理 T = n 的特例。修订版 §6 记录三种 AOS 尝试及其卡点。",
+  "verification": "Lean 4.33.1 + Mathlib: finite gap and asymptotic separation. 15 standard-only axiom reports, 168 additional independent probes, and exact conditioning, comparator and finite-parameter checks. The new AOS discussion includes exact finite checks but is not part of the Lean result.",
+  "sources": [
+    {
+      "label": "FOCS 2026 · §6, Direction 2, p. 19",
+      "url": "https://arxiv.org/pdf/2604.04159v1#page=19"
+    }
+  ],
+  "archive_line": 152,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "e8e1f5924bafbba7e40a3c1da4c2237f77800bb4"
+}

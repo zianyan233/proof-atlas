@@ -1,0 +1,28 @@
+{
+  "id": "unique-tree-cq-size",
+  "topic": "logic",
+  "title": "Double-exponential size of unique fitting tree queries",
+  "zh": "唯一拟合树合取查询的显式大小下界",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25143285"
+  ],
+  "repository": "https://github.com/zianyan233/unique-tree-cq-size",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Answers the explicit-size question of the extended JACM source, v3 §5.5, for unique, most-specific and strongly most-general tree fits over a fixed schema. Basis member size, not basis cardinality.",
+  "scope_zh": "回应 JACM 作者完整版 v3 §5.5：固定签名下唯一、最特定及强最一般树查询的显式大小双指数下界；只约束基成员大小，不是基的个数。",
+  "verification": "Lean 4.33.1 + Mathlib verifies the explicit construction, uniqueness and binary atom lower bound. 74 standard-only axiom reports. Independent exact graph and proof checks; syntactic translation and fact count in the manuscript.",
+  "sources": [
+    {
+      "label": "JACM source · extended v3, §5.5, p. 56",
+      "url": "https://arxiv.org/pdf/2206.05080v3#page=56"
+    }
+  ],
+  "archive_line": 149,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "3f05d9c93c78d0e30f4ff432cb6f039b8a47387e"
+}

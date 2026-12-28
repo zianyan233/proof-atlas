@@ -1,0 +1,23 @@
+{
+  "id": "prophet-conservative-prediction",
+  "topic": "online",
+  "title": "Prophet Inequalities with Conservative Predictions of Unknown Quality",
+  "zh": "Prophet Inequalities with Conservative Predictions of Unknown Quality",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.24922336"
+  ],
+  "repository": "https://github.com/zianyan233/prophet-conservative-prediction",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Selected algebraic or finite checks only. The general argument is on paper.",
+  "scope_zh": "局部代数引理或有限实例核验；一般论证依赖纸面证明。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 236,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "598866fb1eda5018dab8066bc5344879f39763b7"
+}

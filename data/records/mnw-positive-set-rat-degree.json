@@ -1,0 +1,28 @@
+{
+  "id": "mnw-positive-set-rat-degree",
+  "topic": "division",
+  "title": "Choosing the Positive Set in Maximum Nash Welfare: RAT-Degree Beyond One",
+  "zh": "Choosing the Positive Set in Maximum Nash Welfare: RAT-Degree Beyond One",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707330"
+  ],
+  "repository": "https://github.com/zianyan233/mnw-positive-set-rat-degree",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean 4.37.0 with Std checks six partial lemmas on conditional priority implications, row counts and integer product comparisons. Python enumerates allocations with exact arithmetic for 2086 loss witnesses and 416 upper-bound completions. The real-valued mechanism, exchange hypotheses, construction of completions, universal quantifiers and upper-bound proof rely on the paper. Neither the Lean file nor the finite checks certify the entire theorem.",
+  "sources": [
+    {
+      "label": "Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, ACM EC 2025, extended version arXiv 2502.18805v3, Open Question 5.12 on page 14",
+      "url": "https://arxiv.org/pdf/2502.18805v3"
+    }
+  ],
+  "archive_line": 32,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "7f25af92ff8942d2538e4fc77d272182753a67c8"
+}

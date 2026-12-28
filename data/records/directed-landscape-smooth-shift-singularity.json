@@ -1,0 +1,23 @@
+{
+  "id": "directed-landscape-smooth-shift-singularity",
+  "topic": "analysis",
+  "title": "A smooth potential is detectable in the directed landscape",
+  "zh": "有向景观中光滑紧支集势函数的可检测性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554462"
+  ],
+  "repository": "https://github.com/zianyan233/directed-landscape-smooth-shift-singularity",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Mutual singularity of smooth compactly supported shifts of the directed landscape (Dauvergne–Ortmann–Virág, Acta Mathematica 2022, Question 14.6), with Lean 4 + Mathlib proof and exact checks.",
+  "scope_zh": "有向景观光滑紧支集平移的互奇异性（Dauvergne–Ortmann–Virág，Acta Mathematica 2022，问题 14.6），附 Lean 4 + Mathlib 证明与精确检验。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 80,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "b0501be76fd53c4f330ba37639eaf32ec3ae3cb5"
+}

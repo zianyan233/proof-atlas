@@ -1,0 +1,28 @@
+{
+  "id": "singular-self-affine-projected-pressure",
+  "topic": "analysis",
+  "title": "A transient switch obstructs the projected-pressure variational formula",
+  "zh": "投影压力变分公式的奇异情形障碍",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25226059"
+  ],
+  "repository": "https://github.com/zianyan233/singular-self-affine-projected-pressure",
+  "pdf": "paper/main.pdf",
+  "lean_files": 6,
+  "scope": "[Inventiones mathematicae 2026 · Morris–Sert, §2, Contextual Remark 3 (PDF p. 13), and Theorem 1(b), equation (2.5) (PDF p. 11)](https://wrap.warwick.ac.uk/id/eprint/202458/1/Morris_et_al-2026-Inventiones_mathematicae.pdf#page=13). Two singular contractions make the unchanged projected-pressure formula fail for 1/2 < s ≤ 1. Neither the invertible theorem nor alternative singular formulations are ruled out. Lean checks the strict gap at s = 1.",
+  "scope_zh": "[Inventiones mathematicae 2026 · Morris–Sert, §2, Contextual Remark 3 (PDF p. 13), and Theorem 1(b), equation (2.5) (PDF p. 11)](https://wrap.warwick.ac.uk/id/eprint/202458/1/Morris_et_al-2026-Inventiones_mathematicae.pdf#page=13). 两枚奇异压缩给出原公式在 1/2 < s ≤ 1 的严格差距。这不影响可逆情形，也不排除另一种奇异系统变分公式。Lean 核验 s = 1 的严格差距。",
+  "verification": "Lean 4.33.1 verifies the projected matrix product, the s = 1 partition limit and an eventual almost-sure upper bound with the same limiting constant strictly below that limit for every invariant probability. The exact stationary value, general s, rank-one norm identification and affine realization are proved on paper. Six axiom reports use only standard axioms. Exact Python checks cover 2,047 finite products and additional identities.",
+  "sources": [
+    {
+      "label": "Inventiones mathematicae 2026 · Morris–Sert, §2, Contextual Remark 3 (PDF p. 13), and Theorem 1(b), equation (2.5) (PDF p. 11)",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/202458/1/Morris_et_al-2026-Inventiones_mathematicae.pdf#page=13"
+    }
+  ],
+  "archive_line": 106,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "34d84cfdd0277e1ba50eebbdba07a60399c39f0f"
+}

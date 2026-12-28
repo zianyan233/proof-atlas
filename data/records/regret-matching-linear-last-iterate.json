@@ -1,0 +1,28 @@
+{
+  "id": "regret-matching-linear-last-iterate",
+  "topic": "markets",
+  "title": "Linear last-iterate convergence without restarts for two regret-matching algorithms",
+  "zh": "两种遗憾匹配算法在不重启时的末次迭代线性收敛",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707040"
+  ],
+  "repository": "https://github.com/zianyan233/regret-matching-linear-last-iterate",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "ExRM+ and SPRM+ in fixed two-player zero-sum matrix games. Lean checks eight scalar lemmas, not the full theorem.",
+  "scope_zh": "固定二人零和矩阵博弈中的 ExRM+ 与 SPRM+。Lean 验证了 8 条标量引理，未形式化完整定理。",
+  "verification": "Lean 4 checks eight scalar lemmas, not the full convergence theorem. Exact Python checks cover finite examples. The vector estimates, equilibrium error bound, limiting argument and worst-case lower bound are proved in the manuscript.",
+  "sources": [
+    {
+      "label": "ICLR 2025 · Cai et al., Section 7, p. 10: rates for non-restarted ExRM+ and SPRM+",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7c20cba1f6aeeb219f9f9cbdde5c7382-Paper-Conference.pdf#page=10"
+    }
+  ],
+  "archive_line": 58,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "bd2f7552ba8498e57ea91862f01b3ff4e14bc1d4"
+}

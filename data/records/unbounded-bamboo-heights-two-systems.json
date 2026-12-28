@@ -1,0 +1,23 @@
+{
+  "id": "unbounded-bamboo-heights-two-systems",
+  "topic": "online",
+  "title": "Unbounded Bamboo Heights in 2-Systems",
+  "zh": "2-系统中的竹子高度无界",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25133659"
+  ],
+  "repository": "https://github.com/zianyan233/unbounded-bamboo-heights-two-systems",
+  "pdf": "paper/main.pdf",
+  "lean_files": 7,
+  "scope": "Negative answer to ICALP 2026 article 142 OP2. Uniform feasible rates of 1/2 do not bound the optimum in 2-systems under either timing convention. OP1 is separate.",
+  "scope_zh": "否定 ICALP 2026 第 142 篇开放问题 2：即使共同可行增长率为 1/2，两种计时口径下的最优高度仍无界。未涉及问题 1。",
+  "verification": "Seven Lean 4.33.1 modules and 22 standard-only probes prove the recursive construction and its exact height. Independently cold replayed with both exact Python checks.",
+  "sources": [],
+  "archive_line": 169,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "8f03713939e1afe272f293257e7ff35078f1632e"
+}

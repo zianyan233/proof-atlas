@@ -1,0 +1,23 @@
+{
+  "id": "interval-dicoloring-hardness",
+  "topic": "graphs",
+  "title": "Coloring 2-Dicolorable Digraphs with Any Fixed Number of Colors Is NP-Hard",
+  "zh": "两色可着色有向图上的定色数困难性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25136297"
+  ],
+  "repository": "https://github.com/zianyan233/interval-dicoloring-hardness",
+  "pdf": "paper/main.pdf",
+  "lean_files": 5,
+  "scope": "For every fixed k≥2, finding a k-dicoloring of a 2-dicolorable oriented graph is NP-hard, even with a valid (k+1)-dicoloring supplied and with only monochromatic directed triangles forbidden. This answers ICALP 2026 article 53, Question 2, not the separate subpolynomial-color or tournament questions.",
+  "scope_zh": "回答 ICALP 2026 第 53 篇问题 2：即使已给出 k+1 色方案，且输出只须避免单色有向三角形，在承诺两色可行的定向图上找固定 k 色仍是 NP-hard。",
+  "verification": "Five Lean 4.33.1 modules and 29 standard-only probes check the reduction and graph bounds. Independent clean builds and exact ordered-interval tests pass; the source NP-hardness and reduction time are justified in the paper.",
+  "sources": [],
+  "archive_line": 179,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "d7093d0d0c2e9994c170c483c7d467759aa4c611"
+}

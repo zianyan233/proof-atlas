@@ -1,0 +1,32 @@
+{
+  "id": "nctd-treewidth-fpt",
+  "topic": "learning",
+  "title": "Fixed-Parameter Algorithms for Non-Clashing Teaching on Bounded-Treewidth Incidence Graphs",
+  "zh": "Fixed-Parameter Algorithms for Non-Clashing Teaching on Bounded-Treewidth Incidence Graphs",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25215983"
+  ],
+  "repository": "https://github.com/zianyan233/nctd-treewidth-fpt",
+  "pdf": "paper/main.pdf",
+  "lean_files": 4,
+  "scope": "[ICLR 2026 · Bhore–Khazaliya–Mc Inerney, §5, p. 10](https://proceedings.iclr.cc/paper_files/paper/2026/file/b47c9f5cdfaad52e14f6d6fbb4553719-Paper-Conference.pdf#page=10). Both bounded-treewidth closed-neighborhood teaching questions are answered by FPT algorithms; five finite Lean checks, not end-to-end algorithm formalization.",
+  "scope_zh": "[ICLR 2026 · Bhore–Khazaliya–Mc Inerney, §5, p. 10](https://proceedings.iclr.cc/paper_files/paper/2026/file/b47c9f5cdfaad52e14f6d6fbb4553719-Paper-Conference.pdf#page=10). 回答闭邻域类有界树宽下的两个教学维数问题；五项有限 Lean 检查，完整算法证明在正文。",
+  "verification": "Lean 4.33.1 and five standard-axiom checks certify finite crown and negative-representative ingredients. Exact Python checks; the end-to-end FPT proof is in the manuscript.",
+  "sources": [
+    {
+      "label": "ICLR 2026 · Bhore–Khazaliya–Mc Inerney, §5, p. 10",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b47c9f5cdfaad52e14f6d6fbb4553719-Paper-Conference.pdf#page=10"
+    },
+    {
+      "label": "Source paper, author version v2 · §5, PDF p. 15",
+      "url": "https://arxiv.org/pdf/2602.00657v2#page=15"
+    }
+  ],
+  "archive_line": 130,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "2cf9bfa04ce83de9c1534983e5aa007d04e1cfc4"
+}

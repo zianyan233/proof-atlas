@@ -1,0 +1,28 @@
+{
+  "id": "ac-pfc-quota-threshold",
+  "topic": "choice",
+  "title": "The Exact Quota Threshold for Proportionally Fair Clustering",
+  "zh": "比例公平聚类的精确配额阈值",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25222842"
+  ],
+  "repository": "https://github.com/zianyan233/ac-pfc-quota-threshold",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[AAMAS 2026 · Kalayci–Kempe, §5, p. 789](https://ifaamas.org/Proceedings/aamas2026/pdfs/VKHN5660.pdf#page=8). The approximate core gives no finite PFC approximation for a coalition-size multiplier strictly between one and two. At fixed sizes the two rounded quotas characterize the existence of a finite guarantee.",
+  "scope_zh": "[AAMAS 2026 · Kalayci–Kempe, §5, p. 789](https://ifaamas.org/Proceedings/aamas2026/pdfs/VKHN5660.pdf#page=8). 联盟规模乘子介于 1 和 2 时，近似核心不能保证任意有限的比例公平聚类因子；固定规模时，两种向上取整的配额相同当且仅当存在有限保证。",
+  "verification": "Lean 4.33.1 checks the finite quota, separation and sharpness theorems. The extension from co-located sharpness witnesses to distinct points is a paper proof.",
+  "sources": [
+    {
+      "label": "AAMAS 2026 · Kalayci–Kempe, §5, p. 789",
+      "url": "https://ifaamas.org/Proceedings/aamas2026/pdfs/VKHN5660.pdf#page=8"
+    }
+  ],
+  "archive_line": 117,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "720c359249baddc525dac90942528874e8bbda1c"
+}

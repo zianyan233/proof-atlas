@@ -1,0 +1,23 @@
+{
+  "id": "monotone-polynomial-fixed-points",
+  "topic": "analysis",
+  "title": "Fixed Points of Compositions of Monotone Polynomials",
+  "zh": "Fixed Points of Compositions of Monotone Polynomials",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.25110288"
+  ],
+  "repository": "https://github.com/zianyan233/monotone-polynomial-fixed-points",
+  "pdf": "paper/main.pdf",
+  "lean_files": 3,
+  "scope": "Resolves Dagstuhl Seminar 25372 §5.5: Lean 4 formalization (1,309 lines, 0 `sorry`, 23 `#print axioms` checks) of the unconditional complex-analytic Fatou lemma, general upper bound $1+\\sum_i(d_i-1)$, independent Rolle+Descartes proof of $N(3)\\le 5$, and exact `IsGreatest` sharpness for $(3,3),(3,5),(5,5),(7,7)$. General Brouwer rational attainment, real-multiplicity bound, and two-chain $F=G$ bounds ($4k-1$ rational family, $I(2,1)=5$, $I(2,2)\\in\\{7,9\\}$) are proved in the paper with exact rational Sturm/interval scripts (`scripts/`).",
+  "scope_zh": "解决 Dagstuhl 25372 §5.5：在 Lean 4（1,309 行，零 `sorry`，23 条 `#print axioms`）中形式化复解析 Fatou 吸引盆引理、通用上界 $1+\\sum_i(d_i-1)$、独立 Rolle+Descartes 三次上界 $N(3)\\le 5$ 及 $(3,3),(3,5),(5,5),(7,7)$ 精确 `IsGreatest` 紧性；一般 Brouwer 有理可达性、重根计数加强与双链相交界（$4k-1$ 有理族、$I(2,1)=5$、$I(2,2)\\in\\{7,9\\}$）见论文正文与 `scripts/` 精确有理 Sturm/区间验证脚本。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 216,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "2d50f508e45f843967da2cc52ade60ab451eb61f"
+}

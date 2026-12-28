@@ -1,0 +1,23 @@
+{
+  "id": "cui-ma-padic-cantor-waring",
+  "topic": "arithmetic",
+  "title": "The Exact Waring Number for $p$-adic Cantor Sets",
+  "zh": "The Exact Waring Number for $p$-adic Cantor Sets",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.25554439"
+  ],
+  "repository": "https://github.com/zianyan233/cui-ma-padic-cantor-waring",
+  "pdf": "paper/main.pdf",
+  "lean_files": 6,
+  "scope": "Resolves Cui & Ma (*Sci. China Math.* 65 (2022), 2035–2060; `arXiv:2111.05489v1`), Problem 7.1: $\\mathcal{G}_\\gamma(m) = P + q - 2$ for $(p,m) \\neq (2,2)$ and $2q + q/2 - 2$ for $(p,m) = (2,2)$, plus $\\gamma = 0$ degeneracy. Complete zero-`sorry` Lean `v4.37.0-rc2` + Mathlib formalization over `PadicInt p` (`exact_waring_number`, `gamma_zero_no_finite_k`; standard axioms only) and exact Python BFS/lifting verifier.",
+  "scope_zh": "解决 Cui & Ma（*Sci. China Math.* 65 (2022), 2035–2060；`arXiv:2111.05489v1`）Problem 7.1：$(p,m) \\neq (2,2)$ 时 $\\mathcal{G}_\\gamma(m) = P + q - 2$，$(p,m) = (2,2)$ 时为 $2q + q/2 - 2$，以及 $\\gamma = 0$ 退化结论。完整零 `sorry` Lean `v4.37.0-rc2` + Mathlib 形式化（`PadicInt p` 上 `exact_waring_number` 与 `gamma_zero_no_finite_k`，仅标准公理）及独立精确 Python BFS/提升验证。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 213,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "5603c27e4134ad9ca095824ad7631388c5b14208"
+}

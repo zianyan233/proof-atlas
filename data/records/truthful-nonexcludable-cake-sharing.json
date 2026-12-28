@@ -1,0 +1,23 @@
+{
+  "id": "truthful-nonexcludable-cake-sharing",
+  "topic": "division",
+  "title": "Non-Excludable Truthful Cake Sharing Beyond Position-Obliviousness",
+  "zh": "Non-Excludable Truthful Cake Sharing Beyond Position-Obliviousness",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.24920768"
+  ],
+  "repository": "https://github.com/zianyan233/truthful-nonexcludable-cake-sharing",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "Selected algebraic or finite checks only. The general argument is on paper.",
+  "scope_zh": "局部代数引理或有限实例核验；一般论证依赖纸面证明。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 234,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "ee376c81d95a791bd8df82cc329445e1956d3efc"
+}

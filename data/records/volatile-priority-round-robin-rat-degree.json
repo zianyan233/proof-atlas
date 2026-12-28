@@ -1,0 +1,28 @@
+{
+  "id": "volatile-priority-round-robin-rat-degree",
+  "topic": "division",
+  "title": "The RAT-degree of volatile priority round robin",
+  "zh": "The RAT-degree of volatile priority round robin",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707240"
+  ],
+  "repository": "https://github.com/zianyan233/volatile-priority-round-robin-rat-degree",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean proves the one-extra-good invariant through greedy turns, a survivor lemma and a natural number payoff inequality. Python checks integer drafts for adverse completions, the one-known-agent deviation and the single-good control example on finite grids. The general real-valued bounds, simultaneous realization of orders, safety quantifiers and nonuniqueness proof are on paper, not fully formalized.",
+  "sources": [
+    {
+      "label": "Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, ACM EC 2025, extended version v3, Open Question 5.17, page 16",
+      "url": "https://arxiv.org/pdf/2502.18805v3"
+    }
+  ],
+  "archive_line": 42,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "7304daadf5cbce5b8ce756fe798ce5e6850b9e7a"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "one-sided-folner-product-sets",
+  "topic": "analysis",
+  "title": "One-sided Følner density and infinite product sets",
+  "zh": "单侧 Følner 密度与无限乘积集",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25223797"
+  ],
+  "repository": "https://github.com/zianyan233/one-sided-folner-product-sets",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[JAMS 2024 · Kra–Moreira–Richter–Robertson, §8.3, Question 8.8](https://par.nsf.gov/servlets/purl/10501685#page=44). Either one-sided hypothesis suffices exactly when the FC-centre has finite index. Lean checks the classification with the published two-sided theorem as an explicit input.",
+  "scope_zh": "[JAMS 2024 · Kra–Moreira–Richter–Robertson, §8.3, Question 8.8](https://par.nsf.gov/servlets/purl/10501685#page=44). 单侧条件各自足够，当且仅当 FC 中心的指数有限。Lean 以已发表的双侧定理为显式输入核验分类。",
+  "verification": "Lean 4.33.1 verifies the classification using the published two-sided theorem as an explicit hypothesis; nine probes report only standard axioms. Exact Python checks verify finite examples and counting identities.",
+  "sources": [
+    {
+      "label": "JAMS 2024 · Kra–Moreira–Richter–Robertson, §8.3, Question 8.8",
+      "url": "https://par.nsf.gov/servlets/purl/10501685#page=44"
+    }
+  ],
+  "archive_line": 115,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "2239657538760b487160c7a974f35d839cbc4b92"
+}

@@ -1,0 +1,161 @@
+{
+  "comment": {
+    "schema": "proof-atlas.review/v1",
+    "record": "robbins-rank-dyadic-decision-series",
+    "reference_revision": "562538ed3f6c4659069415dfbe5ae6939f0bca1c",
+    "snapshot_sha256": [
+      "ab1400c9588c3d362dc458eac577d6baa601027adc1461ecc49f222623eb8c66",
+      "ab1400c9588c3d362dc458eac577d6baa601027adc1461ecc49f222623eb8c66"
+    ],
+    "lean_version": "4.37.0+8ace68f13a4e75a6379035dc8cb6366221ca8c1d",
+    "policy": {
+      "strict_private": true,
+      "strict_axioms": true,
+      "old_declarations": "all",
+      "allowed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "non_overridable_axioms": [
+        "sorryAx"
+      ],
+      "ignored_allowlist_entries": [],
+      "axiom_scope": "all_reachable_dependencies_per_candidate_declaration",
+      "new_declarations": "allowed_subject_to_observation_and_axiom_policy",
+      "comparison": "exact_same_toolchain_representation"
+    },
+    "result": "pass",
+    "comparison_performed": true,
+    "mapped_declarations": 5,
+    "direct": [],
+    "downstream": [],
+    "review_records": [],
+    "changes": [],
+    "scope": "Structural comparison only. Pins and snapshots are not authenticated. Unmapped effects and proof bodies require separate review."
+  },
+  "same": {
+    "schema": "proof-atlas.review/v1",
+    "record": "robbins-rank-dyadic-decision-series",
+    "reference_revision": "562538ed3f6c4659069415dfbe5ae6939f0bca1c",
+    "snapshot_sha256": [
+      "ab1400c9588c3d362dc458eac577d6baa601027adc1461ecc49f222623eb8c66",
+      "64182204c330ac186c5a8bac7c19fc505cc9394b8a07a28b00b033bb25bcfe79"
+    ],
+    "lean_version": "4.37.0+8ace68f13a4e75a6379035dc8cb6366221ca8c1d",
+    "policy": {
+      "strict_private": true,
+      "strict_axioms": true,
+      "old_declarations": "all",
+      "allowed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "non_overridable_axioms": [
+        "sorryAx"
+      ],
+      "ignored_allowlist_entries": [],
+      "axiom_scope": "all_reachable_dependencies_per_candidate_declaration",
+      "new_declarations": "allowed_subject_to_observation_and_axiom_policy",
+      "comparison": "exact_same_toolchain_representation"
+    },
+    "result": "fail",
+    "comparison_performed": true,
+    "mapped_declarations": 5,
+    "direct": [],
+    "downstream": [],
+    "review_records": [
+      "robbins-rank-dyadic-decision-series"
+    ],
+    "changes": [
+      {
+        "module": "Key",
+        "name": "SparseRank.rms_step._proof_1_1",
+        "category": "type_changed",
+        "severity": "violation",
+        "claim": null
+      },
+      {
+        "module": "Key",
+        "name": "SparseRank.work_step._proof_1_1",
+        "category": "type_changed",
+        "severity": "violation",
+        "claim": null
+      }
+    ],
+    "scope": "Structural comparison only. Pins and snapshots are not authenticated. Unmapped effects and proof bodies require separate review."
+  },
+  "changed": {
+    "schema": "proof-atlas.review/v1",
+    "record": "robbins-rank-dyadic-decision-series",
+    "reference_revision": "562538ed3f6c4659069415dfbe5ae6939f0bca1c",
+    "snapshot_sha256": [
+      "ab1400c9588c3d362dc458eac577d6baa601027adc1461ecc49f222623eb8c66",
+      "ac619d167160007230debd74eab64d03ae87a39dda423c0a4655d4548356a896"
+    ],
+    "lean_version": "4.37.0+8ace68f13a4e75a6379035dc8cb6366221ca8c1d",
+    "policy": {
+      "strict_private": true,
+      "strict_axioms": true,
+      "old_declarations": "all",
+      "allowed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "non_overridable_axioms": [
+        "sorryAx"
+      ],
+      "ignored_allowlist_entries": [],
+      "axiom_scope": "all_reachable_dependencies_per_candidate_declaration",
+      "new_declarations": "allowed_subject_to_observation_and_axiom_policy",
+      "comparison": "exact_same_toolchain_representation"
+    },
+    "result": "fail",
+    "comparison_performed": true,
+    "mapped_declarations": 5,
+    "direct": [
+      "rank.geom-exact"
+    ],
+    "downstream": [
+      "rank.all-depths",
+      "rank.rms-step",
+      "rank.work-step"
+    ],
+    "review_records": [
+      "robbins-rank-dyadic-decision-series"
+    ],
+    "changes": [
+      {
+        "module": "Key",
+        "name": "SparseRank.geom_exact",
+        "category": "type_changed",
+        "severity": "violation",
+        "claim": "rank.geom-exact"
+      },
+      {
+        "module": "Key",
+        "name": "SparseRank.geom_exact._proof_1_2",
+        "category": "type_changed",
+        "severity": "violation",
+        "claim": null
+      },
+      {
+        "module": "Key",
+        "name": "SparseRank.rms_step._proof_1_1",
+        "category": "type_changed",
+        "severity": "violation",
+        "claim": null
+      },
+      {
+        "module": "Key",
+        "name": "SparseRank.work_step._proof_1_1",
+        "category": "type_changed",
+        "severity": "violation",
+        "claim": null
+      }
+    ],
+    "scope": "Structural comparison only. Pins and snapshots are not authenticated. Unmapped effects and proof bodies require separate review."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "vertex-cover-counting-barriers",
+  "topic": "graphs",
+  "title": "Exact Recurrences and Structural Barriers for Counting Labeled Graphs with Vertex Cover $\\le k$ (Dagstuhl 25041 §4.4)",
+  "zh": "Exact Recurrences and Structural Barriers for Counting Labeled Graphs with Vertex Cover $\\le k$（Dagstuhl 25041 §4.4）",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.25120747"
+  ],
+  "repository": "https://github.com/zianyan233/vertex-cover-counting-barriers",
+  "pdf": null,
+  "lean_files": 9,
+  "scope": "Formalizes exact $n > 2k$ recurrence ($2^{o(n^2)}$ for $k = o(n)$), polynomial-time diagonal correction at $n = 2k$, sharpened interior bound, and rank/LP-kernel barriers (uniform $2^{o(n^2)}$ remains open).",
+  "scope_zh": "形式化 $n > 2k$ 精确递推（$k = o(n)$ 时达 $2^{o(n^2)}$）、$n = 2k$ 多项式时间对角修正、加强的内部计数界，以及固定边布局/容斥/半整数 LP 核障碍（统一 $2^{o(n^2)}$ 仍开放）。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 219,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "53e5c3f1ec44cfb330a5c31e4874d42a23a85092"
+}

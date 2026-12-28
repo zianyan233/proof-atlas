@@ -1,0 +1,28 @@
+{
+  "id": "finite-state-strong-dimension-extraction",
+  "topic": "logic",
+  "title": "Positive Strong Finite-State Dimension Can Be Amplified Arbitrarily Close to One",
+  "zh": "正的强有限状态维数可放大至任意接近 1",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25224009"
+  ],
+  "repository": "https://github.com/zianyan233/finite-state-strong-dimension-extraction",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[LICS 2026 · Subin Pulari and Akhil S, §5, p. 78:24, strong-dimension extraction question](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.78/LIPIcs.LICS.2026.78.pdf#page=24). Every positive strong finite-state dimension admits amplification to any strictly subunit target. The zero endpoint is separate. Lean checks eventual-rate amplification.",
+  "scope_zh": "[LICS 2026 · Subin Pulari and Akhil S, §5, p. 78:24, strong-dimension extraction question](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.78/LIPIcs.LICS.2026.78.pdf#page=24). 任意正强维数可放大到任意小于 1 的目标；零维端点单独处理。Lean 核验最终速率的放大定理。",
+  "verification": "Lean 4.33.1 checks lossless composition, cofinality, the output stream and amplification in the eventual-rate formulation. The limsup identification and zero endpoint are proved in the paper.",
+  "sources": [
+    {
+      "label": "LICS 2026 · Subin Pulari and Akhil S, §5, p. 78:24, strong-dimension extraction question",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.78/LIPIcs.LICS.2026.78.pdf#page=24"
+    }
+  ],
+  "archive_line": 114,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "121a6713af3e9aba04332ce4ca6a8f82ba089ebd"
+}

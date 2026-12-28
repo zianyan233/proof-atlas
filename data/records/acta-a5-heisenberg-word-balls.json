@@ -1,0 +1,28 @@
+{
+  "id": "acta-a5-heisenberg-word-balls",
+  "topic": "structure",
+  "title": "Distortion of Heisenberg word balls",
+  "zh": "海森堡字度量球的失真",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25445277"
+  ],
+  "repository": "https://github.com/zianyan233/acta-a5-heisenberg-word-balls",
+  "pdf": "paper/main.pdf",
+  "lean_files": 6,
+  "scope": "[Naor–Young, Question A.5](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141). Six modules and 17 standard-axiom checks verify the exact negative answer at q = 2. The general-q proof is on paper.",
+  "scope_zh": "[Naor–Young 问题 A.5](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141)。六个模块与 17 项公理检查验证 q = 2 的否定答案；一般 q 在论文中证明。",
+  "verification": "Lean 4.33.1 and pinned Mathlib: six source modules, the literal q = 2 finite-infimum endpoint on the original four-generator word metric, and 17 checks using only standard axioms. The general-q estimates, exact block constants and fixed-target refinement are proved in the manuscript rather than formalized. An independent exact Python regression passed.",
+  "sources": [
+    {
+      "label": "Acta Mathematica 229 (2022) · Naor–Young, Appendix A, Question A.5, p. 195",
+      "url": "https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141"
+    }
+  ],
+  "archive_line": 214,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "15e0cd8f48d860cd6852ca3f86815ae61982d847"
+}

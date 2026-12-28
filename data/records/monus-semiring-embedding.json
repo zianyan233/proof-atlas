@@ -1,0 +1,23 @@
+{
+  "id": "monus-semiring-embedding",
+  "topic": "logic",
+  "title": "Finite Threshold Tests for Monus Extensions of Semirings",
+  "zh": "半环嵌入 Monus 扩张的有限阈值检验",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25126781"
+  ],
+  "repository": "https://github.com/zianyan233/monus-semiring-embedding",
+  "pdf": "paper/main.pdf",
+  "lean_files": 17,
+  "scope": "Answers Dagstuhl 25081 §4.3: an exact source-only characterization by an infinite family of bounded finite tests, including a sharp classification through four elements. This is not a global decision algorithm.",
+  "scope_zh": "回答 Dagstuhl 25081 §4.3：用无穷族有界有限检验精确刻画哪些半环可以嵌入，并分类至四个元素。不声称得到通用判定算法。",
+  "verification": "Lean 4.33.1 checks the embedding criterion, the directed reachability test, and the classification through four elements. An independent cold replay checked 52 declarations with standard axioms. Four exact Python scripts supply regression checks. The pure-semiring implication enumeration is explained in the manuscript, not independently formalized.",
+  "sources": [],
+  "archive_line": 160,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "61b20547b06da5acf4a04a3f05d4612846cb0976"
+}

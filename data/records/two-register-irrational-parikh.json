@@ -1,0 +1,28 @@
+{
+  "id": "two-register-irrational-parikh",
+  "topic": "logic",
+  "title": "An Irrational Parikh Image with Two Registers",
+  "zh": "两个寄存器的非有理 Parikh 像",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25224299"
+  ],
+  "repository": "https://github.com/zianyan233/two-register-irrational-parikh",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[LICS 2026 · Yoav Danieli, §7, p. 35:24, rationality with two registers](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.35/LIPIcs.LICS.2026.35.pdf#page=24). One deterministic two-register automaton and one two-register grammar generate the same language with nonrational Parikh image. Lean checks five counting and matching lemmas, not the full model comparison.",
+  "scope_zh": "[LICS 2026 · Yoav Danieli, §7, p. 35:24, rationality with two registers](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.35/LIPIcs.LICS.2026.35.pdf#page=24). 给出同一反例语言的两寄存器自动机与文法。Lean 核验五项计数与匹配引理，不比较两类模型整体。",
+  "verification": "Lean 4.33.1 checks five matching, saturation and counting lemmas. The automaton, exact production rules, derivation argument and application of orbit-finite normal form are given in the paper.",
+  "sources": [
+    {
+      "label": "LICS 2026 · Yoav Danieli, §7, p. 35:24, rationality with two registers",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.35/LIPIcs.LICS.2026.35.pdf#page=24"
+    }
+  ],
+  "archive_line": 113,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "3f3b2e7be0695e84047e7ca4ff67977db52910b6"
+}

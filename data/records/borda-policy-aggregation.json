@@ -1,0 +1,28 @@
+{
+  "id": "borda-policy-aggregation",
+  "topic": "choice",
+  "title": "The Complexity of Borda Policy Aggregation",
+  "zh": "Borda 策略聚合的复杂度",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25153933"
+  ],
+  "repository": "https://github.com/zianyan233/borda-policy-aggregation",
+  "pdf": "paper/main.pdf",
+  "lean_files": 5,
+  "scope": "Answers the exact maximization question in [Alamdari–Ebadian–Procaccia, NeurIPS 2024, §6, footnote 5](https://proceedings.neurips.cc/paper_files/paper/2024/file/7e670825a578392891ad40e93931b1e3-Paper-Conference.pdf#page=8): maximum Borda score is NP-hard even with two actions and uniform transitions. Lean checks the algebraic core.",
+  "scope_zh": "解答 [Alamdari–Ebadian–Procaccia，NeurIPS 2024，§6 脚注 5](https://proceedings.neurips.cc/paper_files/paper/2024/file/7e670825a578392891ad40e93931b1e3-Paper-Conference.pdf#page=8)：即使只有两个动作且转移均匀，精确最大化 Borda 评分仍是 NP-hard。Lean 核对归约的代数核心。",
+  "verification": "Lean 4 checks the algebraic core, including the rank identities and cut threshold. Exact Python checks complement, but do not replace, the continuous-distribution and complexity arguments in the manuscript.",
+  "sources": [
+    {
+      "label": "Alamdari–Ebadian–Procaccia, Policy Aggregation (NeurIPS 2024), §6 p. 8, footnote 5",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/7e670825a578392891ad40e93931b1e3-Paper-Conference.pdf#page=8"
+    }
+  ],
+  "archive_line": 138,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "ed2a0f50967a34f94a001a45069f7dc14f6df213"
+}

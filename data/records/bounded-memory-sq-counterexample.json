@@ -1,0 +1,28 @@
+{
+  "id": "bounded-memory-sq-counterexample",
+  "topic": "learning",
+  "title": "A square SQ counterexample for bounded-memory learning",
+  "zh": "有界记忆学习的方阵 SQ 反例",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25144959"
+  ],
+  "repository": "https://github.com/zianyan233/bounded-memory-sq-counterexample",
+  "pdf": "paper/main.pdf",
+  "lean_files": 9,
+  "scope": "Refutes the necessity direction of the printed NeurIPS 2020 Conjecture 1 (p. 3) for a symmetric, separated matrix family and known uniform law; Theorems 1–2 are unaffected.",
+  "scope_zh": "反驳 NeurIPS 2020 第 3 页印刷版猜想 1 的必要性方向，采用对称分离矩阵和已知均匀分布。定理 1–2 不受影响。",
+  "verification": "Lean 4.33.1 + Mathlib, eight modules and 102 standard-only axiom reports. Independent inclusion–exclusion and integer dynamic-program replay provided.",
+  "sources": [
+    {
+      "label": "NeurIPS 2020 · Conjecture 1, p. 3",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/665d5cbb82b5785d9f344c46417c6c36-Paper.pdf#page=3"
+    }
+  ],
+  "archive_line": 144,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "3126b116b753e2630e9bebbb8e0185cdcb7bb70e"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "dihedral-two-order-sumset-counterexample",
+  "topic": "analysis",
+  "title": "A dihedral counterexample to simultaneous infinite product sets",
+  "zh": "同时无限乘积集的二面体反例",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25202613"
+  ],
+  "repository": "https://github.com/zianyan233/dihedral-two-order-sumset-counterexample",
+  "pdf": "paper/main.pdf",
+  "lean_files": 5,
+  "scope": "Answers [JAMS Question 8.7, §8.3](https://par.nsf.gov/servlets/purl/10501685#page=44) negatively: density 1/4 along two-sided Følner windows in the infinite dihedral group, yet containment of both products forces one factor to be finite. The full witness is checked in Lean 4.",
+  "scope_zh": "否定解答 [JAMS 原论文 §8.3 第 8.7 问](https://par.nsf.gov/servlets/purl/10501685#page=44)：无限二面体群中构造双侧 Følner 密度为 1/4 的集合；若两个次序的乘积都在其中，至少一个因子有限。反例已在 Lean 4 中验证。",
+  "verification": "Lean 4.33.1 verifies the concrete dihedral group, both Følner intersection limits, density 1/4, and the two-order obstruction to infinite product sets. Fourteen named independent-import checks.",
+  "sources": [
+    {
+      "label": "Journal of the American Mathematical Society 37 (2024) · §8.3, Question 8.7, PDF p. 44",
+      "url": "https://par.nsf.gov/servlets/purl/10501685#page=44"
+    },
+    {
+      "label": "Journal of the American Mathematical Society · Source paper",
+      "url": "https://doi.org/10.1090/jams/1030"
+    }
+  ],
+  "archive_line": 131,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "fbf252ef50486f63a58b12d38cf5e862ad402ab7"
+}

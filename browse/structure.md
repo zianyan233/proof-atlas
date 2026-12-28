@@ -1,0 +1,225 @@
+[Proof Atlas](../README.md) · [中文](../README.zh-CN.md) · [CSV](catalog.csv) · [Map](claims.md) · [Topics](README.md)
+
+# Algebra, geometry & combinatorics · 代数、几何与组合数学
+
+15 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+
+## A bijective proof for marked permutation factorizations
+
+带指定交集的置换分解双射
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/supported-permutation-bijection) · [Record](../data/records/supported-permutation-bijection.json) · [PDF](https://github.com/zianyan233/supported-permutation-bijection/blob/0357604ad1bb96b7ed7a5673d11599f28a9d3e60/paper/main.pdf) · [Tree · 16 Lean](https://github.com/zianyan233/supported-permutation-bijection/tree/0357604ad1bb96b7ed7a5673d11599f28a9d3e60) · [10.5281/zenodo.25151743](https://doi.org/10.5281/zenodo.25151743)
+
+Yuanhongde Wang
+
+Answers [Karp–Purbhoo, Problem 5.24](https://arxiv.org/pdf/2309.04645v2#page=67) ([JAMS, in press](https://doi.org/10.1090/jams/1087)) by swapping the two prescribed cycle types while preserving the product, full union and specified intersection. No efficiency claim.
+
+解答 [Karp–Purbhoo 问题 5.24](https://arxiv.org/pdf/2309.04645v2#page=67)（[JAMS 待刊](https://doi.org/10.1090/jams/1087)）：交换两因子的指定循环型，保持乘积、支撑并集与指定交集；不主张高效。
+
+**Reported checks** · The Lean 4 theorem checks the equivalence of the marked factorization sets. The reference map and its full-fiber search are separate; the claim does not require an efficient algorithm.
+
+[Source · Karp–Purbhoo, Problem 5.24 (arXiv v2, p. 67)](https://arxiv.org/pdf/2309.04645v2#page=67)
+
+[Source · Source article: Journal of the American Mathematical Society, in press](https://doi.org/10.1090/jams/1087)
+
+## A cubic tiling that is not weakly periodic
+
+一个非弱周期的立方体铺砌
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/greenfeld-tao-non-weakly-periodic-tiling) · [Record](../data/records/greenfeld-tao-non-weakly-periodic-tiling.json) · [PDF](https://github.com/zianyan233/greenfeld-tao-non-weakly-periodic-tiling/blob/b6b4a4a72fb440413c026d3bf437187229c71849/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/greenfeld-tao-non-weakly-periodic-tiling/tree/b6b4a4a72fb440413c026d3bf437187229c71849) · [10.5281/zenodo.25224782](https://doi.org/10.5281/zenodo.25224782)
+
+Yuanhongde Wang
+
+[Annals of Mathematics 2024 · Greenfeld and Tao, §10.5, Question 10.7](https://arxiv.org/pdf/2211.15847v3#page=48). A level-one cube tiling can fail to be weakly periodic. Lean verifies the dimension-three existence theorem; the extension to higher dimensions is proved in the paper. The same tile admits fully periodic tilings.
+
+[Annals of Mathematics 2024 · Greenfeld and Tao, §10.5, Question 10.7](https://arxiv.org/pdf/2211.15847v3#page=48). 单位重数的立方体铺砌可以不是弱周期的；Lean 核验三维存在性，高维推广见论文。同一砖块也有完全周期的铺砌。
+
+**Reported checks** · Lean 4.33.1 checks the dimension-three existence theorem with six standard-axiom probes. The all-dimensions extension is a paper proof; Python replays finite consistency checks.
+
+[Source · Annals of Mathematics 2024 · Greenfeld and Tao, §10.5, Question 10.7](https://arxiv.org/pdf/2211.15847v3#page=48)
+
+## A recognizable substitution for a Greenfeld–Tao tiling
+
+Greenfeld–Tao 铺砌的可辨识替换结构
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/greenfeld-tao-recognizable-substitution) · [Record](../data/records/greenfeld-tao-recognizable-substitution.json) · [PDF](https://github.com/zianyan233/greenfeld-tao-recognizable-substitution/blob/d4e8a5e390a2cf4772d06d7a782c82a0468e37f3/paper/main.pdf) · [Tree · 3 Lean](https://github.com/zianyan233/greenfeld-tao-recognizable-substitution/tree/d4e8a5e390a2cf4772d06d7a782c82a0468e37f3) · [10.5281/zenodo.25202308](https://doi.org/10.5281/zenodo.25202308)
+
+Yuanhongde Wang
+
+Answers [Annals of Mathematics Question 10.9, §10.6](https://arxiv.org/pdf/2211.15847v3#page=48) in the cited substitutive sense: one actual tiling, primitive recognizable square blocks, and nested patches of whole original tiles. Lean checks finite carry arithmetic, not the full tiling argument. No geometric dilation claim.
+
+解答[《数学年刊》原论文 §10.6 第 10.9 问](https://arxiv.org/pdf/2211.15847v3#page=48)：按所引用的替换铺砌意义，构造一个由原瓦片铺成且可辨识的分层实例。Lean 核对有限进位递推，不声称对原形状作几何膨胀。
+
+**Reported checks** · Lean 4.33.1 verifies the finite child-carry and state arithmetic under stated digit laws; eight named independent-import checks. The encoding, recognizability and full hull argument are in the preprint.
+
+[Source · Annals of Mathematics 200 (2024) · §10.6, Question 10.9, author PDF p. 48](https://arxiv.org/pdf/2211.15847v3#page=48)
+
+[Source · Annals of Mathematics · Source paper](https://doi.org/10.4007/annals.2024.200.1.5)
+
+## A Strictly Better-Than-Two Approximation for Convex Triangulation Flip Distance
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/convex-flip-distance-subtwo) · [Record](../data/records/convex-flip-distance-subtwo.json) · [PDF](https://github.com/zianyan233/convex-flip-distance-subtwo/blob/248ddeb4609485ed2e0f8a9d70b587f91d84423c/paper/main.pdf) · [Tree · 4 Lean](https://github.com/zianyan233/convex-flip-distance-subtwo/tree/248ddeb4609485ed2e0f8a9d70b587f91d84423c) · [10.5281/zenodo.25215990](https://doi.org/10.5281/zenodo.25215990)
+
+Yuanhongde Wang
+
+[FOCS 2026 · Joseph Dorfer, §2, p. 5](https://arxiv.org/pdf/2602.22874v2#page=5). Deterministic approximation strictly below two for unrestricted convex triangulation flip distance. Lean checks six local gate and arithmetic facts; the full algorithm is proved in the paper.
+
+[FOCS 2026 · Joseph Dorfer, §2, p. 5](https://arxiv.org/pdf/2602.22874v2#page=5). 给出无约束凸多边形三角剖分翻转距离严格小于 2 的确定性近似算法；Lean 核对六项局部门结构和算术。
+
+**Reported checks** · Six Lean 4.33.1 standard-axiom checks cover cyclic gate-crossing compatibility and the final numerical ratio from the paper's route inequalities. Exact Python checks construct and replay actual flip paths. Correctness and complexity of the whole algorithm are paper proofs, not formalized.
+
+[Source · FOCS 2026 · Joseph Dorfer, §2, p. 5](https://arxiv.org/pdf/2602.22874v2#page=5)
+
+[Source · FOCS 2026 · Accepted-papers list](https://focs.computer.org/2026/accepted-papers/)
+
+## Algebraic, Elliptic, and Lean 4 Obstructions for Five Boyer Magic-Square Enigmas
+
+**Lean module · 模块** · [Repository](https://github.com/zianyan233/boyer-magic-squares-obstructions) · [Record](../data/records/boyer-magic-squares-obstructions.json) · [Tree · 5 Lean](https://github.com/zianyan233/boyer-magic-squares-obstructions/tree/e6fdb67b427b3de443ac717da67fb10951768aeb) · [10.5281/zenodo.25120755](https://doi.org/10.5281/zenodo.25120755)
+
+Yuanhongde Wang
+
+Elliptic descent ruling out all associative 5×5 bimagic squares, commuting symmetric 6×6 cube pairings, pair factorizations, and 3×3 conic-fibre ratio bounds (all five general enigmas remain open).
+
+椭圆下降排除全部中心对称 5×5 双幻方、6×6 立方幻方对称配对、加乘幻方分解与 3×3 立方二次纤维比值界（五个原猜想仍开放）。
+
+## Binary Continued Fraction, 2-Mahler Structure, and Lean 4 Verification for Shallit's Morphic Hankel Determinants
+
+**Lean module · 模块** · [Repository](https://github.com/zianyan233/shallit-morphic-hankel) · [Record](../data/records/shallit-morphic-hankel.json) · [Tree · 2 Lean](https://github.com/zianyan233/shallit-morphic-hankel/tree/5e8dd1c38440b2087cac57c7d196bf213902084c) · [10.5281/zenodo.25120761](https://doi.org/10.5281/zenodo.25120761)
+
+Yuanhongde Wang
+
+2,511 lines of zero-`sorry` Lean 4 (38 standard-axiom checks): exact mod-2 Laurent continued fraction, scale-invariant adjacent odd Hankel pairs, 2-Mahler order 3, transcendence over $\mathbb{Q}(x)$ & odd $\mathbb{F}_p(x)$, modular verification through 131,072.
+
+2,511 行零 `sorry` Lean 4（38 条标准公理）：精确模 2 Laurent 连分数、尺度不变相邻奇 Hankel 对、3 阶 2-Mahler 与超越性定理、模算术验算至 131,072。
+
+## Counting complete mappings between perturbed random subsets of a group
+
+群的扰动随机子集之间的完全映射计数
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/random-hall-paige-counting) · [Record](../data/records/random-hall-paige-counting.json) · [PDF](https://github.com/zianyan233/random-hall-paige-counting/blob/4dd3e69bccdaa530e134ff0cb313d5a697eba5e0/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/random-hall-paige-counting/tree/4dd3e69bccdaa530e134ff0cb313d5a697eba5e0) · [10.5281/zenodo.25264334](https://doi.org/10.5281/zenodo.25264334)
+
+Yuanhongde Wang
+
+[Inventiones mathematicae 240 (2025) · Müyesser–Pokrovskiy, §7.2, Counting aspect, p. 862 (first sentence)](https://discovery.ucl.ac.uk/id/eprint/10205648/1/Pokrovskiy_s00222-025-01328-x.pdf#page=84). Proves a uniform logarithmic count for admissible perturbations, not numbered Conjecture 7.2. Lean checks finite implications; the probability estimates and asymptotic count are on paper.
+
+[Inventiones mathematicae 240 (2025) · Müyesser–Pokrovskiy, §7.2, Counting aspect, p. 862 (first sentence)](https://discovery.ucl.ac.uk/id/eprint/10205648/1/Pokrovskiy_s00222-025-01328-x.pdf#page=84). 对允许的扰动给出一致的对数计数渐近式，不是编号为 7.2 的猜想。Lean 核验有限推论，概率估计与渐近计数见正文。
+
+**Reported checks** · Lean 4.33.1 checks the finite implications under explicit hypotheses, not the independent-centre construction, probability estimates or asymptotic count. All 10 axiom reports use standard axioms only; Python verifies finite examples and scales.
+
+[Source · Inventiones mathematicae 240 (2025) · Müyesser–Pokrovskiy, §7.2, Counting aspect, p. 862 (first sentence)](https://discovery.ucl.ac.uk/id/eprint/10205648/1/Pokrovskiy_s00222-025-01328-x.pdf#page=84)
+
+## Covering by Double Disks: Approximation and Parameterized Complexity
+
+双半径圆盘覆盖：近似算法与参数复杂度
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/double-disks-ptas-parameterized-hardness) · [Record](../data/records/double-disks-ptas-parameterized-hardness.json) · [PDF](https://github.com/zianyan233/double-disks-ptas-parameterized-hardness/blob/b421c6dad5a4bc89917ee14919094c58c0747da2/paper/main.pdf) · [Tree · 28 Lean](https://github.com/zianyan233/double-disks-ptas-parameterized-hardness/tree/b421c6dad5a4bc89917ee14919094c58c0747da2) · [10.5281/zenodo.25125895](https://doi.org/10.5281/zenodo.25125895)
+
+Yuanhongde Wang
+
+Addresses both questions in Dagstuhl 25201 §5.1. Q1: PTAS, but no FPTAS or exact polynomial-time algorithm unless P=NP. Q2: without a supplied bound on optimal small-disk support, exact FPT would imply FPT=W[1]. Lean checks core arguments; geometry and complexity bridges are spelled out in the paper.
+
+回答 Dagstuhl 25201 §5.1 两问：有 PTAS，除非 P=NP 否则没有 FPTAS 或精确多项式算法；不给最优解的小圆盘数量上界时，精确 FPT 将推出 FPT=W[1]。Lean 核验核心论证，几何与复杂度衔接见论文。
+
+**Reported checks** · Lean 4.33.1 checks core approximation and reduction arguments (26 modules, 181 standard-axiom reports) and eight exact Python suites reproduce finite checks. The manuscripts supply the remaining geometric and complexity arguments; this is not an end-to-end formalization of executable algorithms.
+
+## Deterministic Sampling for Generalized Monotone Local Search
+
+广义单调局部搜索的确定性采样
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/derandomized-monotone-local-search) · [Record](../data/records/derandomized-monotone-local-search.json) · [PDF](https://github.com/zianyan233/derandomized-monotone-local-search/blob/128dcdd74bc82d7ca706861c45875f28cae183eb/paper/main.pdf) · [Tree · 5 Lean](https://github.com/zianyan233/derandomized-monotone-local-search/tree/128dcdd74bc82d7ca706861c45875f28cae183eb) · [10.5281/zenodo.25224543](https://doi.org/10.5281/zenodo.25224543)
+
+Yuanhongde Wang
+
+[SODA 2026 · Doron-Arad, Kulik and Shachnai, full version §6, “Monotone Local Search”, p. 31 (PDF p. 33)](https://arxiv.org/pdf/2412.02217v2#page=33). An exponential-space deterministic sampler preserves the generalized monotone local search time, including preprocessing. The entire algorithm is deterministic when the extension routine is. Lean verifies six finite results.
+
+[SODA 2026 · Doron-Arad, Kulik and Shachnai, full version §6, “Monotone Local Search”, p. 31 (PDF p. 33)](https://arxiv.org/pdf/2412.02217v2#page=33). 用指数空间保留原时间界（含预处理）；扩展过程也确定时，才得到完全确定的算法。Lean 核验六项有限结论。
+
+**Reported checks** · Lean 4.33.1 checks six finite results on split selection, local and combined covers, the layer bound and hidden witnesses. Machine costs, extension success and adaptive query indistinguishability are proved in the paper.
+
+[Source · SODA 2026 · Doron-Arad, Kulik and Shachnai, full version §6, “Monotone Local Search”, p. 31 (PDF p. 33)](https://arxiv.org/pdf/2412.02217v2#page=33)
+
+## Distortion of Heisenberg word balls
+
+海森堡字度量球的失真
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/acta-a5-heisenberg-word-balls) · [Record](../data/records/acta-a5-heisenberg-word-balls.json) · [PDF](https://github.com/zianyan233/acta-a5-heisenberg-word-balls/blob/15e0cd8f48d860cd6852ca3f86815ae61982d847/paper/main.pdf) · [Tree · 6 Lean](https://github.com/zianyan233/acta-a5-heisenberg-word-balls/tree/15e0cd8f48d860cd6852ca3f86815ae61982d847) · [10.5281/zenodo.25445277](https://doi.org/10.5281/zenodo.25445277)
+
+Yuanhongde Wang
+
+[Naor–Young, Question A.5](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141). Six modules and 17 standard-axiom checks verify the exact negative answer at q = 2. The general-q proof is on paper.
+
+[Naor–Young 问题 A.5](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141)。六个模块与 17 项公理检查验证 q = 2 的否定答案；一般 q 在论文中证明。
+
+**Reported checks** · Lean 4.33.1 and pinned Mathlib: six source modules, the literal q = 2 finite-infimum endpoint on the original four-generator word metric, and 17 checks using only standard axioms. The general-q estimates, exact block constants and fixed-target refinement are proved in the manuscript rather than formalized. An independent exact Python regression passed.
+
+[Source · Acta Mathematica 229 (2022) · Naor–Young, Appendix A, Question A.5, p. 195](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141)
+
+## Noncongruence of the Nielsen components of PSL₂
+
+PSL₂ 的 Nielsen 分支非同余性
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/psl2-nielsen-noncongruence) · [Record](../data/records/psl2-nielsen-noncongruence.json) · [PDF](https://github.com/zianyan233/psl2-nielsen-noncongruence/blob/7080da8781138ff95de1485a72cd53032072f5ee/paper/nielsen.pdf) · [Tree · 12 Lean](https://github.com/zianyan233/psl2-nielsen-noncongruence/tree/7080da8781138ff95de1485a72cd53032072f5ee) · [10.5281/zenodo.25146443](https://doi.org/10.5281/zenodo.25146443)
+
+Yuanhongde Wang
+
+Answers Chen’s Annals 2024 all-components question (§5.6, p. 422) for q≥4, modulo simultaneous inner conjugacy. The q=2,3 cases are congruence; absolute Nielsen classes are distinct.
+
+解答 Chen 在 Annals 2024 §5.6 第 422 页提出的所有分支问题：q≥4 的每个内共轭 Nielsen 分支都非同余；q=2,3 则同余。不涉及绝对 Nielsen 类。
+
+**Reported checks** · 12 Lean 4.33.1 modules and 19 standard-only probes; independent exact finite-field and projective group checks. The geometric interpretation is cited, not re-formalized.
+
+[Source · Annals of Mathematics 199 (2024) · Chen, §5.6, p. 422](https://static1.squarespace.com/static/60d92f4398f4bb6a7b5a99c6/t/65dcfcb3b69a510efa7037dd/1708981427968/Chen%2B-%2BNonabelian%2Blevel%2Bstructures%2C%2BNielsen%2Bequivalence%2C%2Band%2BMarkoff%2Btriples.pdf#page=122)
+
+## Quadratic Plücker inequalities for the Wronski map
+
+Wronski 映射的二次 Plücker 不等式
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/wronski-plucker-inequalities) · [Record](../data/records/wronski-plucker-inequalities.json) · [PDF](https://github.com/zianyan233/wronski-plucker-inequalities/blob/b1ce721e0e4ea1a90940ed5e87579c1287b561e3/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/wronski-plucker-inequalities/tree/b1ce721e0e4ea1a90940ed5e87579c1287b561e3) · [10.5281/zenodo.25236224](https://doi.org/10.5281/zenodo.25236224)
+
+Yuanhongde Wang
+
+[JAMS Early View · Karp–Purbhoo, §5.6, Problem 5.28 (authors’ v2, p. 69)](https://arxiv.org/pdf/2309.04645v2#page=69). Answers Problem 5.28, not 5.26. Lean checks scalar and coordinate lemmas; the representation, PSD and Toeplitz arguments are in the paper.
+
+[JAMS Early View · Karp–Purbhoo, §5.6, Problem 5.28 (authors’ v2, p. 69)](https://arxiv.org/pdf/2309.04645v2#page=69). 解答问题 5.28，不涉及 5.26；Lean 核验标量和坐标引理，表示论、半正定和 Toeplitz 判据是纸面证明。
+
+**Reported checks** · Lean 4.33.1 checks the nonzero scalar two-point criterion, its weighted coordinate pullback, and the conditional refined bound and converse. The proof of complex splitting is included. The Specht-module construction of the splitting data, the positive-semidefinite and Toeplitz criteria, and sharpness remain paper proofs. Five axiom reports use only standard axioms; exact checks include 4,007 rational planes.
+
+[Source · JAMS Early View · Karp–Purbhoo, §5.6, Problem 5.28 (authors’ v2, p. 69)](https://arxiv.org/pdf/2309.04645v2#page=69)
+
+## Single-Exponential Algorithms for Ulam k-Median
+
+Ulam k-Median 的单指数算法
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ulam-k-median-single-exponential) · [Record](../data/records/ulam-k-median-single-exponential.json) · [PDF](https://github.com/zianyan233/ulam-k-median-single-exponential/blob/c7b22c0e4f4373f258d4e5670980dc24d2965526/paper/main.pdf) · [Tree · 9 Lean](https://github.com/zianyan233/ulam-k-median-single-exponential/tree/c7b22c0e4f4373f258d4e5670980dc24d2965526) · [10.5281/zenodo.25135874](https://doi.org/10.5281/zenodo.25135874)
+
+Yuanhongde Wang
+
+An exact Ulam k-Median algorithm with running time 2^{O(d)}(1+k/d)^d times a polynomial in input length, plus a one-median subexponential obstruction under ETH. Median, not center.
+
+回答 ICALP 2026 第 19 篇 §5 的 Ulam k-Median 运行时间问题：联合参数单指数，单中心在 ETH 下不可次指数。不涉及 k-Center。
+
+**Reported checks** · Nine Lean 4.33.1 modules and 70 standard-only probes verify the exact algorithmic core. Independent direct and Lake builds plus three exact Python checks passed. The ETH lower bound uses cited results and is not formalized.
+
+## Super atoms by intersection of marked affine words
+
+**Lean module · 模块** · [Repository](https://github.com/zianyan233/superatom-tableaux-intersection) · [Record](../data/records/superatom-tableaux-intersection.json) · [PDF](https://github.com/zianyan233/superatom-tableaux-intersection/blob/c56db222d83cafe831941222ae4c934079b5bde1/paper/main.pdf) · [Tree · 58 Lean](https://github.com/zianyan233/superatom-tableaux-intersection/tree/c56db222d83cafe831941222ae4c934079b5bde1) · [10.5281/zenodo.25192584](https://doi.org/10.5281/zenodo.25192584)
+
+Yuanhongde Wang
+
+Resolves [Blasiak–Morse–Pun, Inventiones mathematicae 236 (2024), Conjecture 2.22, p. 494](https://link.springer.com/content/pdf/10.1007/s00222-024-01237-5.pdf#page=12). Lean 4.33.1 proves the original tableau-set equality, using exactly the three standard axioms. The separate affine argument is proved in the preprint, not certified by Lean.
+
+[Inventiones mathematicae 236 (2024)，猜想 2.22，第 494 页](https://link.springer.com/content/pdf/10.1007/s00222-024-01237-5.pdf#page=12)。Lean 4.33.1 直接证明原题的杨表集合相等，复核仅含三项标准公理。论文另给仿射证明；该独立论证不在 Lean 验证范围内。
+
+**Reported checks** · Lean 4.33.1 proves the original tableau-set equality directly. Fresh import confirms exactly the three standard axioms. The preprint's separate affine-rank argument is not certified by this Lean development.
+
+[Source · Inventiones mathematicae 236 (2024) · Conjecture 2.22, p. 494](https://link.springer.com/content/pdf/10.1007/s00222-024-01237-5.pdf#page=12)
+
+## Two Rare Distances for Fifteen and Sixteen Points in the Plane (Erdős Problem #132)
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/erdos-132-planar-distances) · [Record](../data/records/erdos-132-planar-distances.json) · [PDF](https://github.com/zianyan233/erdos-132-planar-distances/blob/c721675412490f4c77738ff68a89e35e29b78e5d/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/erdos-132-planar-distances/tree/c721675412490f4c77738ff68a89e35e29b78e5d) · [10.5281/zenodo.24934468](https://doi.org/10.5281/zenodo.24934468)
+
+Yuanhongde Wang
+
+Selected algebraic or finite checks only. The general argument is on paper.
+
+局部代数引理或有限实例核验；一般论证依赖纸面证明。

@@ -1,0 +1,28 @@
+{
+  "id": "greedy-online-matching-with-sublinear-excess",
+  "topic": "online",
+  "title": "Greedy Online Matching on the Line with Sublinear Excess Supply",
+  "zh": "Greedy Online Matching on the Line with Sublinear Excess Supply",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707430"
+  ],
+  "repository": "https://github.com/zianyan233/greedy-online-matching-with-sublinear-excess",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean checks the shuffle identity, interior merge cancellation, marking polynomial and a geometric product bound. Python compares the exact formula and prefix sums with forward Dirichlet mixtures using rational arithmetic for all 78 ranks with one to twelve servers. The probability model, integrals, generating functions, asymptotics, offline lower bound and competitive ratio rely on the written proof.",
+  "sources": [
+    {
+      "label": "Eric Balkanski, Yuri Faenza and Noemie Perivier, ACM EC 2023, full version arXiv:2210.03166v3, Appendix A.4, page 28",
+      "url": "https://arxiv.org/pdf/2210.03166v3#page=30"
+    }
+  ],
+  "archive_line": 28,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "e371d6c5d9079d3ec3be2f2b5f003126358f4e89"
+}

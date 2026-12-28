@@ -1,0 +1,23 @@
+{
+  "id": "shallit-morphic-hankel",
+  "topic": "structure",
+  "title": "Binary Continued Fraction, 2-Mahler Structure, and Lean 4 Verification for Shallit's Morphic Hankel Determinants",
+  "zh": "Binary Continued Fraction, 2-Mahler Structure, and Lean 4 Verification for Shallit's Morphic Hankel Determinants",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.25120761"
+  ],
+  "repository": "https://github.com/zianyan233/shallit-morphic-hankel",
+  "pdf": null,
+  "lean_files": 2,
+  "scope": "2,511 lines of zero-`sorry` Lean 4 (38 standard-axiom checks): exact mod-2 Laurent continued fraction, scale-invariant adjacent odd Hankel pairs, 2-Mahler order 3, transcendence over $\\mathbb{Q}(x)$ & odd $\\mathbb{F}_p(x)$, modular verification through 131,072.",
+  "scope_zh": "2,511 行零 `sorry` Lean 4（38 条标准公理）：精确模 2 Laurent 连分数、尺度不变相邻奇 Hankel 对、3 阶 2-Mahler 与超越性定理、模算术验算至 131,072。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 221,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "5e8dd1c38440b2087cac57c7d196bf213902084c"
+}

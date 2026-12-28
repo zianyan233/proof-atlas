@@ -1,0 +1,23 @@
+{
+  "id": "double-disks-ptas-parameterized-hardness",
+  "topic": "structure",
+  "title": "Covering by Double Disks: Approximation and Parameterized Complexity",
+  "zh": "双半径圆盘覆盖：近似算法与参数复杂度",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25125895"
+  ],
+  "repository": "https://github.com/zianyan233/double-disks-ptas-parameterized-hardness",
+  "pdf": "paper/main.pdf",
+  "lean_files": 28,
+  "scope": "Addresses both questions in Dagstuhl 25201 §5.1. Q1: PTAS, but no FPTAS or exact polynomial-time algorithm unless P=NP. Q2: without a supplied bound on optimal small-disk support, exact FPT would imply FPT=W[1]. Lean checks core arguments; geometry and complexity bridges are spelled out in the paper.",
+  "scope_zh": "回答 Dagstuhl 25201 §5.1 两问：有 PTAS，除非 P=NP 否则没有 FPTAS 或精确多项式算法；不给最优解的小圆盘数量上界时，精确 FPT 将推出 FPT=W[1]。Lean 核验核心论证，几何与复杂度衔接见论文。",
+  "verification": "Lean 4.33.1 checks core approximation and reduction arguments (26 modules, 181 standard-axiom reports) and eight exact Python suites reproduce finite checks. The manuscripts supply the remaining geometric and complexity arguments; this is not an end-to-end formalization of executable algorithms.",
+  "sources": [],
+  "archive_line": 159,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "b421c6dad5a4bc89917ee14919094c58c0747da2"
+}

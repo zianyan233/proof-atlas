@@ -1,0 +1,28 @@
+{
+  "id": "superatom-tableaux-intersection",
+  "topic": "structure",
+  "title": "Super atoms by intersection of marked affine words",
+  "zh": "Super atoms by intersection of marked affine words",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.25192584"
+  ],
+  "repository": "https://github.com/zianyan233/superatom-tableaux-intersection",
+  "pdf": "paper/main.pdf",
+  "lean_files": 58,
+  "scope": "Resolves [Blasiak–Morse–Pun, Inventiones mathematicae 236 (2024), Conjecture 2.22, p. 494](https://link.springer.com/content/pdf/10.1007/s00222-024-01237-5.pdf#page=12). Lean 4.33.1 proves the original tableau-set equality, using exactly the three standard axioms. The separate affine argument is proved in the preprint, not certified by Lean.",
+  "scope_zh": "[Inventiones mathematicae 236 (2024)，猜想 2.22，第 494 页](https://link.springer.com/content/pdf/10.1007/s00222-024-01237-5.pdf#page=12)。Lean 4.33.1 直接证明原题的杨表集合相等，复核仅含三项标准公理。论文另给仿射证明；该独立论证不在 Lean 验证范围内。",
+  "verification": "Lean 4.33.1 proves the original tableau-set equality directly. Fresh import confirms exactly the three standard axioms. The preprint's separate affine-rank argument is not certified by this Lean development.",
+  "sources": [
+    {
+      "label": "Inventiones mathematicae 236 (2024) · Conjecture 2.22, p. 494",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00222-024-01237-5.pdf#page=12"
+    }
+  ],
+  "archive_line": 215,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "c56db222d83cafe831941222ae4c934079b5bde1"
+}

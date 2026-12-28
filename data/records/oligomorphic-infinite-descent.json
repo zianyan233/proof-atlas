@@ -1,0 +1,28 @@
+{
+  "id": "oligomorphic-infinite-descent",
+  "topic": "logic",
+  "title": "An infinite invariant filtration on the countable atomless Boolean algebra",
+  "zh": "可数无原子布尔代数上的无限不变过滤",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25405246"
+  ],
+  "repository": "https://github.com/zianyan233/oligomorphic-infinite-descent",
+  "pdf": "paper/main.pdf",
+  "lean_files": 3,
+  "scope": "[LICS 2026 · Yang, Bojańczyk and Klin, §9, third question (p. 82:25)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25). An infinite strict invariant chain defeats finite length for the countable atomless Boolean algebra. Lean checks countability and the chain; the paper proves oligomorphy. The other two questions are not addressed.",
+  "scope_zh": "[LICS 2026 · Yang、Bojańczyk 与 Klin，第 9 节第三问（p. 82:25）](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25)。可数无原子布尔代数的自由置换模具有无限严格下降链。Lean 检查可数性和不变下降链，寡态性由论文给出；不解决另外两问。",
+  "verification": "Lean 4.36.0 checks countability and the strict invariant chain on the Cantor clopen algebra. Oligomorphy is proved in the manuscript. Python independently checks finite incidence identities.",
+  "sources": [
+    {
+      "label": "LICS 2026 · Yang, Bojańczyk and Klin, §9, third question (p. 82:25)",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25"
+    }
+  ],
+  "archive_line": 85,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "9bedfc41d582ab7c29afdb090f37be91e4acbd7e"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sun-disjoint-cosets-k6",
+  "topic": "arithmetic",
+  "title": "Weighted Coset Packing and Zhi-Wei Sun's Disjoint Left Cosets Conjecture through $k \\le 6$",
+  "zh": "Weighted Coset Packing and Zhi-Wei Sun's Disjoint Left Cosets Conjecture through $k \\le 6$",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.25120763"
+  ],
+  "repository": "https://github.com/zianyan233/sun-disjoint-cosets-k6",
+  "pdf": null,
+  "lean_files": 2,
+  "scope": "658 lines of zero-`sorry` Lean 4 (8 standard-axiom checks): weighted coset packing with half-index prime threshold resolving $k \\le 6$ plus infinite family and 497 finite-group patterns.",
+  "scope_zh": "658 行零 `sorry` Lean 4（8 条标准公理）：加权陪集装箱与半指数素数阈值解决 $k \\le 6$（推进此前 $k \\le 5$）并附无穷族与 497 有限群模式检验。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 223,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "84eec6ed2391696d49057358afc625817e523d5f"
+}

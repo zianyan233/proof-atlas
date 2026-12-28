@@ -1,0 +1,223 @@
+[Proof Atlas](../README.md) · [中文](../README.zh-CN.md) · [CSV](catalog.csv) · [Map](claims.md) · [Topics](README.md)
+
+# Fair division & allocation · 公平分配与资源配置
+
+18 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+
+## A Polynomial-Time 5/6-EPMMS Algorithm and Improved Simultaneous PMMS–EFX Guarantees
+
+**Lean module · 模块** · [Repository](https://github.com/zianyan233/epmms-fair-allocation) · [Record](../data/records/epmms-fair-allocation.json) · [PDF](https://github.com/zianyan233/epmms-fair-allocation/blob/74394b75387477a6dbdc4eb9727b6634d75142ad/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/epmms-fair-allocation/tree/74394b75387477a6dbdc4eb9727b6634d75142ad) · [10.5281/zenodo.24930288](https://doi.org/10.5281/zenodo.24930288)
+
+Yuanhongde Wang
+
+Formalizes finite additive instances, `PMMS`, `EPMMS`, `EpistemicEFX`, and the constructive allocation function, covering **all 7 numbered results**: Theorems 1–6 ($\frac{4}{2+3\beta}$-EPMMS and $\beta$-EEFX for $\beta \in [14/15, 1]$, including $5/6$-EPMMS) and Theorem 7 (13-good unique optimum $333691/334720$ and no-exact-PMMS pruning tree). Machine bit-complexity is outside the formalization.
+
+从任意有限非负加性实例、`PMMS`、`EPMMS`、`EpistemicEFX` 及构造性分配函数出发，**覆盖全部 7 条编号结果**：Theorems 1–6（对任意 $\beta \in [14/15, 1]$ 同时保证 $\frac{4}{2+3\beta}$-EPMMS 与 $\beta$-EEFX，含 $5/6$-EPMMS）与 Theorem 7（13 物品唯一最优因子 $333691/334720$ 与无精确 PMMS 剪枝树）。图灵机比特复杂度未在 Lean 内形式化。
+
+## A three-agent counterexample to the Even–Paz RAT-degree conjecture
+
+Even–Paz RAT 次数猜想的三人反例
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/even-paz-rat-degree-counterexample) · [Record](../data/records/even-paz-rat-degree-counterexample.json) · [PDF](https://github.com/zianyan233/even-paz-rat-degree-counterexample/blob/4fb34eb56365d10ce93250916482aac4e615b4b4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/even-paz-rat-degree-counterexample/tree/4fb34eb56365d10ce93250916482aac4e615b4b4) · [10.5281/zenodo.25554457](https://doi.org/10.5281/zenodo.25554457)
+
+Yuanhongde Wang
+
+Exact 3-agent counterexample refuting the Even–Paz RAT-degree conjecture (Hartman–Segal-Halevi–Tao, EC 2025, p. 1008), with Lean 4 + Mathlib proof and exact checks.
+
+精确三人反例反驳 Even–Paz RAT 次数猜想（Hartman–Segal-Halevi–Tao，EC 2025，p. 1008），附 Lean 4 + Mathlib 证明与精确检验。
+
+## Choosing the Positive Set in Maximum Nash Welfare: RAT-Degree Beyond One
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/mnw-positive-set-rat-degree) · [Record](../data/records/mnw-positive-set-rat-degree.json) · [PDF](https://github.com/zianyan233/mnw-positive-set-rat-degree/blob/7f25af92ff8942d2538e4fc77d272182753a67c8/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/mnw-positive-set-rat-degree/tree/7f25af92ff8942d2538e4fc77d272182753a67c8) · [10.5281/zenodo.25707330](https://doi.org/10.5281/zenodo.25707330)
+
+Yuanhongde Wang
+
+Independent preprint with partial Lean checks.
+
+独立预印本，Lean 仅验证部分引理。
+
+**Reported checks** · Lean 4.37.0 with Std checks six partial lemmas on conditional priority implications, row counts and integer product comparisons. Python enumerates allocations with exact arithmetic for 2086 loss witnesses and 416 upper-bound completions. The real-valued mechanism, exchange hypotheses, construction of completions, universal quantifiers and upper-bound proof rely on the paper. Neither the Lean file nor the finite checks certify the entire theorem.
+
+[Source · Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, ACM EC 2025, extended version arXiv 2502.18805v3, Open Question 5.12 on page 14](https://arxiv.org/pdf/2502.18805v3)
+
+## Connected Proportional Cake Cutting with RAT-Degree at Least Two
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/connected-cake-rat-degree-two) · [Record](../data/records/connected-cake-rat-degree-two.json) · [PDF](https://github.com/zianyan233/connected-cake-rat-degree-two/blob/b7c8c3302e6d365639241a949ad5c1fa10c45399/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/connected-cake-rat-degree-two/tree/b7c8c3302e6d365639241a949ad5c1fa10c45399) · [10.5281/zenodo.25707165](https://doi.org/10.5281/zenodo.25707165)
+
+Yuanhongde Wang
+
+Independent preprint with partial Lean checks.
+
+独立预印本，Lean 仅验证部分引理。
+
+**Reported checks** · Lean checks eight key lemmas on the common target, half-value bound, split, residual race, block coverage, averaging and safety logic, with arithmetic in integer units. Python checks rational fallback profiles, paired plans for three to six agents, six shared completions and a full-information gain. Quantile geometry, the existence of the shared completion, and the general theorem rely on the written proof, not a full Lean formalization.
+
+[Source · Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, EC 2025, extended version v3, Open Question 6.1, page 17](https://arxiv.org/pdf/2502.18805v3)
+
+## Doubled Logarithmic and Improved Five-Agent Inapproximability Bounds for Maximin Share Allocations
+
+**Lean module · 模块** · [Repository](https://github.com/zianyan233/mms-inapproximability-bounds) · [Record](../data/records/mms-inapproximability-bounds.json) · [PDF](https://github.com/zianyan233/mms-inapproximability-bounds/blob/b467248ce5dc7ae6d70ce3f822028db34b2d4a79/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/mms-inapproximability-bounds/tree/b467248ce5dc7ae6d70ce3f822028db34b2d4a79) · [10.5281/zenodo.24934456](https://doi.org/10.5281/zenodo.24934456)
+
+Yuanhongde Wang
+
+Formalizes additive `Valuation`, `Allocation`, `goodsMMS`, and `choresMMS`, covering **all 6 numbered results**: Theorem 1 (all $n \ge 1026$ with $48\log_2 n$ denominator), Theorem 2 (exact 5-agent 18-item ratios $67/68$ and $74/73$), Lemmas 3–5, and Proposition 6 ($1/48$ ceiling).
+
+从加性 `Valuation`、`Allocation`、`goodsMMS`、`choresMMS` 原始定义出发，**覆盖全部 6 条编号结果**：Theorem 1（对所有 $n \ge 1026$ 给出分母 $48\log_2 n$ 下界）、Theorem 2（5 人 18 物品精确紧界 $67/68$ 与 $74/73$）、Lemmas 3–5 与 Proposition 6（$1/48$ 上界）。
+
+## Exact Distortion and Query Complexity Bounds for Comparison-Based Fair Division
+
+**Lean module · 模块** · [Repository](https://github.com/zianyan233/comparison-based-mms-distortion) · [Record](../data/records/comparison-based-mms-distortion.json) · [PDF](https://github.com/zianyan233/comparison-based-mms-distortion/blob/7824d3e16f98a887825f86d047250b7d8e3739dc/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/comparison-based-mms-distortion/tree/7824d3e16f98a887825f86d047250b7d8e3739dc) · [10.5281/zenodo.24963154](https://doi.org/10.5281/zenodo.24963154)
+
+Yuanhongde Wang
+
+Formalizes additive valuations, `goodsMMS`/`choresMMS`, bundle-ranking equivalence classes, and deterministic comparison trees: proves $n=2$ exactness, $(3,9)$ lower bounds ($44/43$ chores, $40/39$ goods, $4/1677$ separation), exact $31/30$ $(4,11)$ v2 distortion, finite reduction $D_{n,n^{2n}}$, and variable-$n$ PROP1/EF1 depth lower bounds. Exhaustive $(3,8)$/$(3,9)$ polyhedral upper bounds & $(4,11)$ grid checks are in `scripts/verify.py`.
+
+从加性估值、`goodsMMS`/`choresMMS`、包比较等价类与确定性比较树出发，证明 $n=2$ 精确性、$(3,9)$ 下界（坏物 $44/43$、好物 $40/39$、严格分离 $4/1677$）、$(4,11)$ v2 精确扭曲度 $31/30$、有限约化 $D_{n,n^{2n}}$ 与变 $n$ PROP1/EF1 查询深度下界。$(3,8)$/$(3,9)$ 多面体上界枚举与 $(4,11)$ 网格搜索在 `scripts/verify.py` 复现。
+
+## Existence of EFX Allocations for Three Agents and Nine Additive Chores: A Dual-Certified, Lean-Formalized Proof
+
+**Conditional Lean · 有前提** · [Repository](https://github.com/zianyan233/chores-efx-3agent) · [Record](../data/records/chores-efx-3agent.json) · [PDF](https://github.com/zianyan233/chores-efx-3agent/blob/002d4b815d67694e421d211cd4503da9b6e6d097/paper/efx_3agents_9chores.pdf) · [Tree · 5 Lean](https://github.com/zianyan233/chores-efx-3agent/tree/002d4b815d67694e421d211cd4503da9b6e6d097) · [10.5281/zenodo.25028352](https://doi.org/10.5281/zenodo.25028352) · [Dependencies](claims.md#chores-efx-3agent)
+
+Yuanhongde Wang
+
+Formalizes additive chores `IsEFX`/`AllEFX`, Zero-Row Lemma, `efx_acyclic_envy`, 5-case `efx_insertion_shared_cheapest`, full canonical reduction `efx_of_canonical_alt`, `badUnpruned_iff_badPruned`, `SplitTree`/`tree_sound`, `zhang16_implies_alt_rev`, rational Farkas checker, and conditional `efx_3_9_from_verified_tree` (`0` sorry, standard axioms only). Base case $m=8$ and 16,740-leaf QF\_LRA refutations (`417.05s` 7-layer audit `ALL_PASSED: true`) are externally discharged by both `Z3` and `cvc5 --check-proofs`; `companion_studies/` holds separate $m \in \{9..12\}$ counterexample search, cubic lower bounds, and `<3`-EFX experiments.
+
+形式化加性坏物 `IsEFX`/`AllEFX`、零行引理、`efx_acyclic_envy`、5 情况插入引理 `efx_insertion_shared_cheapest`、完整规范化归约 `efx_of_canonical_alt`、剪枝等价 `badUnpruned_iff_badPruned`、`SplitTree`/`tree_sound`、`zhang16_implies_alt_rev`、有理数 Farkas 检查器及条件主定理 `efx_3_9_from_verified_tree`（零 `sorry`，仅标准公理）。基础情况 $m=8$ 与 16,740 叶 QF\_LRA 树（`417.05s` 七层审计 `ALL_PASSED: true`）由 `Z3` 与 `cvc5 --check-proofs` 外部验证；`companion_studies/` 另附 $m \in \{9..12\}$ 搜寻、三次下界及 `<3`-EFX 实验分析。
+
+## Non-Excludable Truthful Cake Sharing Beyond Position-Obliviousness
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/truthful-nonexcludable-cake-sharing) · [Record](../data/records/truthful-nonexcludable-cake-sharing.json) · [PDF](https://github.com/zianyan233/truthful-nonexcludable-cake-sharing/blob/ee376c81d95a791bd8df82cc329445e1956d3efc/paper/main.pdf) · [Tree · 2 Lean](https://github.com/zianyan233/truthful-nonexcludable-cake-sharing/tree/ee376c81d95a791bd8df82cc329445e1956d3efc) · [10.5281/zenodo.24920768](https://doi.org/10.5281/zenodo.24920768)
+
+Yuanhongde Wang
+
+Selected algebraic or finite checks only. The general argument is on paper.
+
+局部代数引理或有限实例核验；一般论证依赖纸面证明。
+
+## Polynomial player dependence for envy-free bandit allocation
+
+无嫉妒多臂老虎机分配的多项式玩家遗憾界
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/polynomial-regret-envy-free-bandits) · [Record](../data/records/polynomial-regret-envy-free-bandits.json) · [PDF](https://github.com/zianyan233/polynomial-regret-envy-free-bandits/blob/5eefd8132050d655a52eb78fa8d8cf54440e851c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/polynomial-regret-envy-free-bandits/tree/5eefd8132050d655a52eb78fa8d8cf54440e851c) · [10.5281/zenodo.25554447](https://doi.org/10.5281/zenodo.25554447)
+
+Yuanhongde Wang
+
+Affirmative answer to Procaccia–Schiffer–Zhang (NeurIPS 2024 §6): polynomial-in-$n$ regret $\tilde{O}(n^{5/3} m^{4/3} T^{2/3})$ under envy-freeness in expectation, with Lean 4 + Mathlib proof and exact checks.
+
+肯定回答 Procaccia–Schiffer–Zhang（NeurIPS 2024 §6）：期望无嫉妒下多项式 $n$ 遗憾界 $\tilde{O}(n^{5/3} m^{4/3} T^{2/3})$，附 Lean 4 + Mathlib 证明与精确检验。
+
+## Polynomial-Time EF1 Allocation with RAT-Degree n-1: Verifying a Proposal Instead of Optimizing
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/efone-proposal-verification-rat-degree) · [Record](../data/records/efone-proposal-verification-rat-degree.json) · [PDF](https://github.com/zianyan233/efone-proposal-verification-rat-degree/blob/1d95f94987e80b8b951ccd3e3db0c98927e14708/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/efone-proposal-verification-rat-degree/tree/1d95f94987e80b8b951ccd3e3db0c98927e14708) · [10.5281/zenodo.25707273](https://doi.org/10.5281/zenodo.25707273)
+
+Yuanhongde Wang
+
+Independent preprint with partial Lean checks.
+
+独立预印本，Lean 仅验证部分引理。
+
+**Reported checks** · Lean proves local row implications for the transfer and trimming rotation on natural utility tables, integer code lifting, integer-coordinate midpoint separation and a conditional safety contradiction. Python checks 21120 binary witnesses, 1200 seeded rational witnesses, 50 reverse gains, the paper example and fallbacks with exact arithmetic. The full mechanism, allocation repair and termination, general signal construction, exact degree and complexity rely on the paper proof.
+
+[Source · Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, ACM EC 2025, extended version arXiv:2502.18805v3, Open Question 5.1, page 10](https://arxiv.org/pdf/2502.18805v3)
+
+## Position Fairness and the Instability of Nash-Optimal Allocations
+
+位置公平与纳什最优分配的不稳定性
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/aaai-position-fair-allocation) · [Record](../data/records/aaai-position-fair-allocation.json) · [PDF](https://github.com/zianyan233/aaai-position-fair-allocation/blob/88928bf2f5cae30b1b55bc8f669330d540596de7/paper/main.pdf) · [Tree · 6 Lean](https://github.com/zianyan233/aaai-position-fair-allocation/tree/88928bf2f5cae30b1b55bc8f669330d540596de7) · [10.5281/zenodo.25139864](https://doi.org/10.5281/zenodo.25139864)
+
+Yuanhongde Wang
+
+Answers both AAAI 2026 §7 questions. For three agents, the gap between Nash-optimal allocations may require arbitrarily many deletions. A scale-invariant PEF1 rule always produces an EF1 and integrally Pareto-optimal allocation. No polynomial-time claim.
+
+回答 AAAI 2026 §7 两问：三人情形下，两份纳什最优分配的差距可能需要删任意多件才能消除；存在保持估值独立缩放不变的 PEF1 规则，始终给出 EF1 且帕累托最优的整数分配。不主张多项式时间。
+
+**Reported checks** · An independent fresh-project replay verified six Lean 4.33.1 modules, 61 axiom reports using only standard axioms, and two exact Python suites. The result concerns integral allocations and does not claim polynomial-time running time.
+
+## Sharp Guarantees for Layered Drafting, Penalized Nash Welfare, and Fixed-Agent Exact EF1 with EFkX
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/efkx-ef1-fair-allocation) · [Record](../data/records/efkx-ef1-fair-allocation.json) · [PDF](https://github.com/zianyan233/efkx-ef1-fair-allocation/blob/b07378612a57330d44ba5527dd98377c58545a5c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/efkx-ef1-fair-allocation/tree/b07378612a57330d44ba5527dd98377c58545a5c) · [10.5281/zenodo.24931478](https://doi.org/10.5281/zenodo.24931478)
+
+Yuanhongde Wang
+
+Selected algebraic or finite checks only. The general argument is on paper.
+
+局部代数引理或有限实例核验；一般论证依赖纸面证明。
+
+## Sharper Impossibilities and Public-Ranking Mechanisms for Truthful Maximin Share Allocation
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/truthful-mms-approximation) · [Record](../data/records/truthful-mms-approximation.json) · [PDF](https://github.com/zianyan233/truthful-mms-approximation/blob/0e2c1973fcdd7190eca395b060b7705f1e322f8e/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/truthful-mms-approximation/tree/0e2c1973fcdd7190eca395b060b7705f1e322f8e) · [10.5281/zenodo.24927845](https://doi.org/10.5281/zenodo.24927845)
+
+Yuanhongde Wang
+
+Selected algebraic or finite checks only. The general argument is on paper.
+
+局部代数引理或有限实例核验；一般论证依赖纸面证明。
+
+## Sublinear Reordering Buffers for Temporal Approximate EF1
+
+时序近似 EF1 的次线性重排序缓冲区
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/sublinear-buffers-temporal-ef1) · [Record](../data/records/sublinear-buffers-temporal-ef1.json) · [PDF](https://github.com/zianyan233/sublinear-buffers-temporal-ef1/blob/f9446e891eb537738d5febae49d78d346853bacb/paper/general.pdf) · [Tree · 23 Lean](https://github.com/zianyan233/sublinear-buffers-temporal-ef1/tree/f9446e891eb537738d5febae49d78d346853bacb) · [10.5281/zenodo.25133661](https://doi.org/10.5281/zenodo.25133661)
+
+Yuanhongde Wang
+
+Answers the approximate smaller-buffer direction of NeurIPS 2026 §6 for fixed agent counts, pure goods and pure chores. It does not close the separate exact EF1 every-singleton-step gap.
+
+回答 NeurIPS 2026 §6 的近似小缓冲区问题：固定人数，纯商品与纯杂务均适用。不解决单件逐步精确 EF1 的独立缺口。
+
+**Reported checks** · 23 Lean 4.33.1 modules and 120 standard-only probes verify core contracts. The paper assembles the online algorithm. Exact tests for both signs and an independent cold replay passed.
+
+## The RAT-Degree of Envy-Cycle Elimination
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/binary-safe-manipulation-of-envy-cycle-elimination) · [Record](../data/records/binary-safe-manipulation-of-envy-cycle-elimination.json) · [PDF](https://github.com/zianyan233/binary-safe-manipulation-of-envy-cycle-elimination/blob/0bad4bf698267750eb7b3b604176afabac20fa72/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/binary-safe-manipulation-of-envy-cycle-elimination/tree/0bad4bf698267750eb7b3b604176afabac20fa72) · [10.5281/zenodo.25707310](https://doi.org/10.5281/zenodo.25707310)
+
+Yuanhongde Wang
+
+Independent preprint with partial Lean checks.
+
+独立预印本，Lean 仅验证部分引理。
+
+**Reported checks** · Lean checks nine conditional lemmas on source sets, retention, acyclic priority, induction and safe gains. Python enumerates small additive profiles, all legal rotations, all stationary source maps for three agents with three goods, and two-good exceptions. The paper proves the allocation invariants, witness constructions, timing cases and general theorems. The mechanism and full results are not formalized in Lean.
+
+[Source · Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, ACM EC 2025, extended version, Open Question 5.2, page 11](https://arxiv.org/pdf/2502.18805v3)
+
+## The RAT-degree of maximum Nash welfare cake cutting
+
+最大纳什福利切蛋糕的 RAT 次数
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/mnw-cake-rat-degree) · [Record](../data/records/mnw-cake-rat-degree.json) · [PDF](https://github.com/zianyan233/mnw-cake-rat-degree/blob/a80e5be6da5f88555c9ae4ad0aa8adc70801bca3/paper/main.pdf) · [Tree · 5 Lean](https://github.com/zianyan233/mnw-cake-rat-degree/tree/a80e5be6da5f88555c9ae4ad0aa8adc70801bca3) · [10.5281/zenodo.25554441](https://doi.org/10.5281/zenodo.25554441)
+
+Yuanhongde Wang
+
+Independent preprint on the RAT-degree of maximum Nash welfare cake cutting, with scoped Lean 4 proofs and exact verification.
+
+关于最大纳什福利切蛋糕 RAT 次数的独立预印本，附限定范围的 Lean 4 证明与精确验证。
+
+**Reported checks** · A finite-market core in Lean 4.33.1 with Mathlib derives the no-profit comparison given four market certificates and the exposure conditions. All 37 axiom reports contain only standard axioms. The manuscript supplies the optimality, limiting and strategy interfaces. Exact rational tests cover ties, prices, zero reports and the full-information example.
+
+[Source · EC 2025 · Hartman, Segal-Halevi and Tao, §6, Open Question 6.3](https://arxiv.org/pdf/2502.18805v3#page=18)
+
+## The RAT-degree of volatile priority round robin
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree) · [Record](../data/records/volatile-priority-round-robin-rat-degree.json) · [PDF](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree/blob/7304daadf5cbce5b8ce756fe798ce5e6850b9e7a/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree/tree/7304daadf5cbce5b8ce756fe798ce5e6850b9e7a) · [10.5281/zenodo.25707240](https://doi.org/10.5281/zenodo.25707240)
+
+Yuanhongde Wang
+
+Independent preprint with partial Lean checks.
+
+独立预印本，Lean 仅验证部分引理。
+
+**Reported checks** · Lean proves the one-extra-good invariant through greedy turns, a survivor lemma and a natural number payoff inequality. Python checks integer drafts for adverse completions, the one-known-agent deviation and the single-good control example on finite grids. The general real-valued bounds, simultaneous realization of orders, safety quantifiers and nonuniqueness proof are on paper, not fully formalized.
+
+[Source · Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, ACM EC 2025, extended version v3, Open Question 5.17, page 16](https://arxiv.org/pdf/2502.18805v3)
+
+## Tightened Bounds for Online Maximin Share Allocations with Advice
+
+**Lean module · 模块** · [Repository](https://github.com/zianyan233/online-mms-advice-bounds) · [Record](../data/records/online-mms-advice-bounds.json) · [PDF](https://github.com/zianyan233/online-mms-advice-bounds/blob/bb41df55ae8e36dda01b9aedf7a7aca0d874877d/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/online-mms-advice-bounds/tree/bb41df55ae8e36dda01b9aedf7a7aca0d874877d) · [10.5281/zenodo.24963161](https://doi.org/10.5281/zenodo.24963161)
+
+Yuanhongde Wang
+
+Formalizes online arrival trees, `goodsMMS`/`choresMMS`, interval advice, and randomized oblivious allocators: proves deterministic 2-agent goods upper bound $5/8 < 12/19$, oblivious expected full-MMS exact optima ($1$ at $n=2$, $2$ at $n=3$), universal queue-weighted interval bound $(1+(47/17)(n-1)\sqrt{Q})^{-1}$, and sharp chore removal threshold. Exact small-$n$ rational LPs are in `scripts/verify.py`.
+
+从在线到达树、`goodsMMS`/`choresMMS`、区间建议与无知随机分配器出发，证明 2 人确定性上界 $5/8 < 12/19$、无知期望满 MMS 最优值（$n=2$ 为 $1$、$n=3$ 为 $2$）、全维度队列加权区间下界 $(1+(47/17)(n-1)\sqrt{Q})^{-1}$ 与坏物删除精确阈值。小 $n$ 精确有理 LP 在 `scripts/verify.py` 复现。

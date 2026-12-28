@@ -1,0 +1,23 @@
+{
+  "id": "mean-selection-4d-three-examples",
+  "topic": "learning",
+  "title": "The sharp three-example mean-selection constant in four dimensions",
+  "zh": "四维三样本均值选择的紧常数",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554459"
+  ],
+  "repository": "https://github.com/zianyan233/mean-selection-4d-three-examples",
+  "pdf": "paper/main.pdf",
+  "lean_files": 6,
+  "scope": "Exact ratio $1 + (11 - \\sqrt{13})/36$ for three-example mean selection in $\\mathbb{R}^4$ (Hanneke–Moran–Shlimovich–Yehudayoff, COLT 2025 Question 1, $d=4, n=3$), with Lean 4 + Mathlib proof and exact checks.",
+  "scope_zh": "$\\mathbb{R}^4$ 三样本均值选择精确比值 $1 + (11 - \\sqrt{13})/36$（Hanneke–Moran–Shlimovich–Yehudayoff，COLT 2025 问题 1，$d=4, n=3$），附 Lean 4 + Mathlib 证明与精确检验。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 79,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "5837590a8d637d97767971f40f79252c19ebe57b"
+}

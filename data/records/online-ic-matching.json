@@ -1,0 +1,23 @@
+{
+  "id": "online-ic-matching",
+  "topic": "online",
+  "title": "Separating Arrival-Time Incentive Compatibility from Position-Server Fairness in Online Bipartite Matching",
+  "zh": "Separating Arrival-Time Incentive Compatibility from Position-Server Fairness in Online Bipartite Matching",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.24931469"
+  ],
+  "repository": "https://github.com/zianyan233/online-ic-matching",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Selected algebraic or finite checks only. The general argument is on paper.",
+  "scope_zh": "局部代数引理或有限实例核验；一般论证依赖纸面证明。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 242,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "cd25780090d416b1a25d355dd521dfe408963030"
+}

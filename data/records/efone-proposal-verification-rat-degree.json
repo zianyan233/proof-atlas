@@ -1,0 +1,28 @@
+{
+  "id": "efone-proposal-verification-rat-degree",
+  "topic": "division",
+  "title": "Polynomial-Time EF1 Allocation with RAT-Degree n-1: Verifying a Proposal Instead of Optimizing",
+  "zh": "Polynomial-Time EF1 Allocation with RAT-Degree n-1: Verifying a Proposal Instead of Optimizing",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707273"
+  ],
+  "repository": "https://github.com/zianyan233/efone-proposal-verification-rat-degree",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean proves local row implications for the transfer and trimming rotation on natural utility tables, integer code lifting, integer-coordinate midpoint separation and a conditional safety contradiction. Python checks 21120 binary witnesses, 1200 seeded rational witnesses, 50 reverse gains, the paper example and fallbacks with exact arithmetic. The full mechanism, allocation repair and termination, general signal construction, exact degree and complexity rely on the paper proof.",
+  "sources": [
+    {
+      "label": "Eden Hartman, Erel Segal-Halevi and Biaoshuai Tao, ACM EC 2025, extended version arXiv:2502.18805v3, Open Question 5.1, page 10",
+      "url": "https://arxiv.org/pdf/2502.18805v3"
+    }
+  ],
+  "archive_line": 40,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "1d95f94987e80b8b951ccd3e3db0c98927e14708"
+}

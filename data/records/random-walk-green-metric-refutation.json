@@ -1,0 +1,23 @@
+{
+  "id": "random-walk-green-metric-refutation",
+  "topic": "analysis",
+  "title": "Verification materials for Refutation of the Simple Random Walk Green's Function Metric Conjecture on $\\mathbb{Z}^n$",
+  "zh": "Verification materials for Refutation of the Simple Random Walk Green's Function Metric Conjecture on $\\mathbb{Z}^n$",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.24931567"
+  ],
+  "repository": "https://github.com/zianyan233/random-walk-green-metric-refutation",
+  "pdf": "paper/main.pdf",
+  "lean_files": 3,
+  "scope": "End-to-end refutation in Lean 4 of the simple random walk Green's function metric conjecture on $\\mathbb{Z}^4$ and its positivity sub-hypothesis.",
+  "scope_zh": "在 Lean 4 中端到端反驳 $\\mathbb{Z}^4$ 上简单随机游走格林函数度量猜想及其正定性子假设。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 218,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "43782dca0765452ef343241c4a7b91daa156cde1"
+}

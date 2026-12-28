@@ -1,0 +1,23 @@
+{
+  "id": "monus-embedding-undecidability",
+  "topic": "logic",
+  "title": "Undecidability of Embedding Finite Semirings in Semirings with Monus",
+  "zh": "有限半环嵌入 Monus 半环的不可判定性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25130041"
+  ],
+  "repository": "https://github.com/zianyan233/monus-embedding-undecidability",
+  "pdf": "paper/main.pdf",
+  "lean_files": 21,
+  "scope": "No algorithm decides whether a finite naturally ordered unital semiring embeds into a monus semiring, for either arbitrary or finite targets. Multiplication need not commute; the commutative-only case is outside this version. Lean verifies the core reductions.",
+  "scope_zh": "给定有限自然有序有单位半环的完整运算表，判定是否存在嵌入不可判定，无论目标半环是任意还是有限。允许乘法不交换；此版本不主张交换输入子类的结果。Lean 核验核心归约。",
+  "verification": "Independently checked Lean 4.33.1 proof of bounded-table reductions and finite-source separation, 21 modules and 98 standard-only axiom probes. Hirsch–Jackson undecidability and meta-computability are invoked in prose.",
+  "sources": [],
+  "archive_line": 161,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "c470be1210f13504da8f4040ecfc6d4666cb8d16"
+}

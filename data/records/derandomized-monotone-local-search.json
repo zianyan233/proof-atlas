@@ -1,0 +1,28 @@
+{
+  "id": "derandomized-monotone-local-search",
+  "topic": "structure",
+  "title": "Deterministic Sampling for Generalized Monotone Local Search",
+  "zh": "广义单调局部搜索的确定性采样",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25224543"
+  ],
+  "repository": "https://github.com/zianyan233/derandomized-monotone-local-search",
+  "pdf": "paper/main.pdf",
+  "lean_files": 5,
+  "scope": "[SODA 2026 · Doron-Arad, Kulik and Shachnai, full version §6, “Monotone Local Search”, p. 31 (PDF p. 33)](https://arxiv.org/pdf/2412.02217v2#page=33). An exponential-space deterministic sampler preserves the generalized monotone local search time, including preprocessing. The entire algorithm is deterministic when the extension routine is. Lean verifies six finite results.",
+  "scope_zh": "[SODA 2026 · Doron-Arad, Kulik and Shachnai, full version §6, “Monotone Local Search”, p. 31 (PDF p. 33)](https://arxiv.org/pdf/2412.02217v2#page=33). 用指数空间保留原时间界（含预处理）；扩展过程也确定时，才得到完全确定的算法。Lean 核验六项有限结论。",
+  "verification": "Lean 4.33.1 checks six finite results on split selection, local and combined covers, the layer bound and hidden witnesses. Machine costs, extension success and adaptive query indistinguishability are proved in the paper.",
+  "sources": [
+    {
+      "label": "SODA 2026 · Doron-Arad, Kulik and Shachnai, full version §6, “Monotone Local Search”, p. 31 (PDF p. 33)",
+      "url": "https://arxiv.org/pdf/2412.02217v2#page=33"
+    }
+  ],
+  "archive_line": 112,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "128dcdd74bc82d7ca706861c45875f28cae183eb"
+}

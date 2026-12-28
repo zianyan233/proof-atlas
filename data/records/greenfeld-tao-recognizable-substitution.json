@@ -1,0 +1,32 @@
+{
+  "id": "greenfeld-tao-recognizable-substitution",
+  "topic": "structure",
+  "title": "A recognizable substitution for a Greenfeld–Tao tiling",
+  "zh": "Greenfeld–Tao 铺砌的可辨识替换结构",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25202308"
+  ],
+  "repository": "https://github.com/zianyan233/greenfeld-tao-recognizable-substitution",
+  "pdf": "paper/main.pdf",
+  "lean_files": 3,
+  "scope": "Answers [Annals of Mathematics Question 10.9, §10.6](https://arxiv.org/pdf/2211.15847v3#page=48) in the cited substitutive sense: one actual tiling, primitive recognizable square blocks, and nested patches of whole original tiles. Lean checks finite carry arithmetic, not the full tiling argument. No geometric dilation claim.",
+  "scope_zh": "解答[《数学年刊》原论文 §10.6 第 10.9 问](https://arxiv.org/pdf/2211.15847v3#page=48)：按所引用的替换铺砌意义，构造一个由原瓦片铺成且可辨识的分层实例。Lean 核对有限进位递推，不声称对原形状作几何膨胀。",
+  "verification": "Lean 4.33.1 verifies the finite child-carry and state arithmetic under stated digit laws; eight named independent-import checks. The encoding, recognizability and full hull argument are in the preprint.",
+  "sources": [
+    {
+      "label": "Annals of Mathematics 200 (2024) · §10.6, Question 10.9, author PDF p. 48",
+      "url": "https://arxiv.org/pdf/2211.15847v3#page=48"
+    },
+    {
+      "label": "Annals of Mathematics · Source paper",
+      "url": "https://doi.org/10.4007/annals.2024.200.1.5"
+    }
+  ],
+  "archive_line": 132,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "d4e8a5e390a2cf4772d06d7a782c82a0468e37f3"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "neighborly-graph-metrizability",
+  "topic": "graphs",
+  "title": "Neighborly Graph Metrizability via Punctured Triangle Diagrams",
+  "zh": "邻边可度量图的穿孔三角图刻画",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25133652"
+  ],
+  "repository": "https://github.com/zianyan233/neighborly-graph-metrizability",
+  "pdf": "paper/main.pdf",
+  "lean_files": 11,
+  "scope": "Answers the weak neighborly classification question in OWR 1/2026 with a graph-interval catalogue. Eight missing edges is the sharp threshold for failure at each order at least seven.",
+  "scope_zh": "用可生成的图区间精确刻画 OWR 1/2026 的允许并列最短路情形。对每个至少七个顶点的阶数，失败图最少恰缺八条边。",
+  "verification": "11 Lean 4.33.1 modules check the finite and algebraic arguments. Independent exact scripts and cold Lean replay. The boundary for graphs of order at most six is a cited result.",
+  "sources": [],
+  "archive_line": 167,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "f6d84de99f262ad901d30751972f356c7c2e1999"
+}

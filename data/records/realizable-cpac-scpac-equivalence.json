@@ -1,0 +1,23 @@
+{
+  "id": "realizable-cpac-scpac-equivalence",
+  "topic": "learning",
+  "title": "Proper realizable computable PAC learning",
+  "zh": "可实现恰当可计算 PAC 学习等价性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25554449"
+  ],
+  "repository": "https://github.com/zianyan233/realizable-cpac-scpac-equivalence",
+  "pdf": "paper/main.pdf",
+  "lean_files": 6,
+  "scope": "Affirmative answer to Kattermann–Krapp (COLT 2026 §3, Remark 21): proper realizable CPAC and SCPAC coincide for arbitrary binary classes, with Lean 4 + Mathlib proof (16 theorems) and exact checks.",
+  "scope_zh": "肯定回答 Kattermann–Krapp（COLT 2026 §3 Remark 21）：任意二元类上恰当可实现 CPAC 与 SCPAC 等价，附 Lean 4 + Mathlib 证明（16 定理）与精确检验。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 75,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "1ad7c4d0d1d51096ed9d379fd4e1ce1200796a22"
+}

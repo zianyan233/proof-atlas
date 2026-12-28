@@ -1,0 +1,23 @@
+{
+  "id": "xos-fixed-median-price-query-lower-bound",
+  "topic": "markets",
+  "title": "A Query Lower Bound for Computing One Vector of Approximate XOS Median Prices (FOCS 2024 §§II, IV.E)",
+  "zh": "A Query Lower Bound for Computing One Vector of Approximate XOS Median Prices（FOCS 2024 §§II, IV.E）",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.25121768"
+  ],
+  "repository": "https://github.com/zianyan233/xos-fixed-median-price-query-lower-bound",
+  "pdf": "paper/main.pdf",
+  "lean_files": 31,
+  "scope": "Proves a $2^{\\Omega(\\sqrt{m})}$ valuation-query lower bound for computing one approximate median price vector for two independent buyers (additive + monotone XOS), conditional on Babichenko's external Brouwer fixed-point query bound (`PaperAFP`).",
+  "scope_zh": "针对两位独立买家（加性 + 单调 XOS），在 Babichenko 外部 Brouwer 不动点查询下界（`PaperAFP`）条件下证明计算单一近似中位价向量的 $2^{\\Omega(\\sqrt{m})}$ 估值查询下界。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 203,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "b057b50df5b68e1aa592e5b65f381875af76742f"
+}

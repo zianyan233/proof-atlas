@@ -1,0 +1,23 @@
+{
+  "id": "sublinear-buffers-temporal-ef1",
+  "topic": "division",
+  "title": "Sublinear Reordering Buffers for Temporal Approximate EF1",
+  "zh": "时序近似 EF1 的次线性重排序缓冲区",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25133661"
+  ],
+  "repository": "https://github.com/zianyan233/sublinear-buffers-temporal-ef1",
+  "pdf": "paper/general.pdf",
+  "lean_files": 23,
+  "scope": "Answers the approximate smaller-buffer direction of NeurIPS 2026 §6 for fixed agent counts, pure goods and pure chores. It does not close the separate exact EF1 every-singleton-step gap.",
+  "scope_zh": "回答 NeurIPS 2026 §6 的近似小缓冲区问题：固定人数，纯商品与纯杂务均适用。不解决单件逐步精确 EF1 的独立缺口。",
+  "verification": "23 Lean 4.33.1 modules and 120 standard-only probes verify core contracts. The paper assembles the online algorithm. Exact tests for both signs and an independent cold replay passed.",
+  "sources": [],
+  "archive_line": 170,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "f9446e891eb537738d5febae49d78d346853bacb"
+}

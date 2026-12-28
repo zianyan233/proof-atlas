@@ -1,0 +1,28 @@
+{
+  "id": "stackelberg-hidden-parities",
+  "topic": "markets",
+  "title": "Hidden Parities in Multi-Follower Bayesian Stackelberg Games",
+  "zh": "多跟随者贝叶斯 Stackelberg 博弈中的隐藏奇偶性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25140879"
+  ],
+  "repository": "https://github.com/zianyan233/stackelberg-hidden-parities",
+  "pdf": "paper/main.pdf",
+  "lean_files": 7,
+  "scope": "Answers the action-feedback regret question in ICLR 2026 §5 for general joint type distributions: there is no uniform polynomial-in-game-size square-root regret bound, even with known payoffs. Independent follower types are outside scope.",
+  "scope_zh": "回答 ICLR 2026 §5 的动作反馈问题：在一般联合类型分布下，即使收益已知，也不存在对博弈规模只有多项式依赖的统一平方根遗憾界。未处理独立类型。",
+  "verification": "Lean 4.33.1 + Mathlib: six modules and 71 standard-only axiom probes. Exact game and Bellman checks and an independent finite-policy verification. The private-tape to finite-policy-law passage is proved in the manuscript.",
+  "sources": [
+    {
+      "label": "ICLR 2026 · §5, p. 10",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/abec40b2dce2284c2376a411de44e8f8-Paper-Conference.pdf#page=10"
+    }
+  ],
+  "archive_line": 153,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "9d22dec91ecdbea7fece4cecfa5d2e87ec8f4db4"
+}

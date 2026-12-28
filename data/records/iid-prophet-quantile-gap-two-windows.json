@@ -1,0 +1,28 @@
+{
+  "id": "iid-prophet-quantile-gap-two-windows",
+  "topic": "online",
+  "title": "A Strict Gap in the Quantile Bound for Multiple-Selection IID Prophet Inequalities",
+  "zh": "A Strict Gap in the Quantile Bound for Multiple-Selection IID Prophet Inequalities",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25707177"
+  ],
+  "repository": "https://github.com/zianyan233/iid-prophet-quantile-gap-two-windows",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint with partial Lean checks.",
+  "scope_zh": "独立预印本，Lean 仅验证部分引理。",
+  "verification": "Lean checks rational Bellman residual identities, the algebraic implication of the skipping bound and the weighted two-window inequality. Python uses exact arithmetic on 16 finite laws to compare rank integrals with enumeration and test dynamic programming, loss telescoping and rational window examples. The ODE, probability flow, uniform approximation over changing laws, and the asymptotic strict gap rely on paper proofs, not a full formalization.",
+  "sources": [
+    {
+      "label": "Mathieu Molina, Nicolas Gast, Patrick Loiseau and Vianney Perchet, SODA 2025, arXiv 2408.07616v2, Section 5.2, page 15, first conjecture on Equation (5.7).",
+      "url": "https://arxiv.org/pdf/2408.07616v2"
+    }
+  ],
+  "archive_line": 50,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "481cf0fd52a202d2c17685318b806e2330e94122"
+}

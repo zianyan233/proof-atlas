@@ -1,0 +1,28 @@
+{
+  "id": "fixed-schema-cq-fitting",
+  "topic": "logic",
+  "title": "Weakly most-general conjunctive queries over a fixed schema",
+  "zh": "固定签名下的弱最一般合取查询",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25142826"
+  ],
+  "repository": "https://github.com/zianyan233/fixed-schema-cq-fitting",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Addresses the fixed-schema conjecture in JACM author version v3 §5.5: EXPTIME-completeness for unary conjunctive queries and for tree conjunctive queries. Documents the overlapping statement in the preliminary PODS version.",
+  "scope_zh": "回应 JACM 作者完整版 v3 §5.5：固定一元/二元签名下，一元一般与树合取查询的弱最一般拟合存在性均为 EXPTIME 完全。文中核对并注明 PODS 早期版本的重叠陈述。",
+  "verification": "Lean 4.33.1 + Mathlib: fixed obstruction, machine synchronization, tree witnesses, strictness, and two reduction equivalences; 15 included and 63 independent standard-only axiom reports. Exact Python checks. The complexity upper bounds are cited and the bit-cost analysis is proved in the manuscript.",
+  "sources": [
+    {
+      "label": "JACM · §5.5, before Theorem 5.36 (author version)",
+      "url": "https://arxiv.org/html/2206.05080v3#S5.SS5"
+    }
+  ],
+  "archive_line": 150,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "4b18b683233aebc5c1f6c531e77c42fb29adbb02"
+}

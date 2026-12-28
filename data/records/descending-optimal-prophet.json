@@ -1,0 +1,23 @@
+{
+  "id": "descending-optimal-prophet",
+  "topic": "online",
+  "title": "Descending-Optimal Free-Order Prophet Inequalities for Scale Families (Dagstuhl 25471 §4.1)",
+  "zh": "Descending-Optimal Free-Order Prophet Inequalities for Scale Families（Dagstuhl 25471 §4.1）",
+  "evidence": "module",
+  "doi": [
+    "10.5281/zenodo.25120745"
+  ],
+  "repository": "https://github.com/zianyan233/descending-optimal-prophet",
+  "pdf": null,
+  "lean_files": 6,
+  "scope": "Resolves Dagstuhl 25471 §4.1: exact DP, fixed-threshold, and optimized single-threshold characterizations; explicit 3-point law $(0,1,3)$ with $(4,3,1)/8$ separating $n=2$ from $n=3$ for both objectives; DP vs. ST incomparability; Gamma/Weibull/Power/Pareto classification.",
+  "scope_zh": "完整解决 Dagstuhl 25471 §4.1：给出 DP、固定阈值与最优单阈值的精确刻画；显式三点分布 $(0,1,3)$（权重 $(4,3,1)/8$）在两目标下同时分离 $n=2$ 与 $n=3$；严格区分 DP 与单阈值，完整分类 Gamma/Weibull/幂律/Pareto。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 204,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "732c78305cd524c3232fe4d820060e164f9803d7"
+}

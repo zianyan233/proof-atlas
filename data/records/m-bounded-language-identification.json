@@ -1,0 +1,28 @@
+{
+  "id": "m-bounded-language-identification",
+  "topic": "learning",
+  "title": "Language identification under bounded displacement",
+  "zh": "有界位移下的语言识别",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25225730"
+  ],
+  "repository": "https://github.com/zianyan233/m-bounded-language-identification",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[COLT 2026 · Mehrotra, Velegkas, Yu and Zhou, Appendix D.1, p. 46, before Theorem 37](https://raw.githubusercontent.com/mlresearch/v336/main/assets/mehrotra26a/mehrotra26a.pdf#page=46). A finite tell-tale criterion characterizes identification from complete noiseless bounded-displacement presentations for both clocks. Lean checks the infinite-stream characterization; effective extensions are proved in the paper.",
+  "scope_zh": "[COLT 2026 · Mehrotra, Velegkas, Yu and Zhou, Appendix D.1, p. 46, before Theorem 37](https://raw.githubusercontent.com/mlresearch/v336/main/assets/mehrotra26a/mehrotra26a.pdf#page=46). 用有限可辨识证据刻画完整、无噪声的有界位移语言识别，区分是否计入重复样本两种计时方式。Lean 核验无限序列刻画；有效算法见论文。",
+  "verification": "Lean 4.33.1 checks the infinite-stream characterization for nondecreasing integer rank bounds B(n) ≥ n and both clocks. Effective learners, the first-occurrence reduction and parameter examples are paper arguments. Eight axiom reports use only standard axioms.",
+  "sources": [
+    {
+      "label": "COLT 2026 · Mehrotra, Velegkas, Yu and Zhou, Appendix D.1, p. 46, before Theorem 37",
+      "url": "https://raw.githubusercontent.com/mlresearch/v336/main/assets/mehrotra26a/mehrotra26a.pdf#page=46"
+    }
+  ],
+  "archive_line": 107,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "7632f644ba9e66c4e326ac67d97b21f0fa99ae96"
+}

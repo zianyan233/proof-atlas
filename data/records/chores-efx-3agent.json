@@ -1,0 +1,76 @@
+{
+  "id": "chores-efx-3agent",
+  "topic": "division",
+  "title": "Existence of EFX Allocations for Three Agents and Nine Additive Chores: A Dual-Certified, Lean-Formalized Proof",
+  "zh": "Existence of EFX Allocations for Three Agents and Nine Additive Chores: A Dual-Certified, Lean-Formalized Proof",
+  "evidence": "conditional",
+  "doi": [
+    "10.5281/zenodo.25028352"
+  ],
+  "repository": "https://github.com/zianyan233/chores-efx-3agent",
+  "pdf": "paper/efx_3agents_9chores.pdf",
+  "lean_files": 5,
+  "scope": "Formalizes additive chores `IsEFX`/`AllEFX`, Zero-Row Lemma, `efx_acyclic_envy`, 5-case `efx_insertion_shared_cheapest`, full canonical reduction `efx_of_canonical_alt`, `badUnpruned_iff_badPruned`, `SplitTree`/`tree_sound`, `zhang16_implies_alt_rev`, rational Farkas checker, and conditional `efx_3_9_from_verified_tree` (`0` sorry, standard axioms only). Base case $m=8$ and 16,740-leaf QF\\_LRA refutations (`417.05s` 7-layer audit `ALL_PASSED: true`) are externally discharged by both `Z3` and `cvc5 --check-proofs`; `companion_studies/` holds separate $m \\in \\{9..12\\}$ counterexample search, cubic lower bounds, and `<3`-EFX experiments.",
+  "scope_zh": "形式化加性坏物 `IsEFX`/`AllEFX`、零行引理、`efx_acyclic_envy`、5 情况插入引理 `efx_insertion_shared_cheapest`、完整规范化归约 `efx_of_canonical_alt`、剪枝等价 `badUnpruned_iff_badPruned`、`SplitTree`/`tree_sound`、`zhang16_implies_alt_rev`、有理数 Farkas 检查器及条件主定理 `efx_3_9_from_verified_tree`（零 `sorry`，仅标准公理）。基础情况 $m=8$ 与 16,740 叶 QF\\_LRA 树（`417.05s` 七层审计 `ALL_PASSED: true`）由 `Z3` 与 `cvc5 --check-proofs` 外部验证；`companion_studies/` 另附 $m \\in \\{9..12\\}$ 搜寻、三次下界及 `<3`-EFX 实验分析。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 202,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [
+    {
+      "key": "efx.eight",
+      "status": "premise",
+      "statement": "AllEFX 8 is an input, not proved by this declaration.",
+      "path": "lean4/EFX/MainTheorem.lean",
+      "lines": "27",
+      "requires": []
+    },
+    {
+      "key": "efx.leaves",
+      "status": "premise",
+      "statement": "TreeLeavesUnsat for the supplied nine-chore split tree is an input; external checks are separate.",
+      "path": "lean4/EFX/MainTheorem.lean",
+      "lines": "28-29",
+      "requires": []
+    },
+    {
+      "key": "efx.tree",
+      "status": "source",
+      "statement": "tree_sound at m = 9: the leaf hypothesis yields EFX for canonical rational instances.",
+      "path": "lean4/EFX/Soundness.lean",
+      "lines": "238-245",
+      "requires": [
+        "efx.leaves"
+      ],
+      "declaration": "EFX.tree_sound",
+      "module": "EFX.Soundness"
+    },
+    {
+      "key": "efx.reduce",
+      "status": "source",
+      "statement": "efx_of_canonical_alt at k = 8 reduces the nine-chore goal to the previous case and canonical instances.",
+      "path": "lean4/EFX/Reductions.lean",
+      "lines": "1300-1302",
+      "requires": [],
+      "declaration": "EFX.efx_of_canonical_alt",
+      "module": "EFX.Reductions"
+    },
+    {
+      "key": "efx.nine",
+      "status": "source",
+      "statement": "efx_3_9_from_verified_tree: conditional composition for three agents, nine chores. Not arbitrary m.",
+      "path": "lean4/EFX/MainTheorem.lean",
+      "lines": "25-32",
+      "requires": [
+        "efx.eight",
+        "efx.tree",
+        "efx.reduce"
+      ],
+      "declaration": "EFX.efx_3_9_from_verified_tree",
+      "module": "EFX.MainTheorem"
+    }
+  ],
+  "revision": "002d4b815d67694e421d211cd4503da9b6e6d097"
+}

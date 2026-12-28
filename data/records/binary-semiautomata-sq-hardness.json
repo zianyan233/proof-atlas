@@ -1,0 +1,28 @@
+{
+  "id": "binary-semiautomata-sq-hardness",
+  "topic": "learning",
+  "title": "Two letters suffice for statistical query hardness of semiautomata",
+  "zh": "两个字母足以使半自动机的统计查询学习困难",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25265269"
+  ],
+  "repository": "https://github.com/zianyan233/binary-semiautomata-sq-hardness",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[COLT 2026 · George Giapitzakis, Kimon Fountoulakis, Eshaan Nichani and Jason D. Lee, §7, p. 12, minimal alphabet size](https://raw.githubusercontent.com/mlresearch/v336/main/assets/giapitzakis26a/giapitzakis26a.pdf#page=12). Shows that two letters are necessary and sufficient for SQ hardness. Lean checks the binary clock, adaptive bound with finite mixtures and unary recovery; unrestricted randomness is treated on paper.",
+  "scope_zh": "[COLT 2026 · George Giapitzakis, Kimon Fountoulakis, Eshaan Nichani and Jason D. Lee, §7, p. 12, minimal alphabet size](https://raw.githubusercontent.com/mlresearch/v336/main/assets/giapitzakis26a/giapitzakis26a.pdf#page=12). 证明统计查询困难性的最小字母表大小为 2。Lean 核验二元时钟、有限混合下的自适应下界与一元恢复，一般随机性见正文。",
+  "verification": "Lean 4.33.1 checks the binary clock, orthogonality, query bound for adaptive trees and finite random mixtures, and unary table recovery. The factorial construction and arbitrary-randomness extension are paper proofs.",
+  "sources": [
+    {
+      "label": "COLT 2026 · George Giapitzakis, Kimon Fountoulakis, Eshaan Nichani and Jason D. Lee, §7, p. 12, minimal alphabet size",
+      "url": "https://raw.githubusercontent.com/mlresearch/v336/main/assets/giapitzakis26a/giapitzakis26a.pdf#page=12"
+    }
+  ],
+  "archive_line": 94,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "54e745b1cd51f47fa7e4512b9f9a1301fbf94612"
+}

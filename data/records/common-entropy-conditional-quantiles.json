@@ -1,0 +1,28 @@
+{
+  "id": "common-entropy-conditional-quantiles",
+  "topic": "analysis",
+  "title": "A Quantile Formula for Shannon Common Entropy in Random Triangle Models",
+  "zh": "随机三角模型中香农共同熵的分位数公式",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25217036"
+  ],
+  "repository": "https://github.com/zianyan233/common-entropy-conditional-quantiles",
+  "pdf": "paper/main.pdf",
+  "lean_files": 2,
+  "scope": "[NeurIPS 2020 · Kocaoglu et al., §3, Conjecture 1, p. 6](https://proceedings.neurips.cc/paper_files/paper/2020/file/cae7115f44837c806c9b23ed00a1a28a-Paper.pdf#page=6). Refutes the uniform constant bound when the latent prior may grow in support; proves a conditional-quantile first-order formula and positive subclasses. Lean checks 18 finite and scalar declarations, not the full asymptotic proof.",
+  "scope_zh": "[NeurIPS 2020 · Kocaoglu et al., §3, Conjecture 1, p. 6](https://proceedings.neurips.cc/paper_files/paper/2020/file/cae7115f44837c806c9b23ed00a1a28a-Paper.pdf#page=6). 反驳潜变量支撑可增长时的通用常数下界，并给出条件分位数的一阶公式及成立的子类。Lean 核对 18 项有限与标量结论，不含完整渐近证明。",
+  "verification": "Refutes the uniform constant bound when the latent prior may grow in support; proves a conditional-quantile first-order formula and positive subclasses. Lean checks 18 finite and scalar declarations, not the full asymptotic proof.",
+  "sources": [
+    {
+      "label": "NeurIPS 2020 · Kocaoglu et al., §3, Conjecture 1, p. 6",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/cae7115f44837c806c9b23ed00a1a28a-Paper.pdf#page=6"
+    }
+  ],
+  "archive_line": 123,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "20b50e804fd42e47a20f878b355a3a701af1a83c"
+}

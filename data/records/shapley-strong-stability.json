@@ -1,0 +1,23 @@
+{
+  "id": "shapley-strong-stability",
+  "topic": "markets",
+  "title": "Strong Nash Stability Under Shapley Sharing",
+  "zh": "Shapley 分配下的强纳什稳定性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25134905"
+  ],
+  "repository": "https://github.com/zianyan233/shapley-strong-stability",
+  "pdf": "paper/main.pdf",
+  "lean_files": 13,
+  "scope": "Answers IJCAI 2026 article 60 §6 computational tractability for compact signed pair representations: Σ₂P-complete existence, coNP-complete verification, and #·coNP-complete counting. Explicit tables are a different model.",
+  "scope_zh": "回答 IJCAI 2026 第 60 篇 §6 的紧凑带符号二元输入问题：存在性 Σ₂P 完全，验证 coNP 完全，计数 #·coNP 完全。显式表是不同输入模型。",
+  "verification": "Thirteen Lean 4.33.1 modules and 38 standard-only probes check the exact reduction, including a bijection of assignments and solutions. Complexity translations are justified in the paper; four exact Python checks and cold hostile review passed.",
+  "sources": [],
+  "archive_line": 173,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "df15a9c4a26d7f54327f360dab25ecded0dd9e93"
+}

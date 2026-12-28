@@ -1,0 +1,23 @@
+{
+  "id": "hare-vavra-padic-decimation",
+  "topic": "analysis",
+  "title": "Decimation, Maximal Dimension, and Self-Similarity of $p$-adic Path Sets",
+  "zh": "Decimation, Maximal Dimension, and Self-Similarity of $p$-adic Path Sets",
+  "evidence": "python",
+  "doi": [
+    "10.5281/zenodo.25557614"
+  ],
+  "repository": "https://github.com/zianyan233/hare-vavra-padic-decimation",
+  "pdf": "paper/main.pdf",
+  "lean_files": 0,
+  "scope": "Addresses Hare & Vávra (*J. Fractal Geom.* **11** (2024), 247–287, DOI `10.4171/JFG/154`), §8 open questions (pp. 284–285). Complete phase-class dimension formula and small-stride forbidden-word test for (Q1); finite-quotient characterization, saturated carry automaton (automatic translation rationality and fixed-arity condition (C) decision with unknown exponents), affine rigidity & de Bruijn cycle criterion for $A_0 + p^L C_D$, explicit non-self-similar maximal-dimension decimations, and a self-contained Fourier-decay decimation theorem for (Q2). Unbounded-arity condition (C) decidability remains open.",
+  "scope_zh": "针对 Hare & Vávra（*J. Fractal Geom.* **11** (2024), 247–287, DOI `10.4171/JFG/154`）§8（pp. 284–285）两个开放问题：完全解答 Q1（精确相位维数公式与小步长禁字测试）；针对 Q2 给出有限模覆盖数刻画、饱和进位安全自动机（有理平移自动推导与未知指数固定重数条件 (C) 判定）、$A_0 + p^L C_D$ 仿射刚性与有限 de Bruijn 圈判据、显式非自相似最大维数抽样反例，以及自包含傅里叶衰减抽样定理。无界映射重数 $N$ 下条件 (C) 的可判定性仍开放。",
+  "verification": "",
+  "sources": [],
+  "archive_line": 257,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "f8e10b63af5cce389c01aeb443e7355c7403236e"
+}

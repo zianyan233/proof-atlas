@@ -1,0 +1,28 @@
+{
+  "id": "vc-good-pairs-trace-partition",
+  "topic": "learning",
+  "title": "Larger good pairs in bounded VC classes via leave-one-out prediction",
+  "zh": "以留一预测构造有界 VC 类中更大的好对",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25264461"
+  ],
+  "repository": "https://github.com/zianyan233/vc-good-pairs-trace-partition",
+  "pdf": "paper/main.pdf",
+  "lean_files": 3,
+  "scope": "[LICS 2026 · Medrano Martín del Campo, §10, Question 5 (p. 72:16)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.72/LIPIcs.LICS.2026.72.pdf#page=16). Improves the VC-dimension dependence of symmetric good-pair bounds, without claiming optimality. Lean checks sampling and cell bounds; the weighted-majority argument is on paper.",
+  "scope_zh": "[LICS 2026 · Medrano Martín del Campo, §10, Question 5 (p. 72:16)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.72/LIPIcs.LICS.2026.72.pdf#page=16). 改进对称好对界对 VC 维的依赖，未声称最优。Lean 核验抽样和分块界，加权多数论证见正文。",
+  "verification": "Lean 4.33.1 verifies the finite sampling, accurate-cell, uniform-bit strict symmetric sampling and antigood theorems with binomial size bounds. It uses a proof-preserving extract of the pinned CslibFrontier orientation learner. The paper's weighted-majority proof and numerical comparison with LICS 2026 are separate. All four axiom reports use only standard axioms; independent exact Python replay included.",
+  "sources": [
+    {
+      "label": "LICS 2026 · Medrano Martín del Campo, §10, Question 5 (p. 72:16)",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.72/LIPIcs.LICS.2026.72.pdf#page=16"
+    }
+  ],
+  "archive_line": 98,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "6777c90aa41a9c734cec09106f473ef179ee0e98"
+}

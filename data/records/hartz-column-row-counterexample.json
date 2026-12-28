@@ -1,0 +1,28 @@
+{
+  "id": "hartz-column-row-counterexample",
+  "topic": "analysis",
+  "title": "A two-polynomial counterexample to the contractive column-row property",
+  "zh": "列行性质常数 1 的双多项式反例",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25150058"
+  ],
+  "repository": "https://github.com/zianyan233/hartz-column-row-counterexample",
+  "pdf": "paper/main.pdf",
+  "lean_files": 3,
+  "scope": "Negative answer to [Hartz, Acta Mathematica 231, Question 5.3](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2023/0231/0002/ACTA-2023-0231-0002-a002.pdf#page=40): two explicit multipliers give a contractive column but not a contractive row at d=4, a=231/100. Does not classify all parameters; the analytic identification is in the paper.",
+  "scope_zh": "否定 [Hartz，Acta Mathematica 231，问题 5.3](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2023/0231/0002/ACTA-2023-0231-0002-a002.pdf#page=40) 的普遍说法：d=4、a=231/100 时列收缩但行不收缩。非全参数分类；解析空间对应由正文证明。",
+  "verification": "Lean 4.33.1 with all 15 probes using only standard axioms; weighted coefficient model at d=4, a=231/100, and exact rational independent verification. Analytic identification and the parameter interval are presented in the paper.",
+  "sources": [
+    {
+      "label": "Acta Mathematica 231 (2023) · Hartz, Question 5.3, p. 384",
+      "url": "https://intlpress.com/site/pub/files/_fulltext/journals/acta/2023/0231/0002/ACTA-2023-0231-0002-a002.pdf#page=40"
+    }
+  ],
+  "archive_line": 141,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "b6c9155d5204f7c81939160162be2e5505548a87"
+}

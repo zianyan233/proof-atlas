@@ -1,0 +1,23 @@
+{
+  "id": "pareto-cofinality-pomdps",
+  "topic": "logic",
+  "title": "Pareto Cofinality in Partially Observable Markov Decision Processes",
+  "zh": "部分可观测马尔可夫决策过程的 Pareto 共终性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25135872"
+  ],
+  "repository": "https://github.com/zianyan233/pareto-cofinality-pomdps",
+  "pdf": "paper/main.pdf",
+  "lean_files": 15,
+  "scope": "An exact pure-vector criterion characterizes when every achievable payoff is dominated by a Pareto-optimal one in countable POMDPs, including infinite expectations. This is not a general decision procedure on payoff programs.",
+  "scope_zh": "回答 LICS 2026 第 68 篇 §7：用纯策略期望向量刻画所有可达收益均受某个 Pareto 最优收益支配的条件，允许无限期望。不是任意收益程序的通用判定器。",
+  "verification": "15 Lean 4.33.1 modules and 45 standard-only probes verify the cofinality equivalence on signed nonnegative pure data. The POMDP-to-table step and computability conclusions are on paper; independent clean replay and exact scripts passed.",
+  "sources": [],
+  "archive_line": 176,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "f95e2b8f1d2d1424e373c989c36848f1c05ad208"
+}

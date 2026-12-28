@@ -1,0 +1,36 @@
+{
+  "id": "nonprogressive-orbit-limit",
+  "topic": "analysis",
+  "title": "A non-progressive arithmetic orbit limit in the binary shift",
+  "zh": "二元移位中非渐进的算术轨道极限",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25172825"
+  ],
+  "repository": "https://github.com/zianyan233/nonprogressive-orbit-limit",
+  "pdf": "paper/main.pdf",
+  "lean_files": 7,
+  "scope": "Answers the unnumbered question after (4.1) in [Kra–Moreira–Richter–Robertson, Inventiones mathematicae 243 (2026), §4.1](https://link.springer.com/content/pdf/10.1007/s00222-025-01371-8.pdf#page=11): a raw joint orbit limit need not be progressive. Lean checks the point-mass counterexample; the full-support Bernoulli example is proved in the preprint.",
+  "scope_zh": "回答 [Kra–Moreira–Richter–Robertson，Inventiones mathematicae 243（2026），§4.1](https://link.springer.com/content/pdf/10.1007/s00222-025-01371-8.pdf#page=11) 式 (4.1) 后的未编号问题：原始联合轨道极限不必是 progressive。Lean 核验点质量反例；满支撑的 Bernoulli 反例由预印本证明。",
+  "verification": "Six Lean 4.33.1 modules compiled from fresh project output. A separate consumer checked 138 declarations, 87 named theorems using only standard axioms, and the full point-mass theorem signature. The 18 original probes are included in the 87. The full-support Bernoulli example is proved on paper.",
+  "sources": [
+    {
+      "label": "Inventiones mathematicae 243 (2026) · Kra, Moreira, Richter and Robertson",
+      "url": "https://doi.org/10.1007/s00222-025-01371-8"
+    },
+    {
+      "label": "Published text · §4.1, p. 11, immediately after (4.1)",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00222-025-01371-8.pdf#page=11"
+    },
+    {
+      "label": "arXiv:2504.06424v3 · §4.1, p. 10",
+      "url": "https://arxiv.org/pdf/2504.06424v3#page=10"
+    }
+  ],
+  "archive_line": 134,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "df4e9562748617baa6ca06c57fe45047d43087dc"
+}

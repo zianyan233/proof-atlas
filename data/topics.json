@@ -1,0 +1,46 @@
+{
+  "division": [
+    "Fair division & allocation",
+    "公平分配与资源配置"
+  ],
+  "choice": [
+    "Social choice & matching",
+    "社会选择与匹配"
+  ],
+  "markets": [
+    "Games, mechanisms & markets",
+    "博弈、机制设计与市场"
+  ],
+  "online": [
+    "Online algorithms & optimal stopping",
+    "在线算法与最优停止"
+  ],
+  "learning": [
+    "Learning theory & statistics",
+    "学习理论与统计"
+  ],
+  "graphs": [
+    "Graph theory & networks",
+    "图论与网络"
+  ],
+  "logic": [
+    "Logic, languages & computability",
+    "逻辑、形式语言与可计算性"
+  ],
+  "structure": [
+    "Algebra, geometry & combinatorics",
+    "代数、几何与组合数学"
+  ],
+  "analysis": [
+    "Analysis, dynamics & probability",
+    "分析、动力系统与概率"
+  ],
+  "arithmetic": [
+    "Number theory & discrete structures",
+    "数论与离散结构"
+  ],
+  "notes": [
+    "Open problem collections",
+    "开放问题合集"
+  ]
+}

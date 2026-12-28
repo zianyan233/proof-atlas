@@ -1,0 +1,28 @@
+{
+  "id": "erm-cantor-obstruction",
+  "topic": "learning",
+  "title": "Universal consistency of every empirical risk minimizer",
+  "zh": "每种 ERM 的普适一致性",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25144032"
+  ],
+  "repository": "https://github.com/zianyan233/erm-cantor-obstruction",
+  "pdf": "paper/main.pdf",
+  "lean_files": 8,
+  "scope": "Answers Hanneke–Xu, NeurIPS 2024, p. 4: a Cantor obstruction for Polish inputs and standard Borel parameterizations, and a separate finite-test criterion for general measurable spaces. The numbered rate question is not addressed.",
+  "scope_zh": "回应 NeurIPS 2024 第4页定性原题：标准 Borel 参数及 Polish 输入下的 Cantor 障碍，以及一般可测空间的有限测试判据；不主张解决编号速率问题。",
+  "verification": "Lean 4.33.1 + Mathlib, six proof modules and 188 standard-only axiom probes; independent exact and cold kernel checks. See AUDIT.md for definitions and assumptions.",
+  "sources": [
+    {
+      "label": "NeurIPS 2024 · qualitative ERM question, p. 4",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/d2e48b68e0b91f8b1c2ac8acb929c5e5-Paper-Conference.pdf#page=4"
+    }
+  ],
+  "archive_line": 146,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "00b841186a3a07002cd1c371c9158097fceefc50"
+}

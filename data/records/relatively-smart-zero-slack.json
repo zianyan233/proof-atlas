@@ -1,0 +1,28 @@
+{
+  "id": "relatively-smart-zero-slack",
+  "topic": "learning",
+  "title": "Relatively smart learning without additive error",
+  "zh": "不带加性误差的相对智能学习",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25265349"
+  ],
+  "repository": "https://github.com/zianyan233/relatively-smart-zero-slack",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[COLT 2026 · Dughmi–Pour, §2, Definition 2.5, footnote 4 (PDF p. 6)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/dughmi26a/dughmi26a.pdf#page=6). Gives a multiplicative guarantee for distribution-free realizable binary learning, even at zero certified error. Lean checks coding, transfer and tail bounds under hypotheses proved on paper.",
+  "scope_zh": "[COLT 2026 · Dughmi–Pour, §2, Definition 2.5, footnote 4 (PDF p. 6)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/dughmi26a/dughmi26a.pdf#page=6). 对无分布假设的可实现二分类学习给出纯乘性保证，包括认证误差为零的情形。Lean 核验编码、传递与尾界，所需概率前提见正文。",
+  "verification": "Lean 4.33.1 checks coding, transfer and tail calculations under explicit probabilistic hypotheses. The paper proves those hypotheses and the general-domain extension. Exact Python replays cover finite switch lists, sampling experiments and boundary cases. All 21 axiom queries report only standard axioms.",
+  "sources": [
+    {
+      "label": "COLT 2026 · Dughmi–Pour, §2, Definition 2.5, footnote 4 (PDF p. 6)",
+      "url": "https://raw.githubusercontent.com/mlresearch/v336/main/assets/dughmi26a/dughmi26a.pdf#page=6"
+    }
+  ],
+  "archive_line": 89,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "cbc344c60020dbaa619f5824657b67190f0ca678"
+}

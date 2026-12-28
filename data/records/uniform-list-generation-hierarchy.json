@@ -1,0 +1,23 @@
+{
+  "id": "uniform-list-generation-hierarchy",
+  "topic": "learning",
+  "title": "Uniform List Generation Does Not Decompose",
+  "zh": "均匀列表生成不具有分解性质",
+  "evidence": "scoped",
+  "doi": [
+    "10.5281/zenodo.25139958"
+  ],
+  "repository": "https://github.com/zianyan233/uniform-list-generation-hierarchy",
+  "pdf": "paper/main.pdf",
+  "lean_files": 11,
+  "scope": "Answers both uniform list generation questions in COLT 2026 §5: an exact residual-transversal threshold and, for each k≥2, a unary regular class requiring k guesses even under any finite cover by classes using fewer guesses. Not an identification-rate result.",
+  "scope_zh": "回答 COLT 2026 §5 列表生成两问：用剩余语言的最小击中集给出精确阈值；对每个 k≥2，构造一元正规语言族，无法用有限多个猜测数小于 k 的类覆盖。不主张语言识别速率结论。",
+  "verification": "Lean 4.33.1 / Mathlib: the threshold criterion including streams, the one-slot specialization, finite covers, the Hales–Jewett hierarchy and unary DFA encoding. Three exact Python checks. Effective enumeration is described in prose; there is no claim of end-to-end extracted computation.",
+  "sources": [],
+  "archive_line": 154,
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "229866ba18d34e0ae7613b7f5a2153623a8e5bac"
+}
