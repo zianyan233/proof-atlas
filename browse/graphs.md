@@ -2,7 +2,7 @@
 
 # Graph theory & networks · 图论与网络
 
-27 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+28 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A clique-maximizing model with a negative eigenvalue
 
@@ -19,6 +19,20 @@ Yuanhongde Wang
 **Reported checks** · Lean 4.33.1 checks the negative quadratic form and the clique inequality with roots defined by their unique nonnegative values. Equality and spin minimality are proved on paper. Exact Python checks cover 1,100 small graphs and five larger examples. All 3 axiom queries report only standard axioms.
 
 [Source · Inventiones mathematicae 2020 · Sah–Sawhney–Stoner–Zhao, §1.4, converse after Theorem 1.14](https://arxiv.org/pdf/1809.09462v3#page=6)
+
+## A Coefficientwise Factorization for Unique-Path Pairs in the Arboreal-Gas Bunkbed
+
+**Python · 计算** · [Repository](https://github.com/hyj212121/arboreal-unique-path-factorization) · [Record](../data/records/arboreal-unique-path-factorization.json) · [PDF](https://github.com/hyj212121/arboreal-unique-path-factorization/blob/369921d7bdad4ea7b2c41c2164c262f188681b43/paper.pdf) · [10.5281/zenodo.25722277](https://doi.org/10.5281/zenodo.25722277) · [Dependencies](claims.md#arboreal-unique-path-factorization)
+
+Huang Yongjian
+
+Complete paper proof of the coefficientwise factorization for every connected finite simple base graph whose terminals have a unique simple path. The theorem allows arbitrary cyclic subgraphs attached to the path. It proves the arboreal-gas bunkbed inequality in this class and does not settle graphs with multiple terminal paths.
+
+完整纸面证明任意连通有限简单基图中端点存在唯一简单路径时的系数级因子分解。定理允许路径上附着任意含环子图，解决该类的 arboreal-gas bunkbed 不等式，但不覆盖端点间存在多条路径的图。
+
+**Reported checks** · The paper proof is complete for the stated theorem. Independent exact Python enumeration checks the factorization on all connected simple graphs through four vertices, two targeted six-vertex graphs with cyclic attachments, and 24 seeded connected five-vertex graphs, covering 387 unique-path terminal pairs with no discrepancy. No Lean formalization is claimed.
+
+[Source · Arvind Ayyer, Svante Linusson and Mohan Ravichandran, The bunkbed problem and the random cluster model, arXiv:2509.18788v1. The paper formulates the arboreal-gas bunkbed inequality and records special cases and open directions.](https://arxiv.org/abs/2509.18788v1)
 
 ## A Constant Additive Gap for Distinguishing Graphs by Colour Refinement
 

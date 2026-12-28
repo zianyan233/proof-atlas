@@ -11,7 +11,7 @@ Counts refer to records, not solved problems. One primary topic per record.
 | [Games, mechanisms & markets](markets.md) | [博弈、机制设计与市场](markets.md) | 17 |
 | [Online algorithms & optimal stopping](online.md) | [在线算法与最优停止](online.md) | 21 |
 | [Learning theory & statistics](learning.md) | [学习理论与统计](learning.md) | 25 |
-| [Graph theory & networks](graphs.md) | [图论与网络](graphs.md) | 27 |
+| [Graph theory & networks](graphs.md) | [图论与网络](graphs.md) | 28 |
 | [Logic, languages & computability](logic.md) | [逻辑、形式语言与可计算性](logic.md) | 20 |
 | [Algebra, geometry & combinatorics](structure.md) | [代数、几何与组合数学](structure.md) | 15 |
 | [Analysis, dynamics & probability](analysis.md) | [分析、动力系统与概率](analysis.md) | 14 |

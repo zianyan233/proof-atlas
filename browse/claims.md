@@ -4,6 +4,12 @@
 
 Hand-mapped excerpts, not exhaustive proof terms or fresh Lean runs. An arrow goes from a prerequisite to its use. [Status guide](../docs/method.md)
 
+## arboreal-unique-path-factorization
+
+| Claim | Effective state | Direct inputs | Statement & source |
+|---|---|---|---|
+| `bunkbed.unique-path-factorization` | source | — | [For a connected finite simple base graph with a unique simple terminal path, the arboreal-gas bunkbed difference factors as (lambda(1+lambda))^d times the product of the separating-forest polynomials of the lifted path blocks, so every coefficient is nonnegative.](https://github.com/hyj212121/arboreal-unique-path-factorization/blob/369921d7bdad4ea7b2c41c2164c262f188681b43/paper.tex#L130-L138) |
+
 ## chores-efx-3agent
 
 ```mermaid
