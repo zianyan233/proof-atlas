@@ -9,10 +9,10 @@
 
 > **About This Archive & Verification Transparency (Expect Mistakes)**
 >
-> This repository indexes **170 standalone preprint, research-note, and Lean 4 repositories** (137 in theoretical computer science, algorithmic game theory, combinatorics, and computability + 33 mathematics and obstruction studies) and **1 open-problems notes compendium**, backed by **162 Zenodo DOIs** and generated rapidly via an AI-assisted literature-probing, LaTeX, Python, and Lean 4 pipeline. See also [wangyuanhongde.com](https://wangyuanhongde.com).
+> This repository indexes **171 standalone preprint, research-note, and Lean 4 repositories** (138 in theoretical computer science, algorithmic game theory, combinatorics, and computability + 33 mathematics and obstruction studies) and **1 open-problems notes compendium**, backed by **162 Zenodo DOIs** and generated rapidly via an AI-assisted literature-probing, LaTeX, Python, and Lean 4 pipeline. See also [wangyuanhongde.com](https://wangyuanhongde.com).
 >
 > - **End-to-End / Full-Module Lean 4 Kernel-Verified (25 repos · `86,041` lines total: 13 TCS/AGT/Combinatorics + 12 Math/Obstructions)**: Formalized from mathematical definitions to main theorems in `Lean 4.25.0 / 4.33.1 / 4.36.0 / 4.37.0-rc2` (Mathlib for 24 repos; standalone zero-Mathlib `Init` for #24), compiling with zero `sorry`, zero custom axioms, and every `#print axioms` query reporting only Lean standard axioms (`{propext, Classical.choice, Quot.sound}`).
-> - **Recent preprints and notes with Lean checks (128 repos)**: The 128 recent papers and notes below distinguish the exact subquestions answered from surrounding open questions.
+> - **Recent preprints and notes with Lean checks (129 repos)**: The 129 recent papers and notes below distinguish the exact subquestions answered from surrounding open questions.
 > - **Algebraic / Finite-Instance Lean 4 + Python Checks (16 remaining papers)**: Each contains a compiled PDF, LaTeX source, independent Python verification scripts, and `lean/*.lean` proofs checking key algebraic identities and finite rational extremal instances (with zero `sorry`), **but not end-to-end formalizations from raw general definitions**. Full end-to-end formalization across these 16 papers is currently paused due to AI compute/quota limits.
 > - **Paper Proof + Exact Python Verification, No Lean 4 (1 repo)**: See Section 3 below for self-contained manuscript + zero-float exact verification without Lean 4 formalization.
 > - **Call for Audit**: Machine-checked proofs only verify logic inside the stated Lean definitions—they do not automatically verify academic novelty, literature attribution, or fidelity to standard informal definitions. **Peer researchers in TCS, AGT, combinatorics, and Lean 4 are warmly invited to inspect the PDFs, audits, and Lean code, and to open Issues or PRs flagging any flaws, definition mismatches, or counterexamples.**
@@ -20,6 +20,8 @@
 ---
 
 ## Latest preprints
+
+2026-12-28 · [The RAT-Degree of Envy-Cycle Elimination](https://github.com/zianyan233/binary-safe-manipulation-of-envy-cycle-elimination/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/binary-safe-manipulation-of-envy-cycle-elimination/blob/v1.0.0/paper/main.pdf) · Independent preprint with partial Lean checks.
 
 2026-12-28 · [Exact cutoffs for the best-or-worst secretary problem with a Poisson horizon](https://github.com/zianyan233/poisson-best-or-worst-cutoffs/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/poisson-best-or-worst-cutoffs/blob/v1.0.0/paper/main.pdf) · Independent preprint with partial Lean checks.
 
