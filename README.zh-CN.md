@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **157 个独立预印本、研究笔记与 Lean 4 仓库**（124 项理论计算机科学、算法博弈论、组合数学与可计算性 + 33 项数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **162 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **159 个独立预印本、研究笔记与 Lean 4 仓库**（126 项理论计算机科学、算法博弈论、组合数学与可计算性 + 33 项数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **162 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（25 篇 · 合计 `86,041` 行代码：13 篇 TCS/AGT/组合 + 12 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0 / 4.37.0-rc2` 环境下（24 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（115 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（117 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **纸面证明 + 精确 Python 验证，无 Lean 4（1 篇）**：见第 3 节，含完整自包含 PDF 与零浮点精确验证脚本，不含 Lean 4 形式化。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
@@ -20,6 +20,8 @@
 ---
 
 ## 最新预印本
+
+2026-12-28 · 独立预印本，Lean 仅覆盖部分引理：[图夹心问题的易解性不可判定](https://github.com/zianyan233/graph-sandwich-tractability/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/graph-sandwich-tractability/blob/v1.0.0/paper/main.pdf) · [具有无限严格升链的寡轨置换模](https://github.com/zianyan233/oligomorphic-ascending-chain/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/oligomorphic-ascending-chain/blob/v1.0.0/paper/main.pdf)
 
 [海森堡字度量球的失真](https://github.com/zianyan233/acta-a5-heisenberg-word-balls/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/acta-a5-heisenberg-word-balls/blob/v1.0.0/paper/main.pdf) · [10.5281/zenodo.25445277](https://doi.org/10.5281/zenodo.25445277)。[原题出处：Acta Mathematica 229 (2022)，Naor–Young，附录 A，问题 A.5，第 195 页](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141)。Lean 核验了足以否定普适下界的 q = 2 反例；一般有限 q ≥ 2 的论证见正文。这是独立预印本，并非期刊发表。
 
@@ -29,6 +31,8 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [图夹心问题的易解性不可判定](https://github.com/zianyan233/graph-sandwich-tractability/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/graph-sandwich-tractability/blob/v1.0.0/paper/main.pdf) | — | [SODA 2026 · 完整版第 10 节第三问](https://arxiv.org/html/2510.09128v2#S10). 假设 P ≠ NP，不能从有限个连通且开邻域互异的禁诱导子图判定相应图夹心问题是否属于 P。Lean 核验分离后的布尔赋值准则和孪生点折叠；图编码与复杂度归约为纸面证明。 |
+| [具有无限严格升链的寡轨置换模](https://github.com/zianyan233/oligomorphic-ascending-chain/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/oligomorphic-ascending-chain/blob/v1.0.0/paper/main.pdf) | — | [LICS 2026 · 第 9 节第一问（第 82:25 页）](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25). 在二元域上，原子单轨、幂次为一的自由置换模即有无限严格不变升链。Lean 核验长度、核判定和升链的局部引理；可数极限与寡轨性为纸面证明。 |
 | [最大纳什福利切蛋糕的 RAT 次数](https://github.com/zianyan233/mnw-cake-rat-degree/releases/tag/v1.0.0) | [10.5281/zenodo.25554441](https://doi.org/10.5281/zenodo.25554441) | 关于最大纳什福利切蛋糕 RAT 次数的独立预印本，附限定范围的 Lean 4 证明与精确验证。 |
 | [可均群中的无穷有序乘积](https://github.com/zianyan233/amenable-infinite-ordered-products/releases/tag/v1.0.0) | [10.5281/zenodo.25554445](https://doi.org/10.5281/zenodo.25554445) | Kra–Moreira–Richter–Robertson（JAMS 2024，问题 8.6）部分结果：可均群中的无穷有序乘积，附限定范围 Lean 核验。 |
 | [无嫉妒多臂老虎机分配的多项式玩家遗憾界](https://github.com/zianyan233/polynomial-regret-envy-free-bandits/releases/tag/v1.0.0) | [10.5281/zenodo.25554447](https://doi.org/10.5281/zenodo.25554447) | 肯定回答 Procaccia–Schiffer–Zhang（NeurIPS 2024 §6）：期望无嫉妒下多项式 $n$ 遗憾界 $\tilde{O}(n^{5/3} m^{4/3} T^{2/3})$，附 Lean 4 + Mathlib 证明与精确检验。 |
