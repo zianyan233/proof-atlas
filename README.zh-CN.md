@@ -9,7 +9,7 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **177 个独立预印本、研究笔记与 Lean 4 仓库**（144 项理论计算机科学、算法博弈论、组合数学与可计算性 + 33 项数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **181 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **177 个独立预印本、研究笔记与 Lean 4 仓库**（144 项理论计算机科学、算法博弈论、组合数学与可计算性 + 33 项数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **182 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（25 篇 · 合计 `86,041` 行代码：13 篇 TCS/AGT/组合 + 12 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0 / 4.37.0-rc2` 环境下（24 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
 > - **近期预印本与研究笔记（135 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
@@ -21,7 +21,7 @@
 
 ## 最新预印本
 
-2026-12-28 · [A dyadic series and polynomial-cost randomized approximation for the Robbins minimum rank constant](https://github.com/zianyan233/robbins-rank-dyadic-decision-series/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/robbins-rank-dyadic-decision-series/blob/v1.0.0/paper/main.pdf) · 独立预印本，Lean 仅验证部分引理。
+2026-12-28 · [A dyadic series and polynomial-cost randomized approximation for the Robbins minimum rank constant](https://github.com/zianyan233/robbins-rank-dyadic-decision-series/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/robbins-rank-dyadic-decision-series/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707492) · 独立预印本，Lean 仅验证部分引理。
 
 2026-12-28 · [Exact RAT-Degrees of Nine Condorcet Voting Rules](https://github.com/zianyan233/exact-rat-degrees-condorcet-voting/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/exact-rat-degrees-condorcet-voting/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707457) · 独立预印本，Lean 仅验证部分引理。
 
