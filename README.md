@@ -9,7 +9,7 @@
 
 > **About This Archive & Verification Transparency (Expect Mistakes)**
 >
-> This repository indexes **177 standalone preprint, research-note, and Lean 4 repositories** (144 in theoretical computer science, algorithmic game theory, combinatorics, and computability + 33 mathematics and obstruction studies) and **1 open-problems notes compendium**, backed by **178 Zenodo DOIs** and generated rapidly via an AI-assisted literature-probing, LaTeX, Python, and Lean 4 pipeline. See also [wangyuanhongde.com](https://wangyuanhongde.com).
+> This repository indexes **177 standalone preprint, research-note, and Lean 4 repositories** (144 in theoretical computer science, algorithmic game theory, combinatorics, and computability + 33 mathematics and obstruction studies) and **1 open-problems notes compendium**, backed by **181 Zenodo DOIs** and generated rapidly via an AI-assisted literature-probing, LaTeX, Python, and Lean 4 pipeline. See also [wangyuanhongde.com](https://wangyuanhongde.com).
 >
 > - **End-to-End / Full-Module Lean 4 Kernel-Verified (25 repos · `86,041` lines total: 13 TCS/AGT/Combinatorics + 12 Math/Obstructions)**: Formalized from mathematical definitions to main theorems in `Lean 4.25.0 / 4.33.1 / 4.36.0 / 4.37.0-rc2` (Mathlib for 24 repos; standalone zero-Mathlib `Init` for #24), compiling with zero `sorry`, zero custom axioms, and every `#print axioms` query reporting only Lean standard axioms (`{propext, Classical.choice, Quot.sound}`).
 > - **Recent preprints and notes with Lean checks (135 repos)**: The 135 recent papers and notes below distinguish the exact subquestions answered from surrounding open questions.
@@ -23,11 +23,11 @@
 
 2026-12-28 · [A dyadic series and polynomial-cost randomized approximation for the Robbins minimum rank constant](https://github.com/zianyan233/robbins-rank-dyadic-decision-series/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/robbins-rank-dyadic-decision-series/blob/v1.0.0/paper/main.pdf) · Independent preprint with partial Lean checks.
 
-2026-12-28 · [Exact RAT-Degrees of Nine Condorcet Voting Rules](https://github.com/zianyan233/exact-rat-degrees-condorcet-voting/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/exact-rat-degrees-condorcet-voting/blob/v1.0.0/paper/main.pdf) · Independent preprint with partial Lean checks.
+2026-12-28 · [Exact RAT-Degrees of Nine Condorcet Voting Rules](https://github.com/zianyan233/exact-rat-degrees-condorcet-voting/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/exact-rat-degrees-condorcet-voting/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707457) · Independent preprint with partial Lean checks.
 
-2026-12-28 · [Greedy Online Matching on the Line with Sublinear Excess Supply](https://github.com/zianyan233/greedy-online-matching-with-sublinear-excess/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/greedy-online-matching-with-sublinear-excess/blob/v1.0.0/paper/main.pdf) · Independent preprint with partial Lean checks.
+2026-12-28 · [Greedy Online Matching on the Line with Sublinear Excess Supply](https://github.com/zianyan233/greedy-online-matching-with-sublinear-excess/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/greedy-online-matching-with-sublinear-excess/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707430) · Independent preprint with partial Lean checks.
 
-2026-12-28 · [Threshold convergence in the multi-returning secretary problem](https://github.com/zianyan233/returning-secretary-threshold-convergence/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/returning-secretary-threshold-convergence/blob/v1.0.0/paper/main.pdf) · Independent preprint with partial Lean checks.
+2026-12-28 · [Threshold convergence in the multi-returning secretary problem](https://github.com/zianyan233/returning-secretary-threshold-convergence/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/returning-secretary-threshold-convergence/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707408) · Independent preprint with partial Lean checks.
 
 2026-12-28 · [Choosing the Positive Set in Maximum Nash Welfare: RAT-Degree Beyond One](https://github.com/zianyan233/mnw-positive-set-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/mnw-positive-set-rat-degree/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707330) · Independent preprint with partial Lean checks.
 
