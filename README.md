@@ -9,7 +9,7 @@
 
 > **About This Archive & Verification Transparency (Expect Mistakes)**
 >
-> This repository indexes **177 standalone preprint, research-note, and Lean 4 repositories** (144 in theoretical computer science, algorithmic game theory, combinatorics, and computability + 33 mathematics and obstruction studies) and **1 open-problems notes compendium**, backed by **173 Zenodo DOIs** and generated rapidly via an AI-assisted literature-probing, LaTeX, Python, and Lean 4 pipeline. See also [wangyuanhongde.com](https://wangyuanhongde.com).
+> This repository indexes **177 standalone preprint, research-note, and Lean 4 repositories** (144 in theoretical computer science, algorithmic game theory, combinatorics, and computability + 33 mathematics and obstruction studies) and **1 open-problems notes compendium**, backed by **178 Zenodo DOIs** and generated rapidly via an AI-assisted literature-probing, LaTeX, Python, and Lean 4 pipeline. See also [wangyuanhongde.com](https://wangyuanhongde.com).
 >
 > - **End-to-End / Full-Module Lean 4 Kernel-Verified (25 repos · `86,041` lines total: 13 TCS/AGT/Combinatorics + 12 Math/Obstructions)**: Formalized from mathematical definitions to main theorems in `Lean 4.25.0 / 4.33.1 / 4.36.0 / 4.37.0-rc2` (Mathlib for 24 repos; standalone zero-Mathlib `Init` for #24), compiling with zero `sorry`, zero custom axioms, and every `#print axioms` query reporting only Lean standard axioms (`{propext, Classical.choice, Quot.sound}`).
 > - **Recent preprints and notes with Lean checks (135 repos)**: The 135 recent papers and notes below distinguish the exact subquestions answered from surrounding open questions.
@@ -29,7 +29,7 @@
 
 2026-12-28 · [Threshold convergence in the multi-returning secretary problem](https://github.com/zianyan233/returning-secretary-threshold-convergence/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/returning-secretary-threshold-convergence/blob/v1.0.0/paper/main.pdf) · Independent preprint with partial Lean checks.
 
-2026-12-28 · [Choosing the Positive Set in Maximum Nash Welfare: RAT-Degree Beyond One](https://github.com/zianyan233/mnw-positive-set-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/mnw-positive-set-rat-degree/blob/v1.0.0/paper/main.pdf) · Independent preprint with partial Lean checks.
+2026-12-28 · [Choosing the Positive Set in Maximum Nash Welfare: RAT-Degree Beyond One](https://github.com/zianyan233/mnw-positive-set-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/mnw-positive-set-rat-degree/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707330) · Independent preprint with partial Lean checks.
 
 2026-12-28 · [Static Thresholds for the Prophet Secretary Problem with Unequal Budgets](https://github.com/zianyan233/static-prophet-unequal-budgets/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/static-prophet-unequal-budgets/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707322) · Independent preprint with partial Lean checks.
 
@@ -37,11 +37,11 @@
 
 2026-12-28 · [Exact cutoffs for the best-or-worst secretary problem with a Poisson horizon](https://github.com/zianyan233/poisson-best-or-worst-cutoffs/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/poisson-best-or-worst-cutoffs/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707292) · Independent preprint with partial Lean checks.
 
-2026-12-28 · [Polynomial-Time EF1 Allocation with RAT-Degree n-1: Verifying a Proposal Instead of Optimizing](https://github.com/zianyan233/efone-proposal-verification-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/efone-proposal-verification-rat-degree/blob/v1.0.0/paper/main.pdf) · Independent preprint with partial Lean checks.
+2026-12-28 · [Polynomial-Time EF1 Allocation with RAT-Degree n-1: Verifying a Proposal Instead of Optimizing](https://github.com/zianyan233/efone-proposal-verification-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/efone-proposal-verification-rat-degree/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707273) · Independent preprint with partial Lean checks.
 
-2026-12-28 · [The RAT-degree of volatile priority round robin](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree/blob/v1.0.0/paper/main.pdf) · Independent preprint with partial Lean checks.
+2026-12-28 · [The RAT-degree of volatile priority round robin](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707240) · Independent preprint with partial Lean checks.
 
-2026-12-28 · [A hidden chain defeats the disjoint-chain bound in the unknown-poset secretary problem](https://github.com/zianyan233/hidden-cap-unknown-poset-secretary-gap/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/hidden-cap-unknown-poset-secretary-gap/blob/v1.0.0/paper/main.pdf) · Independent preprint with partial Lean checks.
+2026-12-28 · [A hidden chain defeats the disjoint-chain bound in the unknown-poset secretary problem](https://github.com/zianyan233/hidden-cap-unknown-poset-secretary-gap/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/hidden-cap-unknown-poset-secretary-gap/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707200) · Independent preprint with partial Lean checks.
 
 2026-12-28 · [Constant RAT-Degree Bounds for Stable Matching](https://github.com/zianyan233/stable-matching-cycle-rat-bounds/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/stable-matching-cycle-rat-bounds/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707190) · Independent preprint with partial Lean checks.
 
@@ -51,7 +51,7 @@
 
 2026-12-28 · [Connected Proportional Cake Cutting with RAT-Degree at Least Two](https://github.com/zianyan233/connected-cake-rat-degree-two/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/connected-cake-rat-degree-two/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707165) · Independent preprint with partial Lean checks.
 
-2026-12-28 · [Two Clocks Separate Chosen and Random Order in the Secretary Problem with Predictions](https://github.com/zianyan233/two-clock-secretary-separation/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/two-clock-secretary-separation/blob/v1.0.0/paper/main.pdf) · Independent preprint with partial Lean checks.
+2026-12-28 · [Two Clocks Separate Chosen and Random Order in the Secretary Problem with Predictions](https://github.com/zianyan233/two-clock-secretary-separation/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/two-clock-secretary-separation/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707060) · Independent preprint with partial Lean checks.
 
 2026-12-28 · [Sublinear Welfare Approximation for Truthful Auctions with Online Supply](https://github.com/zianyan233/record-surplus-auctions-online-supply-welfare/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/record-surplus-auctions-online-supply-welfare/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707042) · Independent preprint with partial Lean checks.
 

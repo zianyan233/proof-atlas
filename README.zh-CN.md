@@ -9,7 +9,7 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **177 个独立预印本、研究笔记与 Lean 4 仓库**（144 项理论计算机科学、算法博弈论、组合数学与可计算性 + 33 项数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **173 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **177 个独立预印本、研究笔记与 Lean 4 仓库**（144 项理论计算机科学、算法博弈论、组合数学与可计算性 + 33 项数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **178 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（25 篇 · 合计 `86,041` 行代码：13 篇 TCS/AGT/组合 + 12 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0 / 4.37.0-rc2` 环境下（24 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
 > - **近期预印本与研究笔记（135 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
@@ -29,7 +29,7 @@
 
 2026-12-28 · [Threshold convergence in the multi-returning secretary problem](https://github.com/zianyan233/returning-secretary-threshold-convergence/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/returning-secretary-threshold-convergence/blob/v1.0.0/paper/main.pdf) · 独立预印本，Lean 仅验证部分引理。
 
-2026-12-28 · [Choosing the Positive Set in Maximum Nash Welfare: RAT-Degree Beyond One](https://github.com/zianyan233/mnw-positive-set-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/mnw-positive-set-rat-degree/blob/v1.0.0/paper/main.pdf) · 独立预印本，Lean 仅验证部分引理。
+2026-12-28 · [Choosing the Positive Set in Maximum Nash Welfare: RAT-Degree Beyond One](https://github.com/zianyan233/mnw-positive-set-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/mnw-positive-set-rat-degree/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707330) · 独立预印本，Lean 仅验证部分引理。
 
 2026-12-28 · [Static Thresholds for the Prophet Secretary Problem with Unequal Budgets](https://github.com/zianyan233/static-prophet-unequal-budgets/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/static-prophet-unequal-budgets/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707322) · 独立预印本，Lean 仅验证部分引理。
 
@@ -37,11 +37,11 @@
 
 2026-12-28 · [Exact cutoffs for the best-or-worst secretary problem with a Poisson horizon](https://github.com/zianyan233/poisson-best-or-worst-cutoffs/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/poisson-best-or-worst-cutoffs/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707292) · 独立预印本，Lean 仅验证部分引理。
 
-2026-12-28 · [Polynomial-Time EF1 Allocation with RAT-Degree n-1: Verifying a Proposal Instead of Optimizing](https://github.com/zianyan233/efone-proposal-verification-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/efone-proposal-verification-rat-degree/blob/v1.0.0/paper/main.pdf) · 独立预印本，Lean 仅验证部分引理。
+2026-12-28 · [Polynomial-Time EF1 Allocation with RAT-Degree n-1: Verifying a Proposal Instead of Optimizing](https://github.com/zianyan233/efone-proposal-verification-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/efone-proposal-verification-rat-degree/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707273) · 独立预印本，Lean 仅验证部分引理。
 
-2026-12-28 · [The RAT-degree of volatile priority round robin](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree/blob/v1.0.0/paper/main.pdf) · 独立预印本，Lean 仅验证部分引理。
+2026-12-28 · [The RAT-degree of volatile priority round robin](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/volatile-priority-round-robin-rat-degree/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707240) · 独立预印本，Lean 仅验证部分引理。
 
-2026-12-28 · [A hidden chain defeats the disjoint-chain bound in the unknown-poset secretary problem](https://github.com/zianyan233/hidden-cap-unknown-poset-secretary-gap/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/hidden-cap-unknown-poset-secretary-gap/blob/v1.0.0/paper/main.pdf) · 独立预印本，Lean 仅验证部分引理。
+2026-12-28 · [A hidden chain defeats the disjoint-chain bound in the unknown-poset secretary problem](https://github.com/zianyan233/hidden-cap-unknown-poset-secretary-gap/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/hidden-cap-unknown-poset-secretary-gap/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707200) · 独立预印本，Lean 仅验证部分引理。
 
 2026-12-28 · [Constant RAT-Degree Bounds for Stable Matching](https://github.com/zianyan233/stable-matching-cycle-rat-bounds/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/stable-matching-cycle-rat-bounds/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707190) · 独立预印本，Lean 仅验证部分引理。
 
@@ -51,7 +51,7 @@
 
 2026-12-28 · [Connected Proportional Cake Cutting with RAT-Degree at Least Two](https://github.com/zianyan233/connected-cake-rat-degree-two/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/connected-cake-rat-degree-two/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707165) · 独立预印本，Lean 仅验证部分引理。
 
-2026-12-28 · [Two Clocks Separate Chosen and Random Order in the Secretary Problem with Predictions](https://github.com/zianyan233/two-clock-secretary-separation/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/two-clock-secretary-separation/blob/v1.0.0/paper/main.pdf) · 独立预印本，Lean 仅验证部分引理。
+2026-12-28 · [Two Clocks Separate Chosen and Random Order in the Secretary Problem with Predictions](https://github.com/zianyan233/two-clock-secretary-separation/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/two-clock-secretary-separation/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707060) · 独立预印本，Lean 仅验证部分引理。
 
 2026-12-28 · [Sublinear Welfare Approximation for Truthful Auctions with Online Supply](https://github.com/zianyan233/record-surplus-auctions-online-supply-welfare/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/record-surplus-auctions-online-supply-welfare/blob/v1.0.0/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25707042) · 独立预印本，Lean 仅验证部分引理。
 
