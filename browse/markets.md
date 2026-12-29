@@ -2,7 +2,7 @@
 
 # Games, mechanisms & markets · 博弈、机制设计与市场
 
-24 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+25 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A midpoint test for random stable lattices without aggregate demand
 
@@ -29,6 +29,30 @@ Negative answer to the substitutes-only extension in [Juárez, Neme and Oviedo, 
 [Source · En and Faenza · deterministic lattice realization](https://arxiv.org/pdf/2504.17916)
 
 [Source · Karzanov · cardinal monotonicity and rotations](https://arxiv.org/pdf/2408.17067)
+
+## A price-level proof of the endowed assignment separation
+
+禀赋指派估值分离定理的价格分层证明
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/aer-endowed-assignment-price-levels) · [Record](../data/records/aer-endowed-assignment-price-levels.json) · [PDF](https://github.com/zianyan233/aer-endowed-assignment-price-levels/blob/64d05d5881a72dc2316acd2a8115491d9c82f289/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/aer-endowed-assignment-price-levels/tree/64d05d5881a72dc2316acd2a8115491d9c82f289)
+
+Yuanhongde Wang
+
+[Hatfield and Milgrom, §IV, p. 927, after Theorem 14](https://cramton.umd.edu/market-design-papers/hatfield-milgrom-matching-with-contracts.pdf#page=15). Another proof of the known negative answer of [Ostrovsky and Paes Leme, Theorem 1](https://doi.org/10.3982/TE1840), not a first solution. Five assignment price systems yield an Ingleton inequality violated by the eight-item Vámos rank. The minimum maximum absolute error on the ten displayed bundles is exactly 1/10, not a claim about the full power set. Lean checks finite matrices, demand at all real prices and both bounds. Infinite-market suprema and comparison with strong exchangeability are on paper.
+
+[Hatfield 与 Milgrom，§IV 第 927 页定理 14 后](https://cramton.umd.edu/market-design-papers/hatfield-milgrom-matching-with-contracts.pdf#page=15)。[Ostrovsky 与 Paes Leme 定理 1](https://doi.org/10.3982/TE1840) 已知否定答案的另一证明，非首解。五组指派价格推出 Ingleton 不等式，八元 Vámos 秩违反该式。指定十束上的最小最大绝对误差恰为 1/10，不断言全幂集上的最优值。Lean 验证有限矩阵、任意实价需求及双边界；无限市场的上确界扩展与强交换性比较仅在正文证明。
+
+**Reported checks** · Lean 4.36.0 with Mathlib pinned at fc4f59e577feb1a4956671bc04ac18aaaf8cd842. One standalone module, 20 standard-axiom checks including Eight.gs, MatrixForm.separation, MatrixForm.compareSchedules, MatrixForm.oneSided and Sharp.attained. The regression checks all 32 masks, 16 overlap patterns, 131072 exchange obligations, 4225 ordered basis pairs and computes all ten assignment optima by dynamic programming.
+
+[Source · Hatfield and Milgrom, American Economic Review 95(4) (2005), 913–935, §IV p. 927, unnumbered question after Theorem 14](https://doi.org/10.1257/0002828054825466)
+
+[Source · Ostrovsky and Paes Leme, Theoretical Economics 10 (2015), 853–865, Theorem 1 p. 856 (prior solution)](https://doi.org/10.3982/TE1840)
+
+[Source · Živný, Cohen and Jeavons, Discrete Applied Mathematics 157 (2009), 3347–3358, preprint Figures 2–3 (Boolean antecedent)](https://arxiv.org/pdf/0811.1885#page=10)
+
+[Source · Bonin and Savitsky, Linear Algebra and its Applications 488 (2016), 396–429, on strong base-orderability](https://arxiv.org/abs/1507.05521)
+
+[Source · Husić, Loho, Smith and Végh, TheoretiCS 3 (2024), Article 24 (broader class)](https://doi.org/10.46298/theoretics.24.24)
 
 ## A private price in a first-price auction: correlation beyond mixtures of Bayes–Nash outcomes
 
