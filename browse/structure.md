@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-53 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+54 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -657,6 +657,34 @@ Yuanhongde Wang
 [Source · Gillis &amp; Vavasis · Mathematics of Operations Research 43(4), Theorem 1](https://doi.org/10.1287/moor.2017.0895)
 
 [Source · Dan et al. · MFCS 2018, Theorem 7](https://doi.org/10.4230/LIPIcs.MFCS.2018.41)
+
+## Escaping perfect sumsets in locally compact abelian groups
+
+局部紧阿贝尔群中两个非紧完美集的和
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-escaping-perfect-sumsets) · [Record](../data/records/annals-escaping-perfect-sumsets.json) · [PDF](https://github.com/zianyan233/annals-escaping-perfect-sumsets/blob/ba37565fd4caa962fe3f4ea8884d7d359c31ff40/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-escaping-perfect-sumsets/tree/ba37565fd4caa962fe3f4ea8884d7d359c31ff40)
+
+Yuanhongde Wang
+
+[Moreira–Richter–Robertson, Annals of Mathematics 189 (2019), §6, p. 648, Question 6.5 (Chaika)](https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n2-p04-s.pdf#page=44). A real-line version and a locally compact abelian extension, with another proof of the known discrete result. In every noncompact second-countable locally compact Hausdorff abelian group, each Haar measurable set of positive upper density along some Følner sequence contains B+C for two closed noncompact sets. In the nondiscrete case both can additionally be perfect; on the line both are unbounded. Perfectness is an added conclusion. No assertion for all nonabelian groups or of priority. The full argument is on paper; Lean verifies extraction and closure from the stated sampling and block assumptions.
+
+[Moreira–Richter–Robertson，Annals of Mathematics 189 (2019)，§6，第 648 页问题 6.5（Chaika）](https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n2-p04-s.pdf#page=44)。给出实线版本及局部紧阿贝尔群推广；离散部分为已知定理的另一证明。在任意非紧第二可数局部紧 Hausdorff 阿贝尔群中，沿某个 Følner 序列上密度为正的每个 Haar 可测集都逐点包含两个闭非紧集之和。非离散时还可使两者均无孤立点，实线上即两个无界完美集。完美性为附加结论。不涵盖任意非交换群，不主张首创。全文纸证，Lean 从取样与块回归条件推出抽取及闭包结论。
+
+**Reported checks** · Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, precompiled imports on LEAN_PATH. sh verify.sh: exit 0, ten standard-axiom reports. Escaping.fromSample proves simultaneous escape and construction from a nonzero symmetric dominated sampling law, convergence on cylinder tests, compact escape, and, for perfectness, small stable blocks and almost sure returns. Escaping.fusion verifies the deterministic extension and both perfect noncompact closures. The production of the hypotheses (Haar sampling, ergodic model, opposite-shift symmetry, convergence and block recurrence), translation back and line corollary are paper proofs.
+
+[Source · J. Moreira, F. K. Richter and D. Robertson · Annals of Mathematics 189 (2019), 605–652 · Question 6.5, p. 648](https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n2-p04-s.pdf#page=44)
+
+[Source · A proof of a sumset conjecture of Erdős · Theorems 1.2 and 1.3, pp. 606–607](https://doi.org/10.4007/annals.2019.189.2.4)
+
+[Source · Host · Discrete Analysis 2019:19, §3](https://doi.org/10.19086/da.11129)
+
+[Source · Kra–Moreira–Richter–Robertson · A short proof of Erdős's B+C conjecture, §4](https://arxiv.org/pdf/2603.27258v2#page=5)
+
+[Source · Li–Su · Theorem 2.1 and §2.9, countable abelian groups](https://arxiv.org/pdf/2610.39637v1#page=5)
+
+[Source · Hernández–Kousek–Radić · Corollary C, initial sums in the integers](https://arxiv.org/pdf/2510.18788#page=3)
+
+[Source · Gazor–Yu–Gazor · Cantor sets in locally compact groups, §3](https://www.jams.jp/scm/contents/e-2006-9/2006-88.pdf)
 
 ## Exactly d trees for constant stretch in Euclidean d-space
 
