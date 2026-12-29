@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/ec-unbounded-mean-based-fingerprints",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25752212"
+  ],
   "claims": [],
   "revision": "80459d2ed3653858b58c2a4eb48598979261ce80"
 }

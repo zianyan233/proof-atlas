@@ -284,7 +284,7 @@ Exact product law $k = k_1 k_2$ for minimum list size in Cartesian-product list 
 
 平均型菜单的指纹不能限于有限集合
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-unbounded-mean-based-fingerprints) · [Record](../data/records/ec-unbounded-mean-based-fingerprints.json) · [PDF](https://github.com/zianyan233/ec-unbounded-mean-based-fingerprints/blob/80459d2ed3653858b58c2a4eb48598979261ce80/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-unbounded-mean-based-fingerprints/tree/80459d2ed3653858b58c2a4eb48598979261ce80)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-unbounded-mean-based-fingerprints) · [Record](../data/records/ec-unbounded-mean-based-fingerprints.json) · [PDF](https://github.com/zianyan233/ec-unbounded-mean-based-fingerprints/blob/80459d2ed3653858b58c2a4eb48598979261ce80/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-unbounded-mean-based-fingerprints/tree/80459d2ed3653858b58c2a4eb48598979261ce80) · [10.5281/zenodo.25752212](https://doi.org/10.5281/zenodo.25752212)
 
 Yuanhongde Wang
 
