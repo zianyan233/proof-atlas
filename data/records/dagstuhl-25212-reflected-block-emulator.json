@@ -27,7 +27,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/dagstuhl-25212-reflected-block-emulator",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741480"
+  ],
   "claims": [],
   "revision": "30cecd820be6cd65b443d3f9ee3359aa652af9df"
 }

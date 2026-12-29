@@ -23,7 +23,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/stoc-directed-one-below-gallai-milgram",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741468"
+  ],
   "claims": [],
   "revision": "6f5a7e17c14a2d10f99b823158b2875aa77c6289"
 }
