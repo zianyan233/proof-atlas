@@ -27,7 +27,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/dagstuhl-24062-upward-fan",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741050"
+  ],
   "claims": [],
   "revision": "197c0f9ca5bb0a6672f8d08006203fa1bb543c6c"
 }

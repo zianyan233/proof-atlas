@@ -27,7 +27,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-trivial-ill-one-variable",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741459"
+  ],
   "claims": [],
   "revision": "118fcc2d9011bbe10b2e87c69d1c2be9ba58afca"
 }
