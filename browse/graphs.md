@@ -2,7 +2,7 @@
 
 # Graph theory & networks · 图论与网络
 
-29 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+30 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A clique-maximizing model with a negative eigenvalue
 
@@ -353,6 +353,28 @@ A deterministic path-producing PTAS for MaxMin Independent Set Reconfiguration o
 回答 ICALP 2026 第 108 篇 §1.1：对数树宽有多项式时间近似方案，能构造实际重构路径；对可有效界定的次对数树宽有 EPTAS。
 
 **Reported checks** · 15 Lean 4.33.1 modules and 64 standard-only probes verify the search, approximation, path and size bounds. Five exact Python suites and independent clean replay passed. Dynamic programming and running time are justified in the paper.
+
+## Sensitivity of maximum clique under expected approximation guarantees
+
+期望近似保证下最大团算法的敏感性
+
+**Conditional Lean · 有前提** · [Repository](https://github.com/zianyan233/soda-expected-clique-sensitivity) · [Record](../data/records/soda-expected-clique-sensitivity.json) · [PDF](https://github.com/zianyan233/soda-expected-clique-sensitivity/blob/99b791c1119de85a309ae64ecb3df6c88180354a/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-expected-clique-sensitivity/tree/99b791c1119de85a309ae64ecb3df6c88180354a)
+
+Yuanhongde Wang
+
+[Fleming–Yoshida, §1.3, Serial Repetition](https://noahrfleming.github.io/papers/Sensitivity.pdf#page=4). A polynomial one-edge sensitivity lower bound for expected inverse-polynomial approximation. The manuscript proves a uniform Ω(nρ^C) bound for nρ^C sufficiently large. Lean derives the original existential expectation claim from the sure-output special case of Theorem 1.1 and checks selected direct-proof lemmas.
+
+[Fleming–Yoshida，§1.3 Serial Repetition](https://noahrfleming.github.io/papers/Sensitivity.pdf#page=4)。仅期望达到逆多项式近似也需要多项式单边敏感性。纸面证明在 nρ^C 足够大时统一下界 Ω(nρ^C)。Lean 从 Theorem 1.1 的零失败特例推出所问的存在性结论，另验证直接证明的若干关键引理。
+
+**Reported checks** · Lean 4.36.0 with local Mathlib, one module and 13 standard-axiom reports. Finite coupling completion, reweighting, actual clique laws, edge deletion and asymptotic transfer; subcube, observable and sign-reversal lemmas. The published premise is explicit. The code family, repetition, graph reduction, direct uniform conclusion and trimming refinement are not fully formalized. Exact rational Python checks included.
+
+[Source · SODA 2026 · Fleming–Yoshida, pp. 4043–4076, §1.3, Serial Repetition, conference PDF p. 4](https://noahrfleming.github.io/papers/Sensitivity.pdf#page=4)
+
+[Source · Fleming–Yoshida · Theorem 1.1, DOI 10.1137/1.9781611978971.149](https://doi.org/10.1137/1.9781611978971.149)
+
+[Source · Yoshida–Zhang · Theorem 1.4, high-probability comparison](https://arxiv.org/pdf/2606.31657v1#page=5)
+
+[Source · Dinur–Evra–Livne–Lubotzky–Mozes · coding input, proof of Theorem 1.1](https://arxiv.org/pdf/2111.04808v2#page=23)
 
 ## The Semple–Steel Threshold for Six-State Characters Is $n_6 = 19$
 
