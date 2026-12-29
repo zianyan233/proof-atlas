@@ -1,0 +1,57 @@
+{
+  "id": "dagstuhl-25191-path-compression-turns",
+  "topic": "structure",
+  "title": "Left and right turns in path compression: a top-down proof of the inverse-Ackermann bound",
+  "zh": "路径压缩中的左右转：逆 Ackermann 界的自顶向下证明",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Tarjan, Dagstuhl Seminar 25191, §5.3, p. 17](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue05/25191/DagRep.15.5.1/DagRep.15.5.1.pdf#page=17). An alternative proof of the known O(n + m α(m,n)) bound for full compression with rank or size linking, not a first solution. The rank bound already follows directly from the inequalities posed in [the 2013 exercise attributed to Seidel](https://www.cs.princeton.edu/courses/archive/spring13/cos528/COS528ProblemSet1.pdf#page=2). This proof builds an ordered cut tree before counting vertices. It controls each vertex by the square root of its height plus the column parameter, without requiring an exponential tail in the cut argument. The matching obstruction concerns turn caps of these trees only, not algorithmic time.",
+  "scope_zh": "[Tarjan，Dagstuhl 研讨会 25191，§5.3 第 17 页](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue05/25191/DagRep.15.5.1/DagRep.15.5.1.pdf#page=17)。按秩或大小链接、完全路径压缩的已知 O(n + m α(m,n)) 界的另一证明，不是首次解题。按秩的界已可从[2013 年归于 Seidel 的习题](https://www.cs.princeton.edu/courses/archive/spring13/cos528/COS528ProblemSet1.pdf#page=2)所列待证不等式直接推出。本文先构造有序切割树，再按各顶点高度的平方根与列参数计费；切割论证无需指数尾界。额外转向次数的必要性只针对这种树证书，不是算法时间下界。",
+  "verification": "Lean 4.37.0: one user module (Key.lean), one direct import (Std), no Mathlib. All 18 axiom reports use only standard axioms. Atlas.build and Packing.splitCost, evaluate and moment verify the square trees, dissection and pointwise charging estimate. History.balanced derives both numerical inverse bounds from local records, target membership and layer counts. Concrete forest semantics, runtime, general powers and the certificate obstruction are paper proofs. Independent standard-library regressions and separate cached PDF build passed.",
+  "sources": [
+    {
+      "label": "R. E. Tarjan, Dagstuhl Reports 15(5) (2025), §5.3, p. 17",
+      "url": "https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue05/25191/DagRep.15.5.1/DagRep.15.5.1.pdf#page=17"
+    },
+    {
+      "label": "Seidel and Sharir, SIAM J. Comput. 34(3), 515–525 (2005), Main Lemma",
+      "url": "https://doi.org/10.1137/S0097539703439088"
+    },
+    {
+      "label": "Seidel and Sharir, author version, §§2, 4–5",
+      "url": "https://www.cs.tau.ac.il/~michas/ufind.pdf"
+    },
+    {
+      "label": "Tarjan, J. ACM 22(2), 215–225 (1975), pp. 219, 221",
+      "url": "https://doi.org/10.1145/321879.321884"
+    },
+    {
+      "label": "Princeton COS 528, Spring 2013, Problem Set 1, Problem 3, from Seidel",
+      "url": "https://www.cs.princeton.edu/courses/archive/spring13/cos528/COS528ProblemSet1.pdf#page=2"
+    },
+    {
+      "label": "Seidel, Path Compression and Making the Inverse Ackermann Function Appear Natural(ly), slides",
+      "url": "https://www.cs.princeton.edu/courses/archive/spring13/cos528/PathCompressionAnalysis1.pdf"
+    },
+    {
+      "label": "Figueira et al., LICS 2011, §VI, controlled lexicographic descent",
+      "url": "https://doi.org/10.1109/LICS.2011.39"
+    },
+    {
+      "label": "Huang, Lambert, Nie and Peng · Simpler Analyses of Union-Find, §6",
+      "url": "https://arxiv.org/pdf/2308.09021#page=9"
+    },
+    {
+      "label": "CslibFrontier · DisjointSet.Tarjan, rank-shifted potential",
+      "url": "https://www.cslib.io/cslib-frontier/CslibFrontier/DataStructure/DisjointSet/Tarjan.html"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/dagstuhl-25191-path-compression-turns",
+  "doi": [],
+  "claims": [],
+  "revision": "def666288953f81cae0d982710949e20e737866c"
+}

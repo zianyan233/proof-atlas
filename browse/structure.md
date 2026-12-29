@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-31 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+32 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -347,6 +347,38 @@ Yuanhongde Wang
 [Source · Author version, unnumbered question following Theorem 1, p. 2](https://arxiv.org/pdf/2508.16875#page=2)
 
 [Source · Author version, §5, p. 10](https://arxiv.org/pdf/2508.16875#page=10)
+
+## Left and right turns in path compression: a top-down proof of the inverse-Ackermann bound
+
+路径压缩中的左右转：逆 Ackermann 界的自顶向下证明
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-25191-path-compression-turns) · [Record](../data/records/dagstuhl-25191-path-compression-turns.json) · [PDF](https://github.com/zianyan233/dagstuhl-25191-path-compression-turns/blob/def666288953f81cae0d982710949e20e737866c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-25191-path-compression-turns/tree/def666288953f81cae0d982710949e20e737866c)
+
+Yuanhongde Wang
+
+[Tarjan, Dagstuhl Seminar 25191, §5.3, p. 17](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue05/25191/DagRep.15.5.1/DagRep.15.5.1.pdf#page=17). An alternative proof of the known O(n + m α(m,n)) bound for full compression with rank or size linking, not a first solution. The rank bound already follows directly from the inequalities posed in [the 2013 exercise attributed to Seidel](https://www.cs.princeton.edu/courses/archive/spring13/cos528/COS528ProblemSet1.pdf#page=2). This proof builds an ordered cut tree before counting vertices. It controls each vertex by the square root of its height plus the column parameter, without requiring an exponential tail in the cut argument. The matching obstruction concerns turn caps of these trees only, not algorithmic time.
+
+[Tarjan，Dagstuhl 研讨会 25191，§5.3 第 17 页](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue05/25191/DagRep.15.5.1/DagRep.15.5.1.pdf#page=17)。按秩或大小链接、完全路径压缩的已知 O(n + m α(m,n)) 界的另一证明，不是首次解题。按秩的界已可从[2013 年归于 Seidel 的习题](https://www.cs.princeton.edu/courses/archive/spring13/cos528/COS528ProblemSet1.pdf#page=2)所列待证不等式直接推出。本文先构造有序切割树，再按各顶点高度的平方根与列参数计费；切割论证无需指数尾界。额外转向次数的必要性只针对这种树证书，不是算法时间下界。
+
+**Reported checks** · Lean 4.37.0: one user module (Key.lean), one direct import (Std), no Mathlib. All 18 axiom reports use only standard axioms. Atlas.build and Packing.splitCost, evaluate and moment verify the square trees, dissection and pointwise charging estimate. History.balanced derives both numerical inverse bounds from local records, target membership and layer counts. Concrete forest semantics, runtime, general powers and the certificate obstruction are paper proofs. Independent standard-library regressions and separate cached PDF build passed.
+
+[Source · R. E. Tarjan, Dagstuhl Reports 15(5) (2025), §5.3, p. 17](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue05/25191/DagRep.15.5.1/DagRep.15.5.1.pdf#page=17)
+
+[Source · Seidel and Sharir, SIAM J. Comput. 34(3), 515–525 (2005), Main Lemma](https://doi.org/10.1137/S0097539703439088)
+
+[Source · Seidel and Sharir, author version, §§2, 4–5](https://www.cs.tau.ac.il/~michas/ufind.pdf)
+
+[Source · Tarjan, J. ACM 22(2), 215–225 (1975), pp. 219, 221](https://doi.org/10.1145/321879.321884)
+
+[Source · Princeton COS 528, Spring 2013, Problem Set 1, Problem 3, from Seidel](https://www.cs.princeton.edu/courses/archive/spring13/cos528/COS528ProblemSet1.pdf#page=2)
+
+[Source · Seidel, Path Compression and Making the Inverse Ackermann Function Appear Natural(ly), slides](https://www.cs.princeton.edu/courses/archive/spring13/cos528/PathCompressionAnalysis1.pdf)
+
+[Source · Figueira et al., LICS 2011, §VI, controlled lexicographic descent](https://doi.org/10.1109/LICS.2011.39)
+
+[Source · Huang, Lambert, Nie and Peng · Simpler Analyses of Union-Find, §6](https://arxiv.org/pdf/2308.09021#page=9)
+
+[Source · CslibFrontier · DisjointSet.Tarjan, rank-shifted potential](https://www.cslib.io/cslib-frontier/CslibFrontier/DataStructure/DisjointSet/Tarjan.html)
 
 ## Noncongruence of the Nielsen components of PSL₂
 
