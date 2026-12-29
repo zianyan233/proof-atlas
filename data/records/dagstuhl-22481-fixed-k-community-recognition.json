@@ -1,0 +1,25 @@
+{
+  "id": "dagstuhl-22481-fixed-k-community-recognition",
+  "topic": "graphs",
+  "title": "Recognizing communities is NP-complete for every fixed k ≥ 2: A reduction without a balance condition",
+  "zh": "对每个固定 k ≥ 2，无平衡约束的社区划分判定均为 NP 完全",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Telle, Seminar 22481, §4.4, p. 122](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume12/issue11/22481/DagRep.12.11.109/DagRep.12.11.109.pdf#page=14). NP-completeness for every fixed k ≥ 2 without size promises, even on connected graphs. The two-group construction is followed by a center-and-private-leaves reduction.",
+  "scope_zh": "[Telle，22481 §4.4，第 122 页](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume12/issue11/22481/DagRep.12.11.109/DagRep.12.11.109.pdf#page=14)。对每个固定 k ≥ 2 均证明 NP 完全，不指定各组规模，即使输入连通。先证二组情形，再用中心与私有叶子推广。",
+  "verification": "Lean 4.37.0 Std: 24 axiom checks for ratio arithmetic, twin and core tests, rounding, module bounds gate counts and local inequalities for the k-group extension. The graph construction, derivation of the counts, reduction and complexity theorem are on paper. Integer regression on 834 canonical partitions and 584497 score cases.",
+  "sources": [
+    {
+      "label": "Jan Arne Telle, k-Community, Dagstuhl Seminar 22481 §4.4, Dagstuhl Reports 12(11), p. 122",
+      "url": "https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume12/issue11/22481/DagRep.12.11.109/DagRep.12.11.109.pdf#page=14"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/dagstuhl-22481-fixed-k-community-recognition",
+  "doi": [],
+  "claims": [],
+  "revision": "5be37957569e9679886190d75b48c7cc730d53a3"
+}

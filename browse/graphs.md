@@ -2,7 +2,7 @@
 
 # Graph theory & networks · 图论与网络
 
-30 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+31 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A clique-maximizing model with a negative eigenvalue
 
@@ -323,6 +323,22 @@ Addresses the complete-graph indexing target in SICOMP 2024 §9: a cyclic pivot 
 **Reported checks** · Lean 4.33.1 + Mathlib: combinatorics, inverse laws, cyclic pivots, and the binary suffix-interval property; 98 standard-only axiom reports. Independent exact Prüfer checks covered 18,247 small trees and 525 larger boundary and randomized queries.
 
 [Source · SICOMP 2024 · §9, final question](https://wrap.warwick.ac.uk/id/eprint/177074/7/WRAP-traversing-combinatorial-0-1-polytopes-optimization-Mutze-2023.pdf#page=32)
+
+## Recognizing communities is NP-complete for every fixed k ≥ 2: A reduction without a balance condition
+
+对每个固定 k ≥ 2，无平衡约束的社区划分判定均为 NP 完全
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-22481-fixed-k-community-recognition) · [Record](../data/records/dagstuhl-22481-fixed-k-community-recognition.json) · [PDF](https://github.com/zianyan233/dagstuhl-22481-fixed-k-community-recognition/blob/5be37957569e9679886190d75b48c7cc730d53a3/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-22481-fixed-k-community-recognition/tree/5be37957569e9679886190d75b48c7cc730d53a3)
+
+Yuanhongde Wang
+
+[Telle, Seminar 22481, §4.4, p. 122](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume12/issue11/22481/DagRep.12.11.109/DagRep.12.11.109.pdf#page=14). NP-completeness for every fixed k ≥ 2 without size promises, even on connected graphs. The two-group construction is followed by a center-and-private-leaves reduction.
+
+[Telle，22481 §4.4，第 122 页](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume12/issue11/22481/DagRep.12.11.109/DagRep.12.11.109.pdf#page=14)。对每个固定 k ≥ 2 均证明 NP 完全，不指定各组规模，即使输入连通。先证二组情形，再用中心与私有叶子推广。
+
+**Reported checks** · Lean 4.37.0 Std: 24 axiom checks for ratio arithmetic, twin and core tests, rounding, module bounds gate counts and local inequalities for the k-group extension. The graph construction, derivation of the counts, reduction and complexity theorem are on paper. Integer regression on 834 canonical partitions and 584497 score cases.
+
+[Source · Jan Arne Telle, k-Community, Dagstuhl Seminar 22481 §4.4, Dagstuhl Reports 12(11), p. 122](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume12/issue11/22481/DagRep.12.11.109/DagRep.12.11.109.pdf#page=14)
 
 ## Recognizing Graph Sandwich CSPs Is Undecidable
 
