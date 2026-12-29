@@ -2,7 +2,7 @@
 
 # Games, mechanisms & markets · 博弈、机制设计与市场
 
-20 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+21 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A private price in a first-price auction: correlation beyond mixtures of Bayes–Nash outcomes
 
@@ -103,6 +103,30 @@ Yuanhongde Wang
 [Source · Doval and Schenone · Consistent conjectures in dynamic matching markets · Mathematical Social Sciences 132 (2024), 114–127](https://doi.org/10.1016/j.mathsocsci.2024.11.002)
 
 [Source · Gale and Shapley · College admissions and the stability of marriage · American Mathematical Monthly 69 (1962), 9–15](https://doi.org/10.1080/00029890.1962.11989827)
+
+## Computing the meet of worker-quasi-stable matchings
+
+工人准稳定匹配的交运算
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/geb-worker-quasi-stable-ceiling-meet) · [Record](../data/records/geb-worker-quasi-stable-ceiling-meet.json) · [PDF](https://github.com/zianyan233/geb-worker-quasi-stable-ceiling-meet/blob/e912b29fc211fd00fe98ec4db87700ca52b2a5c2/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/geb-worker-quasi-stable-ceiling-meet/tree/e912b29fc211fd00fe98ec4db87700ca52b2a5c2)
+
+Yuanhongde Wang
+
+[Bonifacio et al., §6, author version p. 20](https://arxiv.org/pdf/2103.16330v4#page=20). Another proof of the known finite lattice meet theorem and a direct answer to the computational question. For any two worker-quasi-stable matchings, delete rejected offers under both firm Blair ceilings in at most as many strict rounds as contracts. Unlike [Yang, Theorem 2](https://arxiv.org/pdf/2305.17948v11#page=9), this does not list common lower bounds. No priority claim.
+
+[Bonifacio 等，§6 作者稿第20页](https://arxiv.org/pdf/2103.16330v4#page=20)。已知有限格中交存在性的另一证明，并直接回答如何计算。任取两个工人准稳定匹配，在两个企业 Blair 上界下逐轮删去被拒邀约，严格更新次数不超过合同数。区别于 [Yang 定理2](https://arxiv.org/pdf/2305.17948v11#page=9)，无须先列全部共同下界。不主张首解。
+
+**Reported checks** · Lean 4.36.0 and Mathlib 4.36.0, one portable module, eight standard-axiom checks. The edge-level blocking-pair statement, all-submenus equivalence, finite deletion theorem and arbitrary-family existence are checked. Aggregation from individual firms, oracle accounting, asynchronous schedules, transfinite iteration and the exact ordinal examples are on paper. Independent finite regression passed.
+
+[Source · Bonifacio, Guiñazú, Juarez, Neme and Oviedo · Games and Economic Behavior 135 (2022), 188–200](https://doi.org/10.1016/j.geb.2022.06.004)
+
+[Source · Original unnumbered meet question · author version §6 p. 20; model and Theorem 1 pp. 4–5](https://arxiv.org/pdf/2103.16330v4#page=20)
+
+[Source · Bonifacio, Juarez and Manasero · many-to-many extension, §5 p. 15](https://arxiv.org/pdf/2407.21198v4#page=15)
+
+[Source · Yang · Reachable Stability Lattices after Population Shocks, Theorem 2, pp. 8–9](https://arxiv.org/pdf/2305.17948v11#page=9)
+
+[Source · Danilov and Shamkanov · A short way to stability, Lemma 1 and §6](https://arxiv.org/pdf/2511.16104#page=4)
 
 ## Constant-Accuracy Hardness of Constrained Correlated Equilibria
 
