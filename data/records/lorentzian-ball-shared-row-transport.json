@@ -1,0 +1,37 @@
+{
+  "id": "lorentzian-ball-shared-row-transport",
+  "topic": "structure",
+  "title": "A shared-row proof of the Lorentzian ball theorem",
+  "zh": "洛伦兹多项式球定理的共享行证明",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Brändén–Huh, Annals 192 (2020), p. 846, Conjecture 2.29](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=26). Alternative proof of the known ball theorem (Brändén, Theorem 3.4; also Dong–Shi, Theorem 1.1). For all n ≥ 1 and d ≥ 0 the full projective Lorentzian space is homeomorphic to the coefficient simplex, equivariantly under variable permutations. Directed transport and convex occupation costs give a strict flow by a shared-row kernel test. No arbitrary-cone or prescribed-support claim.",
+  "scope_zh": "[Brändén–Huh，Annals 192 (2020)，第 846 页猜想 2.29](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=26)。已知球定理的另一证明（Brändén 定理 3.4；另见 Dong–Shi 定理 1.1）。对每个 n≥1、d≥0，完整射影洛伦兹多项式空间与系数单纯形在变量置换作用下等变同胚。用定向迁移、占用数凸惩罚与共享行核检验建立严格演化。不推广到一般锥或指定支撑。",
+  "verification": "Lean 4.36.0 and Mathlib, ten standard-axiom checks. Occupation.tensor_contact excludes a nonzero kernel under the slot evolution and block tests. Entry continuity and the common compact quotient are checked separately. Polynomial translation, flow construction, global argument and ball theorem are on paper.",
+  "sources": [
+    {
+      "label": "Petter Brändén and June Huh, Lorentzian polynomials, Annals of Mathematics 192 (2020), 821–891, Conjecture 2.29",
+      "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=26"
+    },
+    {
+      "label": "Petter Brändén, Forum of Mathematics, Sigma 9 (2021), e73, Theorem 3.4",
+      "url": "https://doi.org/10.1017/fms.2021.70"
+    },
+    {
+      "label": "Yuxian Dong and Wenle Shi, Some polynomial spaces are Euclidean balls, Theorem 1.1 and §3.3",
+      "url": "https://arxiv.org/pdf/2611.08265#page=14"
+    },
+    {
+      "label": "Tracy Chin and Daniel Qin, Symmetric Lorentzian polynomials, §3.2",
+      "url": "https://arxiv.org/pdf/2510.07819#page=10"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/lorentzian-ball-shared-row-transport",
+  "doi": [],
+  "claims": [],
+  "revision": "a6df060e9a175b72476b393b5e21cf50d3edc11d"
+}

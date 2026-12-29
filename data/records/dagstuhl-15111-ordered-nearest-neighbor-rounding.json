@@ -1,0 +1,41 @@
+{
+  "id": "dagstuhl-15111-ordered-nearest-neighbor-rounding",
+  "topic": "structure",
+  "title": "Ordered rounding for the nearest-neighbor metric: another proof of Sheehy’s conjecture",
+  "zh": "最近邻度量的有序舍入：Sheehy 猜想的另一证明",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Another proof of the known [Chu–Miller–Sheehy theorem](https://donsheehy.net/research/chu20exact.pdf#page=8) answering [Sheehy’s Problem 1](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume05/issue03/15111/DagRep.5.3.41/DagRep.5.3.41.pdf#page=19). For any finite Euclidean site set and any two of its sites, the nearest-site arclength infimum equals the shortest walk cost with squared edge lengths divided by four. A two-choice rounding inequality preserves the order of offered sites, without an orthogonal lift or Kirszbraun extension. The equality of infima extends to arbitrary subsets of real inner product spaces.",
+  "scope_zh": "[Sheehy 第 1 题](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume05/issue03/15111/DagRep.5.3.41/DagRep.5.3.41.pdf#page=19)的已知答案（[Chu–Miller–Sheehy 定理 3.1](https://donsheehy.net/research/chu20exact.pdf#page=8)）的另一证明。任意有限欧氏站点集内任意两站间，到最近站距离的弧长积分下确界等于平方边长四分之一的最短路费。用逐步跳过或追加站点的有序舍入替代正交提升与 Kirszbraun 延拓。下确界等式推广到实内积空间任意子集。",
+  "verification": "Lean 4.36.0, one file, nine standard-axiom checks. Rounding.ordered proves the finite ordered inequality. Rounding.equality proves equality of infima for all site sets and site endpoints with interval-integral costs over concatenated 1-Lipschitz pieces. Arclength reparametrization, the infinite-length discussion and extraction of a simple path for a prescribed nearest-site selector are on paper.",
+  "sources": [
+    {
+      "label": "Don Sheehy · Dagstuhl Seminar 15111, §4, Problem 1, p. 59",
+      "url": "https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume05/issue03/15111/DagRep.5.3.41/DagRep.5.3.41.pdf#page=19"
+    },
+    {
+      "label": "Computational Geometry · Dagstuhl Reports 5(3), 41–62 (2015)",
+      "url": "https://doi.org/10.4230/DagRep.5.3.41"
+    },
+    {
+      "label": "T. Chu, G. L. Miller and D. R. Sheehy · SODA 2020, pp. 411–425, Theorem 3.1",
+      "url": "https://donsheehy.net/research/chu20exact.pdf#page=8"
+    },
+    {
+      "label": "SODA proceedings",
+      "url": "https://doi.org/10.1137/1.9781611975994.25"
+    },
+    {
+      "label": "M. B. Cohen et al. · WADS 2015, §3",
+      "url": "https://donsheehy.net/research/cohen15approximating.pdf#page=5"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/dagstuhl-15111-ordered-nearest-neighbor-rounding",
+  "doi": [],
+  "claims": [],
+  "revision": "f77cc227d73bfa677c52a27e4e73e473dc58661c"
+}

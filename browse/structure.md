@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-24 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+26 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -55,6 +55,28 @@ Answers [Annals of Mathematics Question 10.9, §10.6](https://arxiv.org/pdf/2211
 [Source · Annals of Mathematics 200 (2024) · §10.6, Question 10.9, author PDF p. 48](https://arxiv.org/pdf/2211.15847v3#page=48)
 
 [Source · Annals of Mathematics · Source paper](https://doi.org/10.4007/annals.2024.200.1.5)
+
+## A shared-row proof of the Lorentzian ball theorem
+
+洛伦兹多项式球定理的共享行证明
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/lorentzian-ball-shared-row-transport) · [Record](../data/records/lorentzian-ball-shared-row-transport.json) · [PDF](https://github.com/zianyan233/lorentzian-ball-shared-row-transport/blob/a6df060e9a175b72476b393b5e21cf50d3edc11d/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/lorentzian-ball-shared-row-transport/tree/a6df060e9a175b72476b393b5e21cf50d3edc11d)
+
+Yuanhongde Wang
+
+[Brändén–Huh, Annals 192 (2020), p. 846, Conjecture 2.29](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=26). Alternative proof of the known ball theorem (Brändén, Theorem 3.4; also Dong–Shi, Theorem 1.1). For all n ≥ 1 and d ≥ 0 the full projective Lorentzian space is homeomorphic to the coefficient simplex, equivariantly under variable permutations. Directed transport and convex occupation costs give a strict flow by a shared-row kernel test. No arbitrary-cone or prescribed-support claim.
+
+[Brändén–Huh，Annals 192 (2020)，第 846 页猜想 2.29](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=26)。已知球定理的另一证明（Brändén 定理 3.4；另见 Dong–Shi 定理 1.1）。对每个 n≥1、d≥0，完整射影洛伦兹多项式空间与系数单纯形在变量置换作用下等变同胚。用定向迁移、占用数凸惩罚与共享行核检验建立严格演化。不推广到一般锥或指定支撑。
+
+**Reported checks** · Lean 4.36.0 and Mathlib, ten standard-axiom checks. Occupation.tensor_contact excludes a nonzero kernel under the slot evolution and block tests. Entry continuity and the common compact quotient are checked separately. Polynomial translation, flow construction, global argument and ball theorem are on paper.
+
+[Source · Petter Brändén and June Huh, Lorentzian polynomials, Annals of Mathematics 192 (2020), 821–891, Conjecture 2.29](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=26)
+
+[Source · Petter Brändén, Forum of Mathematics, Sigma 9 (2021), e73, Theorem 3.4](https://doi.org/10.1017/fms.2021.70)
+
+[Source · Yuxian Dong and Wenle Shi, Some polynomial spaces are Euclidean balls, Theorem 1.1 and §3.3](https://arxiv.org/pdf/2611.08265#page=14)
+
+[Source · Tracy Chin and Daniel Qin, Symmetric Lorentzian polynomials, §3.2](https://arxiv.org/pdf/2510.07819#page=10)
 
 ## A Strictly Better-Than-Two Approximation for Convex Triangulation Flip Distance
 
@@ -319,6 +341,30 @@ Yuanhongde Wang
 [Source · Hernández–Kousek–Radić · prior affirmative solution, Corollary C and proof in §3.2 (arXiv:2510.18788v1)](https://arxiv.org/abs/2510.18788)
 
 [Source · Li–Su · local cube operations, proofs of Propositions 2.22–2.23](https://arxiv.org/pdf/2610.39637#page=17)
+
+## Ordered rounding for the nearest-neighbor metric: another proof of Sheehy’s conjecture
+
+最近邻度量的有序舍入：Sheehy 猜想的另一证明
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-15111-ordered-nearest-neighbor-rounding) · [Record](../data/records/dagstuhl-15111-ordered-nearest-neighbor-rounding.json) · [PDF](https://github.com/zianyan233/dagstuhl-15111-ordered-nearest-neighbor-rounding/blob/f77cc227d73bfa677c52a27e4e73e473dc58661c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-15111-ordered-nearest-neighbor-rounding/tree/f77cc227d73bfa677c52a27e4e73e473dc58661c)
+
+Yuanhongde Wang
+
+Another proof of the known [Chu–Miller–Sheehy theorem](https://donsheehy.net/research/chu20exact.pdf#page=8) answering [Sheehy’s Problem 1](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume05/issue03/15111/DagRep.5.3.41/DagRep.5.3.41.pdf#page=19). For any finite Euclidean site set and any two of its sites, the nearest-site arclength infimum equals the shortest walk cost with squared edge lengths divided by four. A two-choice rounding inequality preserves the order of offered sites, without an orthogonal lift or Kirszbraun extension. The equality of infima extends to arbitrary subsets of real inner product spaces.
+
+[Sheehy 第 1 题](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume05/issue03/15111/DagRep.5.3.41/DagRep.5.3.41.pdf#page=19)的已知答案（[Chu–Miller–Sheehy 定理 3.1](https://donsheehy.net/research/chu20exact.pdf#page=8)）的另一证明。任意有限欧氏站点集内任意两站间，到最近站距离的弧长积分下确界等于平方边长四分之一的最短路费。用逐步跳过或追加站点的有序舍入替代正交提升与 Kirszbraun 延拓。下确界等式推广到实内积空间任意子集。
+
+**Reported checks** · Lean 4.36.0, one file, nine standard-axiom checks. Rounding.ordered proves the finite ordered inequality. Rounding.equality proves equality of infima for all site sets and site endpoints with interval-integral costs over concatenated 1-Lipschitz pieces. Arclength reparametrization, the infinite-length discussion and extraction of a simple path for a prescribed nearest-site selector are on paper.
+
+[Source · Don Sheehy · Dagstuhl Seminar 15111, §4, Problem 1, p. 59](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume05/issue03/15111/DagRep.5.3.41/DagRep.5.3.41.pdf#page=19)
+
+[Source · Computational Geometry · Dagstuhl Reports 5(3), 41–62 (2015)](https://doi.org/10.4230/DagRep.5.3.41)
+
+[Source · T. Chu, G. L. Miller and D. R. Sheehy · SODA 2020, pp. 411–425, Theorem 3.1](https://donsheehy.net/research/chu20exact.pdf#page=8)
+
+[Source · SODA proceedings](https://doi.org/10.1137/1.9781611975994.25)
+
+[Source · M. B. Cohen et al. · WADS 2015, §3](https://donsheehy.net/research/cohen15approximating.pdf#page=5)
 
 ## Quadratic Plücker inequalities for the Wronski map
 
