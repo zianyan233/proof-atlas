@@ -2,7 +2,7 @@
 
 # Logic, languages & computability · 逻辑、形式语言与可计算性
 
-28 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+29 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Doubly Exponential Cut-off for Random Population Control
 
@@ -209,6 +209,32 @@ Yuanhongde Wang
 Resolves both questions of Dagstuhl 25131 §4.5, using computable characteristic graphs of productive functions: IndProd and IndRed are strongly Weihrauch equivalent, and IndRed is strictly below its index-output version under ordinary Weihrauch reducibility.
 
 回答 Dagstuhl 25131 §4.5 两问。在以生产函数的可计算特征图为输出的定义下，IndProd 和 IndRed 强 Weihrauch 等价；而 IndRed 在普通 Weihrauch 度下严格弱于输出程序索引的版本。
+
+## Matching coloured brackets without looking up their partners
+
+不查找配对位置的多类括号动态维护
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-dyck-cutoff-profiles) · [Record](../data/records/tocl-dyck-cutoff-profiles.json) · [PDF](https://github.com/zianyan233/tocl-dyck-cutoff-profiles/blob/2725297dd05f676aafbe8ee7b715dcf8c5bf5600/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-dyck-cutoff-profiles/tree/2725297dd05f676aafbe8ee7b715dcf8c5bf5600)
+
+Yuanhongde Wang
+
+[Gelade–Marquardt–Schwentick, TOCL §7, second bullet, public manuscript p. 33](https://www.cs.utexas.edu/~tocl/a/TOCL-2010-0009.pdf#page=33). The proposed nonmembership fails: two bracket types are maintainable in DynPROP(Succ, Rel). The construction works for every fixed positive number of types, all positive domain sizes, and arbitrary overwrites and resets. Mutable arity at most eight; static relations, read-only successor, predecessor and minimum. No priority or work-efficiency claim.
+
+[Gelade、Marquardt、Schwentick，TOCL §7 第二问，公开稿第 33 页](https://www.cs.utexas.edu/~tocl/a/TOCL-2010-0009.pdf#page=33)。原问的非归属不成立：两类括号属于 DynPROP(Succ, Rel)。进一步对每个固定正类型数、任意正域大小和任意覆盖写及清空序列成立。可变辅助关系至多八元；允许静态关系，只读函数限后继、前驱和最小元。不主张首创或并行工作量优势。
+
+**Reported checks** · Lean 4.37.0, Std only, 26 axiom reports. The grammar test, arbitrary single-edit answer from semantic old summaries, split and translation, clipped disagreement identities and numerical boundary lemmas are checked. The synchronous table invariant, actual relation and term compilation and arity bound are paper proofs. Separate Python stack comparisons for 2,225 edits.
+
+[Source · Gelade, Marquardt and Schwentick · ACM TOCL 13(3), 19:1–19:36 (2012) · public manuscript §7, p. 33, second question](https://www.cs.utexas.edu/~tocl/a/TOCL-2010-0009.pdf#page=33)
+
+[Source · The dynamic complexity of formal languages · journal record](https://doi.org/10.1145/2287718.2287719)
+
+[Source · STACS 2009 · p. 492](https://doi.org/10.4230/LIPIcs.STACS.2009.1829)
+
+[Source · Schmidt et al. · extended FoSSaCS 2021 paper, §6.2](https://arxiv.org/pdf/2101.08735#page=16)
+
+[Source · Albert · CPM 2026, §7.1, Corollary 15](https://doi.org/10.4230/LIPIcs.CPM.2026.20)
+
+[Source · Nipkow and Roos · Dyck Language, Archive of Formal Proofs](https://www.isa-afp.org/entries/Dyck_Language.html)
 
 ## One variable separates three classes of monoids in trivial phase semantics
 

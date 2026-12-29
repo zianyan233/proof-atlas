@@ -1,0 +1,45 @@
+{
+  "id": "tocl-dyck-cutoff-profiles",
+  "topic": "logic",
+  "title": "Matching coloured brackets without looking up their partners",
+  "zh": "不查找配对位置的多类括号动态维护",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Gelade–Marquardt–Schwentick, TOCL §7, second bullet, public manuscript p. 33](https://www.cs.utexas.edu/~tocl/a/TOCL-2010-0009.pdf#page=33). The proposed nonmembership fails: two bracket types are maintainable in DynPROP(Succ, Rel). The construction works for every fixed positive number of types, all positive domain sizes, and arbitrary overwrites and resets. Mutable arity at most eight; static relations, read-only successor, predecessor and minimum. No priority or work-efficiency claim.",
+  "scope_zh": "[Gelade、Marquardt、Schwentick，TOCL §7 第二问，公开稿第 33 页](https://www.cs.utexas.edu/~tocl/a/TOCL-2010-0009.pdf#page=33)。原问的非归属不成立：两类括号属于 DynPROP(Succ, Rel)。进一步对每个固定正类型数、任意正域大小和任意覆盖写及清空序列成立。可变辅助关系至多八元；允许静态关系，只读函数限后继、前驱和最小元。不主张首创或并行工作量优势。",
+  "verification": "Lean 4.37.0, Std only, 26 axiom reports. The grammar test, arbitrary single-edit answer from semantic old summaries, split and translation, clipped disagreement identities and numerical boundary lemmas are checked. The synchronous table invariant, actual relation and term compilation and arity bound are paper proofs. Separate Python stack comparisons for 2,225 edits.",
+  "sources": [
+    {
+      "label": "Gelade, Marquardt and Schwentick · ACM TOCL 13(3), 19:1–19:36 (2012) · public manuscript §7, p. 33, second question",
+      "url": "https://www.cs.utexas.edu/~tocl/a/TOCL-2010-0009.pdf#page=33"
+    },
+    {
+      "label": "The dynamic complexity of formal languages · journal record",
+      "url": "https://doi.org/10.1145/2287718.2287719"
+    },
+    {
+      "label": "STACS 2009 · p. 492",
+      "url": "https://doi.org/10.4230/LIPIcs.STACS.2009.1829"
+    },
+    {
+      "label": "Schmidt et al. · extended FoSSaCS 2021 paper, §6.2",
+      "url": "https://arxiv.org/pdf/2101.08735#page=16"
+    },
+    {
+      "label": "Albert · CPM 2026, §7.1, Corollary 15",
+      "url": "https://doi.org/10.4230/LIPIcs.CPM.2026.20"
+    },
+    {
+      "label": "Nipkow and Roos · Dyck Language, Archive of Formal Proofs",
+      "url": "https://www.isa-afp.org/entries/Dyck_Language.html"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/tocl-dyck-cutoff-profiles",
+  "doi": [],
+  "claims": [],
+  "revision": "2725297dd05f676aafbe8ee7b715dcf8c5bf5600"
+}
