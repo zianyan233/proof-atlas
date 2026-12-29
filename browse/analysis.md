@@ -2,7 +2,7 @@
 
 # Analysis, dynamics & probability · 分析、动力系统与概率
 
-15 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+16 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A dihedral counterexample to simultaneous infinite product sets
 
@@ -67,6 +67,24 @@ Yuanhongde Wang
 **Reported checks** · Refutes the uniform constant bound when the latent prior may grow in support; proves a conditional-quantile first-order formula and positive subclasses. Lean checks 18 finite and scalar declarations, not the full asymptotic proof.
 
 [Source · NeurIPS 2020 · Kocaoglu et al., §3, Conjecture 1, p. 6](https://proceedings.neurips.cc/paper_files/paper/2020/file/cae7115f44837c806c9b23ed00a1a28a-Paper.pdf#page=6)
+
+## A single double zero determines the complete monotonicity threshold for $s^{-b}(1+s^2)^{-a}$
+
+由唯一双零点确定完全单调性的临界指数
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/acta-complete-monotonicity-double-zero) · [Record](../data/records/acta-complete-monotonicity-double-zero.json) · [PDF](https://github.com/zianyan233/acta-complete-monotonicity-double-zero/blob/6b54fc103abf711ecac3eec3cf1985d21ff91fa1/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/acta-complete-monotonicity-double-zero/tree/6b54fc103abf711ecac3eec3cf1985d21ff91fa1)
+
+Yuanhongde Wang
+
+[Scott–Sokal, Example 2.6](https://doi.org/10.1007/s11511-014-0121-6), parameter question. For 0<a<1 one pair of equations on (a,1) × (π,2π) has a unique solution (b,T); b is the exact threshold. The paper treats all real parameters and proves 0<B'(a)<2. The continuity question was already answered by Zastavnyi.
+
+[Scott–Sokal 例 2.6](https://doi.org/10.1007/s11511-014-0121-6) 的全参数分类。0<a<1 时以 (a,1) × (π,2π) 中唯一双零解确定阈值，并证明解析性与严格导数界。全体实参数在文中处理；连续性已有 Zastavnyi 的证明。
+
+**Reported checks** · Lean 4.36.0, one file, 13 standard-axiom reports. Window.compact_test checks the finite-window equivalence for the stated ODE mode. Backwards.reverse_positive checks positivity for the normalized reverse system under coefficient bounds. Identifying the systems, Laplace inversion, the spectral parameter result and derivatives are on paper. A rational Bernstein certificate brackets M(1/2).
+
+[Source · Acta Mathematica 213 (2014) · Scott–Sokal, §2 Example 2.6, p. 344](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf#page=22)
+
+[Source · Scott–Sokal · author version, Example 2.6](https://arxiv.org/pdf/1301.2449v3#page=22)
 
 ## A smooth potential is detectable in the directed landscape
 

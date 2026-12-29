@@ -4,6 +4,11 @@
 
 Same source URL ignoring page fragments. This is not a proof dependency. 同一来源不代表互相证明。
 
+[Source](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf)
+
+- [acta-complete-monotonicity-double-zero](../data/records/acta-complete-monotonicity-double-zero.json)
+- [scott-sokal-clique-duality](../data/records/scott-sokal-clique-duality.json)
+
 [Source](https://arxiv.org/html/2510.09128v2)
 
 - [graph-sandwich-csp-undecidable](../data/records/graph-sandwich-csp-undecidable.json)

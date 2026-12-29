@@ -1,0 +1,33 @@
+{
+  "id": "dagstuhl-24062-upward-fan",
+  "topic": "structure",
+  "title": "An acyclic fan that is not upward 1-planar",
+  "zh": "一个不存在向上 1-平面绘图的无环定向扇图",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Dagstuhl 24062, §4.6.2, Question 1](https://doi.org/10.4230/DagRep.14.2.71). A six-block acyclic fan forces upward local crossing number at least two, matching the known upper bound. The continuous sweep obstruction is formalized; the drawing-to-sweep reduction and graph construction are on paper.",
+  "scope_zh": "[Dagstuhl 24062，§4.6.2 第 1 问](https://doi.org/10.4230/DagRep.14.2.71)。构造向上局部交叉数恰为二的无环定向扇图，达到已知上界。连续扫线障碍已形式化；图构造和从绘图抽取扫线数据在纸面完成。",
+  "verification": "Lean 4.36.0 with the existing local Mathlib, one module and 15 standard-axiom checks. Fan.noSweep rules out continuous traces with per-edge partner tags and global wire mates for the specified pattern. The graph, its orientation, the geometric normalization and extraction, and the literature upper bound are not formalized. Cached Tectonic compiled five pages.",
+  "sources": [
+    {
+      "label": "Angelini et al., Dagstuhl Seminar 24062, Dagstuhl Reports 14(2), §4.6.2, Question 1, p. 93",
+      "url": "https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume14/issue02/24062/DagRep.14.2.71/DagRep.14.2.71.pdf#page=23"
+    },
+    {
+      "label": "Angelini et al., The Price of Upwardness, DMTCS 27(3) #5 (2025), Theorem 4 and concluding question 1",
+      "url": "https://doi.org/10.46298/dmtcs.15222"
+    },
+    {
+      "label": "Pupyrev, OOPS, JGAA 30(2) (2026), Problem 3, p. 193",
+      "url": "https://jgaa.info/index.php/jgaa/article/download/3114/3041#page=19"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/dagstuhl-24062-upward-fan",
+  "doi": [],
+  "claims": [],
+  "revision": "197c0f9ca5bb0a6672f8d08006203fa1bb543c6c"
+}

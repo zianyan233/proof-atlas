@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-19 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+20 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -103,6 +103,26 @@ Yuanhongde Wang
 Elliptic descent ruling out all associative 5×5 bimagic squares, commuting symmetric 6×6 cube pairings, pair factorizations, and 3×3 conic-fibre ratio bounds (all five general enigmas remain open).
 
 椭圆下降排除全部中心对称 5×5 双幻方、6×6 立方幻方对称配对、加乘幻方分解与 3×3 立方二次纤维比值界（五个原猜想仍开放）。
+
+## An acyclic fan that is not upward 1-planar
+
+一个不存在向上 1-平面绘图的无环定向扇图
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-24062-upward-fan) · [Record](../data/records/dagstuhl-24062-upward-fan.json) · [PDF](https://github.com/zianyan233/dagstuhl-24062-upward-fan/blob/197c0f9ca5bb0a6672f8d08006203fa1bb543c6c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-24062-upward-fan/tree/197c0f9ca5bb0a6672f8d08006203fa1bb543c6c)
+
+Yuanhongde Wang
+
+[Dagstuhl 24062, §4.6.2, Question 1](https://doi.org/10.4230/DagRep.14.2.71). A six-block acyclic fan forces upward local crossing number at least two, matching the known upper bound. The continuous sweep obstruction is formalized; the drawing-to-sweep reduction and graph construction are on paper.
+
+[Dagstuhl 24062，§4.6.2 第 1 问](https://doi.org/10.4230/DagRep.14.2.71)。构造向上局部交叉数恰为二的无环定向扇图，达到已知上界。连续扫线障碍已形式化；图构造和从绘图抽取扫线数据在纸面完成。
+
+**Reported checks** · Lean 4.36.0 with the existing local Mathlib, one module and 15 standard-axiom checks. Fan.noSweep rules out continuous traces with per-edge partner tags and global wire mates for the specified pattern. The graph, its orientation, the geometric normalization and extraction, and the literature upper bound are not formalized. Cached Tectonic compiled five pages.
+
+[Source · Angelini et al., Dagstuhl Seminar 24062, Dagstuhl Reports 14(2), §4.6.2, Question 1, p. 93](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume14/issue02/24062/DagRep.14.2.71/DagRep.14.2.71.pdf#page=23)
+
+[Source · Angelini et al., The Price of Upwardness, DMTCS 27(3) #5 (2025), Theorem 4 and concluding question 1](https://doi.org/10.46298/dmtcs.15222)
+
+[Source · Pupyrev, OOPS, JGAA 30(2) (2026), Problem 3, p. 193](https://jgaa.info/index.php/jgaa/article/download/3114/3041#page=19)
 
 ## Binary Continued Fraction, 2-Mahler Structure, and Lean 4 Verification for Shallit's Morphic Hankel Determinants
 

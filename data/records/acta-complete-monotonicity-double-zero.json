@@ -1,0 +1,29 @@
+{
+  "id": "acta-complete-monotonicity-double-zero",
+  "topic": "analysis",
+  "title": "A single double zero determines the complete monotonicity threshold for $s^{-b}(1+s^2)^{-a}$",
+  "zh": "由唯一双零点确定完全单调性的临界指数",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Scott–Sokal, Example 2.6](https://doi.org/10.1007/s11511-014-0121-6), parameter question. For 0<a<1 one pair of equations on (a,1) × (π,2π) has a unique solution (b,T); b is the exact threshold. The paper treats all real parameters and proves 0<B'(a)<2. The continuity question was already answered by Zastavnyi.",
+  "scope_zh": "[Scott–Sokal 例 2.6](https://doi.org/10.1007/s11511-014-0121-6) 的全参数分类。0<a<1 时以 (a,1) × (π,2π) 中唯一双零解确定阈值，并证明解析性与严格导数界。全体实参数在文中处理；连续性已有 Zastavnyi 的证明。",
+  "verification": "Lean 4.36.0, one file, 13 standard-axiom reports. Window.compact_test checks the finite-window equivalence for the stated ODE mode. Backwards.reverse_positive checks positivity for the normalized reverse system under coefficient bounds. Identifying the systems, Laplace inversion, the spectral parameter result and derivatives are on paper. A rational Bernstein certificate brackets M(1/2).",
+  "sources": [
+    {
+      "label": "Acta Mathematica 213 (2014) · Scott–Sokal, §2 Example 2.6, p. 344",
+      "url": "https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf#page=22"
+    },
+    {
+      "label": "Scott–Sokal · author version, Example 2.6",
+      "url": "https://arxiv.org/pdf/1301.2449v3#page=22"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/acta-complete-monotonicity-double-zero",
+  "doi": [],
+  "claims": [],
+  "revision": "6b54fc103abf711ecac3eec3cf1985d21ff91fa1"
+}
