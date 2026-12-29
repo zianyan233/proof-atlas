@@ -2,7 +2,33 @@
 
 # Games, mechanisms & markets · 博弈、机制设计与市场
 
-23 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+24 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+
+## A midpoint test for random stable lattices without aggregate demand
+
+无总需求律时随机稳定匹配格的中点检验
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/geb-random-stable-midpoints) · [Record](../data/records/geb-random-stable-midpoints.json) · [PDF](https://github.com/zianyan233/geb-random-stable-midpoints/blob/f5c42a86212453fe919126f7cdf6168e39df6b97/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/geb-random-stable-midpoints/tree/f5c42a86212453fe919126f7cdf6168e39df6b97)
+
+Yuanhongde Wang
+
+Negative answer to the substitutes-only extension in [Juárez, Neme and Oviedo, GEB 132 (2022), author version §6, p. 18](https://arxiv.org/pdf/2002.08156#page=18). With four firms and unit-demand workers, stochastic dominance on ex post stable matrices need not have joins, even for a Boolean deterministic lattice. For finite strict subset preferences with substitutes, the ordered-representation construction works exactly when every stable pair conserves edge counts under join and meet. Not a characterization of arbitrary orders or a priority claim.
+
+否定回答 [Juárez、Neme、Oviedo，GEB 132 (2022)，作者版 §6 第18页](https://arxiv.org/pdf/2002.08156#page=18) 中只保留可替代性的推广问题。四家企业、单位需求工人且确定性稳定格为布尔格时，事后稳定边际矩阵按工人一阶随机占优仍可缺上确界。有限市场、严格子集偏好及双侧可替代性下，原文有序表示构造成立当且仅当每对稳定匹配替换为上下确界时各边出现次数守恒。不刻画任意另定偏序，不主张首解。
+
+**Reported checks** · Lean 4.36.0, pinned Mathlib, 11 standard-axiom checks. Acceptable-edge rules, substitutes, stable cube, worker comparisons, law identification, no join over all real laws and midpoint obstruction. Strict preference implementation, translation to the economic model and the general midpoint characterization are proved on paper.
+
+[Source · Juárez, Neme and Oviedo · Games and Economic Behavior 132 (2022), 255–273](https://doi.org/10.1016/j.geb.2021.12.005)
+
+[Source · Author version §6, p. 18 · extension beyond LAD](https://arxiv.org/pdf/2002.08156#page=18)
+
+[Source · Definition 2, p. 11 · side comparisons](https://arxiv.org/pdf/2002.08156#page=11)
+
+[Source · Faenza and Zhang · Mathematical Programming 197 (2023), 721–760](https://doi.org/10.1007/s10107-022-01838-z)
+
+[Source · En and Faenza · deterministic lattice realization](https://arxiv.org/pdf/2504.17916)
+
+[Source · Karzanov · cardinal monotonicity and rotations](https://arxiv.org/pdf/2408.17067)
 
 ## A private price in a first-price auction: correlation beyond mixtures of Bayes–Nash outcomes
 
