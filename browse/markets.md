@@ -68,7 +68,7 @@ Negative answer to the substitutes-only extension in [Juárez, Neme and Oviedo, 
 
 禀赋指派估值分离定理的价格分层证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/aer-endowed-assignment-price-levels) · [Record](../data/records/aer-endowed-assignment-price-levels.json) · [PDF](https://github.com/zianyan233/aer-endowed-assignment-price-levels/blob/64d05d5881a72dc2316acd2a8115491d9c82f289/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/aer-endowed-assignment-price-levels/tree/64d05d5881a72dc2316acd2a8115491d9c82f289)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/aer-endowed-assignment-price-levels) · [Record](../data/records/aer-endowed-assignment-price-levels.json) · [PDF](https://github.com/zianyan233/aer-endowed-assignment-price-levels/blob/64d05d5881a72dc2316acd2a8115491d9c82f289/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/aer-endowed-assignment-price-levels/tree/64d05d5881a72dc2316acd2a8115491d9c82f289) · [10.5281/zenodo.25751432](https://doi.org/10.5281/zenodo.25751432)
 
 Yuanhongde Wang
 

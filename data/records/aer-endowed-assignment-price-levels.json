@@ -35,7 +35,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/aer-endowed-assignment-price-levels",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25751432"
+  ],
   "claims": [],
   "revision": "64d05d5881a72dc2316acd2a8115491d9c82f289"
 }
