@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-55 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+56 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -439,6 +439,36 @@ Yuanhongde Wang
 [Source · Blikstad, Svensson, Vintan and Wajc · Theorems B.1 and B.11](https://arxiv.org/pdf/2402.18339#page=32)
 
 [Source · Günther, Maurer, Megow and Wiese · Definition 1.1, competitive-ratio approximation scheme](https://arxiv.org/pdf/1204.0897#page=2)
+
+## Counting along a unique heavy path in graded computation tree logic
+
+分级计算树逻辑中沿唯一重路径的计数
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-gctl-heavy-spine) · [Record](../data/records/tocl-gctl-heavy-spine.json) · [PDF](https://github.com/zianyan233/tocl-gctl-heavy-spine/blob/4084816d01239783527184648d3bda84794bdb6f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-gctl-heavy-spine/tree/4084816d01239783527184648d3bda84794bdb6f)
+
+Yuanhongde Wang
+
+[Bianco, Mogavero and Murano, TOCL 13(3), article 25 (2012), §5.2, p. 25:32](https://www.fabiomogavero.com/publications/jarticles/2012/bmm%28tocl12%29.pdf#page=32). Negative answer to the unnumbered double-exponential tightness conjecture following Lemma 5.1. Every finite-grade binary GCTL formula of size n under prefix equivalence has a pointwise equivalent scalar graded μ-calculus formula of unshared tree size 2^{O(n²)}, on all source structures with the same relation. Dead ends and infinite paths are included; an end marker also gives the total-target variant. Theorem 5.4 itself states equisatisfiability. The construction follows the sole heavy successor and counts the light contributions by level. No optimal exponent or priority claim. Not the GCTL* versus Counting-CTL* comparison in §9 (tocl-graded-path-threshold-spectrum).
+
+[Bianco、Mogavero、Murano，TOCL 13(3)，第 25 篇（2012），§5.2，第 25:32 页](https://www.fabiomogavero.com/publications/jarticles/2012/bmm%28tocl12%29.pdf#page=32)。否定引理 5.1 证明后无编号的双指数紧性猜想。前缀等价下，每个二进制大小 n、等级均有限的 GCTL 公式，在全部源结构上都有逐点等价的标量分级 μ 演算公式，无共享树大小至多 2^{O(n²)}。覆盖死端与无限路径；另给有终点标记的全关系目标版本。原定理 5.4 本身陈述的是等可满足性。构造沿唯一重后继前进，分层统计轻后继贡献。不声称指数最优或首创。区别于 §9 的 GCTL* 对 Counting-CTL*（tocl-graded-path-threshold-spectrum）。
+
+**Reported checks** · Lean 4.37.0, Std only. sh verify.sh checks the abstract profile threshold, layer sums, scalar reachability, finite and nonterminating spines, and numerical size envelopes. 17 axiom queries; only standard axioms. Python regression: 1,002,384 world/grade comparisons. Source-to-profile semantics, unbounded branching interface, Boolean construction, syntax costs and full translation theorem are on paper. Cached Tectonic build passed.
+
+[Source · Bianco–Mogavero–Murano · TOCL, §5.2, conjecture on p. 25:32](https://www.fabiomogavero.com/publications/jarticles/2012/bmm%28tocl12%29.pdf#page=32)
+
+[Source · Journal DOI · Graded Computation Tree Logic](https://doi.org/10.1145/2287718.2287725)
+
+[Source · Journal manuscript, §5.2, p. 34](https://www.cs.utexas.edu/~tocl/a/tocl-2010-0006-mogavero.pdf#page=34)
+
+[Source · Bianco–Mogavero–Murano · LICS 2009](https://people.na.infn.it/~murano/pubblicazioni/LICS-bmm09.pdf)
+
+[Source · Bianco–Mogavero–Murano · CSL 2010, Theorem 2](https://people.na.infn.it/~murano/pubblicazioni/bmm10.pdf#page=8)
+
+[Source · Bárcenas–Lavalle · Global Numerical Constraints on Trees, Theorem 5.7](https://lmcs.episciences.org/985/pdf#page=15)
+
+[Source · Aminof–Murano–Rubin · preprint, Proposition 8](https://arxiv.org/pdf/1410.7551#page=7)
+
+[Source · Aminof–Murano–Rubin · Information and Computation 262, 1–21 (2018)](https://www.sciencedirect.com/science/article/pii/S0890540118300737)
 
 ## Counting complete mappings between perturbed random subsets of a group
 

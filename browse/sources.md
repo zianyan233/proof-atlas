@@ -174,6 +174,16 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [tocl-eill-rank-two](../data/records/tocl-eill-rank-two.json)
 - [tocl-trivial-ill-one-variable](../data/records/tocl-trivial-ill-one-variable.json)
 
+[Source](https://www.cs.utexas.edu/~tocl/a/tocl-2010-0006-mogavero.pdf)
+
+- [tocl-gctl-heavy-spine](../data/records/tocl-gctl-heavy-spine.json)
+- [tocl-graded-path-threshold-spectrum](../data/records/tocl-graded-path-threshold-spectrum.json)
+
+[Source](https://www.fabiomogavero.com/publications/jarticles/2012/bmm%28tocl12%29.pdf)
+
+- [tocl-gctl-heavy-spine](../data/records/tocl-gctl-heavy-spine.json)
+- [tocl-graded-path-threshold-spectrum](../data/records/tocl-graded-path-threshold-spectrum.json)
+
 [Source](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf)
 
 - [tocl-near-far-binary-thresholds](../data/records/tocl-near-far-binary-thresholds.json)

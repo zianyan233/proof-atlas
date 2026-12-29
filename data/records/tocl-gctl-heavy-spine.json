@@ -1,0 +1,53 @@
+{
+  "id": "tocl-gctl-heavy-spine",
+  "topic": "structure",
+  "title": "Counting along a unique heavy path in graded computation tree logic",
+  "zh": "分级计算树逻辑中沿唯一重路径的计数",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Bianco, Mogavero and Murano, TOCL 13(3), article 25 (2012), §5.2, p. 25:32](https://www.fabiomogavero.com/publications/jarticles/2012/bmm%28tocl12%29.pdf#page=32). Negative answer to the unnumbered double-exponential tightness conjecture following Lemma 5.1. Every finite-grade binary GCTL formula of size n under prefix equivalence has a pointwise equivalent scalar graded μ-calculus formula of unshared tree size 2^{O(n²)}, on all source structures with the same relation. Dead ends and infinite paths are included; an end marker also gives the total-target variant. Theorem 5.4 itself states equisatisfiability. The construction follows the sole heavy successor and counts the light contributions by level. No optimal exponent or priority claim. Not the GCTL* versus Counting-CTL* comparison in §9 (tocl-graded-path-threshold-spectrum).",
+  "scope_zh": "[Bianco、Mogavero、Murano，TOCL 13(3)，第 25 篇（2012），§5.2，第 25:32 页](https://www.fabiomogavero.com/publications/jarticles/2012/bmm%28tocl12%29.pdf#page=32)。否定引理 5.1 证明后无编号的双指数紧性猜想。前缀等价下，每个二进制大小 n、等级均有限的 GCTL 公式，在全部源结构上都有逐点等价的标量分级 μ 演算公式，无共享树大小至多 2^{O(n²)}。覆盖死端与无限路径；另给有终点标记的全关系目标版本。原定理 5.4 本身陈述的是等可满足性。构造沿唯一重后继前进，分层统计轻后继贡献。不声称指数最优或首创。区别于 §9 的 GCTL* 对 Counting-CTL*（tocl-graded-path-threshold-spectrum）。",
+  "verification": "Lean 4.37.0, Std only. sh verify.sh checks the abstract profile threshold, layer sums, scalar reachability, finite and nonterminating spines, and numerical size envelopes. 17 axiom queries; only standard axioms. Python regression: 1,002,384 world/grade comparisons. Source-to-profile semantics, unbounded branching interface, Boolean construction, syntax costs and full translation theorem are on paper. Cached Tectonic build passed.",
+  "sources": [
+    {
+      "label": "Bianco–Mogavero–Murano · TOCL, §5.2, conjecture on p. 25:32",
+      "url": "https://www.fabiomogavero.com/publications/jarticles/2012/bmm%28tocl12%29.pdf#page=32"
+    },
+    {
+      "label": "Journal DOI · Graded Computation Tree Logic",
+      "url": "https://doi.org/10.1145/2287718.2287725"
+    },
+    {
+      "label": "Journal manuscript, §5.2, p. 34",
+      "url": "https://www.cs.utexas.edu/~tocl/a/tocl-2010-0006-mogavero.pdf#page=34"
+    },
+    {
+      "label": "Bianco–Mogavero–Murano · LICS 2009",
+      "url": "https://people.na.infn.it/~murano/pubblicazioni/LICS-bmm09.pdf"
+    },
+    {
+      "label": "Bianco–Mogavero–Murano · CSL 2010, Theorem 2",
+      "url": "https://people.na.infn.it/~murano/pubblicazioni/bmm10.pdf#page=8"
+    },
+    {
+      "label": "Bárcenas–Lavalle · Global Numerical Constraints on Trees, Theorem 5.7",
+      "url": "https://lmcs.episciences.org/985/pdf#page=15"
+    },
+    {
+      "label": "Aminof–Murano–Rubin · preprint, Proposition 8",
+      "url": "https://arxiv.org/pdf/1410.7551#page=7"
+    },
+    {
+      "label": "Aminof–Murano–Rubin · Information and Computation 262, 1–21 (2018)",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0890540118300737"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/tocl-gctl-heavy-spine",
+  "doi": [],
+  "claims": [],
+  "revision": "4084816d01239783527184648d3bda84794bdb6f"
+}
