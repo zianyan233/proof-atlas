@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-38 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+39 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -463,6 +463,40 @@ Another proof of the known Kahn–Zhao answer to [Sah–Sawhney–Stoner–Zhao,
 [Source · Fixed-size comparison · separate public formalization](https://github.com/cosecantai/kahns-conjecture)
 
 [Source · Bach · Lovász extension, Chapter 3](https://arxiv.org/abs/1111.6453)
+
+## How block width controls regular expression intersection
+
+块宽如何决定正则表达式求交的代价
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-block-width-regex-intersection) · [Record](../data/records/tocl-block-width-regex-intersection.json) · [PDF](https://github.com/zianyan233/tocl-block-width-regex-intersection/blob/fbfdb5945cbb108604c8a2360c22d7ccd7d62ceb/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-block-width-regex-intersection/tree/fbfdb5945cbb108604c8a2360c22d7ccd7d62ceb)
+
+Yuanhongde Wang
+
+[Gelade and Neven, TOCL 13(1), §6, public manuscript p. 19](https://www.cs.utexas.edu/~tocl/a/401neven.pdf#page=19). Alternative proof of polynomial compilability, not a claim of first resolution. Over a fixed finite alphabet, products of bounded-width explicit dictionaries (one word length per table) allow deterministic polynomial-time complement and arbitrary finite intersection into ordinary unshared regular expressions. Row boundaries may differ; delimited record files are included. Instead of converting a layered automaton we condition on a strip of at most w−⌈w/r⌉ letters for r positive-length rows of width at most w. Additional results: over at least two letters, polynomial output even for all pairs of rows under an arbitrary width allowance W(n) holds iff W is bounded. Uniform rectangular interval fibers give exact minima and unambiguous normalized optima. No classification of all tractable inputs or sharp degree for every fixed width.
+
+[Gelade 与 Neven，TOCL 13(1) §6，公开稿第 19 页末句](https://www.cs.utexas.edu/~tocl/a/401neven.pdf#page=19)。已知多项式可编译性的另一证明，不主张首解。固定有限字母表，输入为常数宽显式词表块的串联，每块内等长，不同行的块界可错开。取补及任意有限行求交都能在确定性多项式时间输出无共享普通正则表达式；也允许分隔记录文件。区别于分层自动机转换，r 行宽至多 w 的正长度行只需对至多 w−⌈w/r⌉ 个中间字母作条件分解。自加结论：至少两字母时，任意宽度上限 W(n) 下连两行交总有多项式大小输出也当且仅当 W 有界。一致矩形区间纤维给出精确最优代价及归一化最优式无歧义性。非全部可解类分类，不断言每一宽度的最优次数。
+
+**Reported checks** · Preinstall Lean 4.37.0 (Std) and Python 3. From a trusted root run LEAN_PATH=. sh verify.sh; keep LEAN_PATH nonempty to avoid Lake resolution in a portable wrapper. Tested with -j1, 24 axiom reports, Python 3.15.2. Full row semantics for the history compiler, height and node bounds, local strip assembly and spacing inequalities, and conditional leaf accounting are checked. The refined strip recursion, time analysis, files, normalization, fiber and rigidity theorems, and lower-bound families are paper proofs. Independent finite regression only. Build separately with tectonic --only-cached --untrusted paper/main.tex (tested 0.17.0).
+
+[Source · W. Gelade and F. Neven · TOCL 13(1), 4:1–4:19 (2012), §6](https://doi.org/10.1145/2071368.2071372)
+
+[Source · Public journal manuscript · p. 19, last sentence of §6](https://www.cs.utexas.edu/~tocl/a/401neven.pdf#page=19)
+
+[Source · Gelade and Neven · STACS 2008, 325–336, §6](https://doi.org/10.4230/LIPIcs.STACS.2008.1354)
+
+[Source · Cseresnyes and Seiwert · Prop. 3.2, Thm. 5.4 and §5.3](https://arxiv.org/pdf/2012.15617)
+
+[Source · Molina Lovett and Shallit · ICALP 2019, Lemma 2](https://doi.org/10.4230/LIPIcs.ICALP.2019.121)
+
+[Source · Gruber and Johannsen · FoSSaCS 2008, 273–286](https://www.ifi.lmu.de/institut/personen/jjohannsen/jj_papers/regex.pdf)
+
+[Source · Gruber and Holzer · MFCS 2021, Article 52](https://doi.org/10.4230/LIPIcs.MFCS.2021.52)
+
+[Source · Mousavi · Lower Bounds on Regular Expression Size](https://arxiv.org/abs/1712.00811)
+
+[Source · Snir · ICALP 1980, 621–631](https://doi.org/10.1007/3-540-10003-2_103)
+
+[Source · Dörfler and Rogovskyy · §7, monotone formula framework](https://arxiv.org/pdf/2611.06608)
 
 ## Left and right turns in path compression: a top-down proof of the inverse-Ackermann bound
 
