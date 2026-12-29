@@ -2,7 +2,7 @@
 
 # Learning theory & statistics · 学习理论与统计
 
-30 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+31 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A direct comparison for instance-optimal identity testing
 
@@ -15,6 +15,28 @@ Yuanhongde Wang
 Direct two-way analytic comparison between Valiant–Valiant quasinorm and Blais–Canonne–Gur inverse $K$-functional (COLT 2024 Open Question 2), with Lean 4 + Mathlib proof and exact checks.
 
 Valiant–Valiant 拟范数与 Blais–Canonne–Gur 逆 $K$-泛函的双向直接解析比较（COLT 2024 开放问题 2），附 Lean 4 + Mathlib 证明与精确检验。
+
+## A finite-cut characterization of Pareto-optimal asymptotic menus
+
+帕累托最优渐近菜单的有限切割刻画
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-asymptotic-menu-cuts) · [Record](../data/records/ec-asymptotic-menu-cuts.json) · [PDF](https://github.com/zianyan233/ec-asymptotic-menu-cuts/blob/45f8861b495dac8d2ed1d9456e49e47b05fa6fc8/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-asymptotic-menu-cuts/tree/45f8861b495dac8d2ed1d9456e49e47b05fa6fc8)
+
+Yuanhongde Wang
+
+[Arunachaleswaran, Collina and Schneider, EC 2024, full version §4.3, p. 16, unnumbered question after Theorem 4.9](https://arxiv.org/pdf/2402.09549v1#page=16). Characterizes all Pareto-optimal asymptotic menus by a finite obstruction for each proposed payoff increase, including high regret and nonpolytopes. The optimizer observes and plays mixtures; ties favor the learner. Uses Definition 2.1's payoff direction and separately treats the reversed print. Not a uniform finite decision bound or a priority claim.
+
+[Arunachaleswaran、Collina、Schneider，EC 2024，作者版 §4.3 第 16 页定理 4.9 后无编号问题](https://arxiv.org/pdf/2402.09549v1#page=16)。以每项收益提高的有限反证刻画所有帕累托最优渐近菜单，包括高遗憾与非多面体。双方同时选混合并事后互见，平手偏向学习者。采用定义 2.1 的收益方向，另处理反向印式。不是统一有限判定界，不主张首次。
+
+**Reported checks** · Lean 4.36.0 and pinned Mathlib: 13 standard-axiom checks. Bounded matrices, product fibers, optimistic values, arbitrary finite cut histories, their intersection and the Pareto equivalence under the response condition; sorted winner preservation separately. Dynamics, the one-row case, sorted-list reduction, rational tests, reversed convention, local polytope theorem and examples are on paper.
+
+[Source · ACM EC 2024, 490–510 · Pareto-Optimal Algorithms for Learning in Games](https://doi.org/10.1145/3670865.3673517)
+
+[Source · Full version §4.3, p. 16, after Theorem 4.9](https://arxiv.org/pdf/2402.09549v1#page=16)
+
+[Source · EC 2025 · Learning to Play Against Unknown Opponents, Algorithm 2](https://arxiv.org/pdf/2412.18297v2#page=19)
+
+[Source · SIGecom Exchanges 23(2), §3.1 · comparison convention](https://www.sigecom.org/exchanges/volume_23/2/issue.pdf#page=74)
 
 ## A local regularizer for the triangle class
 

@@ -35,6 +35,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [supported-permutation-bijection](../data/records/supported-permutation-bijection.json)
 - [wronski-plucker-inequalities](../data/records/wronski-plucker-inequalities.json)
 
+[Source](https://arxiv.org/pdf/2402.09549v1)
+
+- [ec-asymptotic-menu-cuts](../data/records/ec-asymptotic-menu-cuts.json)
+- [ec-parabolic-no-regret-menu](../data/records/ec-parabolic-no-regret-menu.json)
+
 [Source](https://arxiv.org/pdf/2408.07616v2)
 
 - [iid-prophet-quantile-gap-two-windows](../data/records/iid-prophet-quantile-gap-two-windows.json)
@@ -77,6 +82,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [tocl-eill-rank-two](../data/records/tocl-eill-rank-two.json)
 - [tocl-trivial-ill-one-variable](../data/records/tocl-trivial-ill-one-variable.json)
 
+[Source](https://doi.org/10.1145/3670865.3673517)
+
+- [ec-asymptotic-menu-cuts](../data/records/ec-asymptotic-menu-cuts.json)
+- [ec-parabolic-no-regret-menu](../data/records/ec-parabolic-no-regret-menu.json)
+
 [Source](https://doi.org/10.1145/635499.635504)
 
 - [tocl-near-far-binary-thresholds](../data/records/tocl-near-far-binary-thresholds.json)
@@ -102,3 +112,8 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 
 - [tocl-near-far-binary-thresholds](../data/records/tocl-near-far-binary-thresholds.json)
 - [tocl-two-directions-one-witness](../data/records/tocl-two-directions-one-witness.json)
+
+[Source](https://www.sigecom.org/exchanges/volume_23/2/issue.pdf)
+
+- [ec-asymptotic-menu-cuts](../data/records/ec-asymptotic-menu-cuts.json)
+- [ec-parabolic-no-regret-menu](../data/records/ec-parabolic-no-regret-menu.json)
