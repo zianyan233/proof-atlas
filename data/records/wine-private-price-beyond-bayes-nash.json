@@ -1,0 +1,41 @@
+{
+  "id": "wine-private-price-beyond-bayes-nash",
+  "topic": "markets",
+  "title": "A private price in a first-price auction: correlation beyond mixtures of Bayes–Nash outcomes",
+  "zh": "首价拍卖中的私有价格：超出贝叶斯纳什混合的相关结果",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Feldman, Lucier and Nisan, WINE 2016, author version p. 3](https://www.cs.tau.ac.il/~mfeldman/papers/FLNa16.pdf#page=3). Yes: with three asymmetric independent private values, a type-independent draw of private bidding strategies gives a winner/payment law outside even the weak closure of mixtures of mixed Bayes–Nash outcomes. A second example avoids ties for every tie rule. Losing overbids are allowed. This is an existence result, not universal strictness or a priority claim.",
+  "scope_zh": "[Feldman、Lucier、Nisan，WINE 2016，作者版第 3 页](https://www.cs.tau.ac.il/~mfeldman/papers/FLNa16.pdf#page=3)。肯定回答存在性问题：三名非对称独立私人价值竞买人中，独立于类型私下推荐完整报价函数，可使赢家与成交价的联合律超出混合贝叶斯纳什均衡结果之任意混合的弱闭包。另有任意并列规则下无并列的构造。允许落败者超值出价，不主张每一非对称先验都严格扩大或首次证明。",
+  "verification": "Lean 4.36.0 and pinned Mathlib, sh verify.sh, ten standard-axiom checks. Binary obedience and score, low-state loss comparison, the cap and mixture separator conditional on Tests, the approximate test inequality, and two continuous-example algebraic bounds. The reduction from independent bidding, observable identification, continuous laws, general ties, weak limits and the price slice are paper proofs.",
+  "sources": [
+    {
+      "label": "Feldman, Lucier and Nisan · WINE 2016, 131–144 · author version, pp. 2–3, unnumbered question and note 7",
+      "url": "https://www.cs.tau.ac.il/~mfeldman/papers/FLNa16.pdf#page=3"
+    },
+    {
+      "label": "WINE proceedings · LNCS 10123",
+      "url": "https://doi.org/10.1007/978-3-662-54110-4_10"
+    },
+    {
+      "label": "Āzacis and Vida · symmetric two-valued devices, Corollary 1",
+      "url": "https://doi.org/10.1007/s00199-013-0778-7"
+    },
+    {
+      "label": "Fu and Lin · strategic-form recommendations, Definition 2.2",
+      "url": "https://arxiv.org/pdf/2507.02801#page=6"
+    },
+    {
+      "label": "Ahunbay and Bichler · SODA 2025, symmetric Bayesian coarse correlation",
+      "url": "https://doi.org/10.1137/1.9781611978322.82"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/wine-private-price-beyond-bayes-nash",
+  "doi": [],
+  "claims": [],
+  "revision": "4769e5e9e1d1267798216de5eac9acab6aa344a4"
+}

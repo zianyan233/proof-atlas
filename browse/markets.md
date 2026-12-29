@@ -2,7 +2,31 @@
 
 # Games, mechanisms & markets · 博弈、机制设计与市场
 
-18 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+19 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+
+## A private price in a first-price auction: correlation beyond mixtures of Bayes–Nash outcomes
+
+首价拍卖中的私有价格：超出贝叶斯纳什混合的相关结果
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/wine-private-price-beyond-bayes-nash) · [Record](../data/records/wine-private-price-beyond-bayes-nash.json) · [PDF](https://github.com/zianyan233/wine-private-price-beyond-bayes-nash/blob/4769e5e9e1d1267798216de5eac9acab6aa344a4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/wine-private-price-beyond-bayes-nash/tree/4769e5e9e1d1267798216de5eac9acab6aa344a4)
+
+Yuanhongde Wang
+
+[Feldman, Lucier and Nisan, WINE 2016, author version p. 3](https://www.cs.tau.ac.il/~mfeldman/papers/FLNa16.pdf#page=3). Yes: with three asymmetric independent private values, a type-independent draw of private bidding strategies gives a winner/payment law outside even the weak closure of mixtures of mixed Bayes–Nash outcomes. A second example avoids ties for every tie rule. Losing overbids are allowed. This is an existence result, not universal strictness or a priority claim.
+
+[Feldman、Lucier、Nisan，WINE 2016，作者版第 3 页](https://www.cs.tau.ac.il/~mfeldman/papers/FLNa16.pdf#page=3)。肯定回答存在性问题：三名非对称独立私人价值竞买人中，独立于类型私下推荐完整报价函数，可使赢家与成交价的联合律超出混合贝叶斯纳什均衡结果之任意混合的弱闭包。另有任意并列规则下无并列的构造。允许落败者超值出价，不主张每一非对称先验都严格扩大或首次证明。
+
+**Reported checks** · Lean 4.36.0 and pinned Mathlib, sh verify.sh, ten standard-axiom checks. Binary obedience and score, low-state loss comparison, the cap and mixture separator conditional on Tests, the approximate test inequality, and two continuous-example algebraic bounds. The reduction from independent bidding, observable identification, continuous laws, general ties, weak limits and the price slice are paper proofs.
+
+[Source · Feldman, Lucier and Nisan · WINE 2016, 131–144 · author version, pp. 2–3, unnumbered question and note 7](https://www.cs.tau.ac.il/~mfeldman/papers/FLNa16.pdf#page=3)
+
+[Source · WINE proceedings · LNCS 10123](https://doi.org/10.1007/978-3-662-54110-4_10)
+
+[Source · Āzacis and Vida · symmetric two-valued devices, Corollary 1](https://doi.org/10.1007/s00199-013-0778-7)
+
+[Source · Fu and Lin · strategic-form recommendations, Definition 2.2](https://arxiv.org/pdf/2507.02801#page=6)
+
+[Source · Ahunbay and Bichler · SODA 2025, symmetric Bayesian coarse correlation](https://doi.org/10.1137/1.9781611978322.82)
 
 ## A Query Lower Bound for Computing One Vector of Approximate XOS Median Prices (FOCS 2024 §§II, IV.E)
 
