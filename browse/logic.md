@@ -2,7 +2,7 @@
 
 # Logic, languages & computability · 逻辑、形式语言与可计算性
 
-25 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+26 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Doubly Exponential Cut-off for Random Population Control
 
@@ -327,6 +327,28 @@ Yuanhongde Wang
 [Source · ACM TOCL 14(1), 6:1–6:41 (2013) · Larchey-Wendling and Galmiche](https://doi.org/10.1145/2422085.2422091)
 
 [Source · Public TOCL manuscript · §5.4, p. 1:21, unnumbered remark after Theorem 5.8](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=21)
+
+## Two layers suffice for near and far modalities with binary rational thresholds
+
+二进制有理阈值下近远模态的双层模型与判定
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-near-far-binary-thresholds) · [Record](../data/records/tocl-near-far-binary-thresholds.json) · [PDF](https://github.com/zianyan233/tocl-near-far-binary-thresholds/blob/898016f80d7363108aee67e68b93f3d34264ee9b/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-near-far-binary-thresholds/tree/898016f80d7363108aee67e68b93f3d34264ee9b)
+
+Yuanhongde Wang
+
+[Kutz et al., Section 6, Question (3)](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32). Satisfiability for MS# with binary nonnegative rational thresholds is ExpTime-complete over metric and directed triangular spaces. This includes nominals and strict and exact named comparisons. The NExpTime upper bounds without triangles already follow from their Theorem 5.1.
+
+[Kutz 等，§6 第 (3) 问](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32)。二进制非负有理阈值 MS# 在度量及有向三角距离空间上的可满足性为 ExpTime 完全，包含单点、具名严格比较及等式。无三角约束的两类已有原文定理 5.1 的 NExpTime 上界。
+
+**Reported checks** · Lean 4.37.0, Std only, sh verify.sh. 29 axiom reports. Layers.Grid.compression constructs a truth-preserving bounded integer model, retaining symmetry when present. Width and injectivity certify the record encoding. The full grid reduction, algorithm, time and size estimates, and hardness proof are on paper.
+
+[Source · Kutz, Wolter, Sturm, Suzuki and Zakharyaschev · ACM TOCL 4(2), 260–294 (2003), Section 6, Question (3), author version p. 32](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32)
+
+[Source · Logics of metric spaces · journal DOI](https://doi.org/10.1145/635499.635504)
+
+[Source · Kurucz, Wolter and Zakharyaschev · Modal logics for metric spaces: open problems, Problem 1](https://nms.kcl.ac.uk/agi.kurucz/publi/metric.pdf)
+
+[Source · Kontchakov et al. · Spatial logic + temporal logic = ?, Theorems 1.10 and 1.11](https://nms.kcl.ac.uk/agi.kurucz/publi/st.pdf#page=27)
 
 ## Unbounded shortest cycles in two-variable integer linear-constraint loops
 

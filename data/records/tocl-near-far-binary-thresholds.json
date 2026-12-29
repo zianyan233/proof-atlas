@@ -1,0 +1,37 @@
+{
+  "id": "tocl-near-far-binary-thresholds",
+  "topic": "logic",
+  "title": "Two layers suffice for near and far modalities with binary rational thresholds",
+  "zh": "二进制有理阈值下近远模态的双层模型与判定",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Kutz et al., Section 6, Question (3)](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32). Satisfiability for MS# with binary nonnegative rational thresholds is ExpTime-complete over metric and directed triangular spaces. This includes nominals and strict and exact named comparisons. The NExpTime upper bounds without triangles already follow from their Theorem 5.1.",
+  "scope_zh": "[Kutz 等，§6 第 (3) 问](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32)。二进制非负有理阈值 MS# 在度量及有向三角距离空间上的可满足性为 ExpTime 完全，包含单点、具名严格比较及等式。无三角约束的两类已有原文定理 5.1 的 NExpTime 上界。",
+  "verification": "Lean 4.37.0, Std only, sh verify.sh. 29 axiom reports. Layers.Grid.compression constructs a truth-preserving bounded integer model, retaining symmetry when present. Width and injectivity certify the record encoding. The full grid reduction, algorithm, time and size estimates, and hardness proof are on paper.",
+  "sources": [
+    {
+      "label": "Kutz, Wolter, Sturm, Suzuki and Zakharyaschev · ACM TOCL 4(2), 260–294 (2003), Section 6, Question (3), author version p. 32",
+      "url": "https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32"
+    },
+    {
+      "label": "Logics of metric spaces · journal DOI",
+      "url": "https://doi.org/10.1145/635499.635504"
+    },
+    {
+      "label": "Kurucz, Wolter and Zakharyaschev · Modal logics for metric spaces: open problems, Problem 1",
+      "url": "https://nms.kcl.ac.uk/agi.kurucz/publi/metric.pdf"
+    },
+    {
+      "label": "Kontchakov et al. · Spatial logic + temporal logic = ?, Theorems 1.10 and 1.11",
+      "url": "https://nms.kcl.ac.uk/agi.kurucz/publi/st.pdf#page=27"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/tocl-near-far-binary-thresholds",
+  "doi": [],
+  "claims": [],
+  "revision": "898016f80d7363108aee67e68b93f3d34264ee9b"
+}

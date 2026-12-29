@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-23 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+24 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -123,6 +123,30 @@ Yuanhongde Wang
 [Source · Angelini et al., The Price of Upwardness, DMTCS 27(3) #5 (2025), Theorem 4 and concluding question 1](https://doi.org/10.46298/dmtcs.15222)
 
 [Source · Pupyrev, OOPS, JGAA 30(2) (2026), Problem 3, p. 193](https://jgaa.info/index.php/jgaa/article/download/3114/3041#page=19)
+
+## Beyond two for online facility location with a known i.i.d. prior
+
+已知独立同分布先验的在线设施选址：竞争比严格超过二
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-iid-facility-location-beyond-two) · [Record](../data/records/soda-iid-facility-location-beyond-two.json) · [PDF](https://github.com/zianyan233/soda-iid-facility-location-beyond-two/blob/f5b5f4dcb673d4f2d497bbc9fdaf11bb50da01c9/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-iid-facility-location-beyond-two/tree/f5b5f4dcb673d4f2d497bbc9fdaf11bb50da01c9)
+
+Yuanhongde Wang
+
+[Kaplan–Naori–Raz, SODA 2023, §7, final question](https://arxiv.org/pdf/2207.08783v2#page=23). No randomized algorithm attains two in expected cost even with the prior and horizon known, uniform fees and every point available. Lean proves a strict finite gap for mixtures of causal policies. The family-specific limiting ratio above 2.00009 and the transfer to random order are paper results. The optimal universal ratio is not determined.
+
+[Kaplan–Naori–Raz，SODA 2023，§7 末问](https://arxiv.org/pdf/2207.08783v2#page=23)。已知先验及轮数、统一开费、全空间可开设时，随机算法也无法达到二倍期望成本保证。Lean 证明因果策略有限混合的严格间隔；该实例族极限比超过 2.00009 及向随机序的转移为纸面证明。未确定全模型最优比。
+
+**Reported checks** · Lean 4.36.0 + Mathlib, 14 standard-axiom reports. Atlas.metric, online, frequent, feasible, offlineTotal, optimal and randomized cover the finite construction, stream counting and strict comparison with the offline minimum. The random-tape interpretation, asymptotic evaluation and random-order corollary are on paper. Independent finite metric checks and rational arithmetic in check.py.
+
+[Source · Haim Kaplan, David Naori and Danny Raz, SODA 2023, pp. 1523–1544](https://doi.org/10.1137/1.9781611977554.ch56)
+
+[Source · Author version §7, p. 23, final question](https://arxiv.org/pdf/2207.08783v2#page=23)
+
+[Source · Model and Theorem 5.1, p. 19](https://arxiv.org/pdf/2207.08783v2#page=19)
+
+[Source · Huang and Jiang, random-order upper bound and restricted lower bounds](https://arxiv.org/abs/2607.10564)
+
+[Source · Peng and Tang, different candidate-set and opening-cost models](https://arxiv.org/abs/2607.22496)
 
 ## Binary Continued Fraction, 2-Mahler Structure, and Lean 4 Verification for Shallit's Morphic Hankel Determinants
 

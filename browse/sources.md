@@ -77,6 +77,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [tocl-eill-rank-two](../data/records/tocl-eill-rank-two.json)
 - [tocl-trivial-ill-one-variable](../data/records/tocl-trivial-ill-one-variable.json)
 
+[Source](https://doi.org/10.1145/635499.635504)
+
+- [tocl-near-far-binary-thresholds](../data/records/tocl-near-far-binary-thresholds.json)
+- [tocl-two-directions-one-witness](../data/records/tocl-two-directions-one-witness.json)
+
 [Source](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf)
 
 - [oligomorphic-ascending-chain](../data/records/oligomorphic-ascending-chain.json)
@@ -92,3 +97,8 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 
 - [tocl-eill-rank-two](../data/records/tocl-eill-rank-two.json)
 - [tocl-trivial-ill-one-variable](../data/records/tocl-trivial-ill-one-variable.json)
+
+[Source](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf)
+
+- [tocl-near-far-binary-thresholds](../data/records/tocl-near-far-binary-thresholds.json)
+- [tocl-two-directions-one-witness](../data/records/tocl-two-directions-one-witness.json)
