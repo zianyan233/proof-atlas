@@ -43,7 +43,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/jet-bundle-counts-interaction-degree",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25753820"
+  ],
   "claims": [],
   "revision": "a030f175e802a2485a448dc97516096d42cf710c"
 }

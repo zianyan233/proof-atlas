@@ -84,7 +84,7 @@ Pareto-optimal individually rational coalition partitions can be constructed in 
 
 物品联合计数能否检验组合选择？传递可理性化的另一证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/jet-bundle-counts-interaction-degree) · [Record](../data/records/jet-bundle-counts-interaction-degree.json) · [PDF](https://github.com/zianyan233/jet-bundle-counts-interaction-degree/blob/a030f175e802a2485a448dc97516096d42cf710c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jet-bundle-counts-interaction-degree/tree/a030f175e802a2485a448dc97516096d42cf710c)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/jet-bundle-counts-interaction-degree) · [Record](../data/records/jet-bundle-counts-interaction-degree.json) · [PDF](https://github.com/zianyan233/jet-bundle-counts-interaction-degree/blob/a030f175e802a2485a448dc97516096d42cf710c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jet-bundle-counts-interaction-degree/tree/a030f175e802a2485a448dc97516096d42cf710c) · [10.5281/zenodo.25753820](https://doi.org/10.5281/zenodo.25753820)
 
 Yuanhongde Wang
 
