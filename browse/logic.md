@@ -2,7 +2,7 @@
 
 # Logic, languages & computability · 逻辑、形式语言与可计算性
 
-21 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+23 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Doubly Exponential Cut-off for Random Population Control
 
@@ -128,6 +128,28 @@ Yuanhongde Wang
 
 [Source · LICS 2026 · Yang, Bojańczyk and Klin, §9, first question (p. 82:25)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25)
 
+## Counting grandchildren in branching time: an exponential gap between GCTL* and Counting-CTL*
+
+分支时间逻辑中的孙辈计数：GCTL* 与 Counting-CTL* 的指数简洁性差距
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-graded-path-threshold-spectrum) · [Record](../data/records/tocl-graded-path-threshold-spectrum.json) · [PDF](https://github.com/zianyan233/tocl-graded-path-threshold-spectrum/blob/50fe55d6032816c69a48222216fb69d60dfb11a4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-graded-path-threshold-spectrum/tree/50fe55d6032816c69a48222216fb69d60dfb11a4)
+
+Yuanhongde Wang
+
+[Bianco–Mogavero–Murano, Section 9, p. 25:50](https://www.fabiomogavero.com/publications/jarticles/2012/bmm%28tocl12%29.pdf#page=50). Every Counting-CTL* equivalent of the graded two-step test needs all thresholds 2 through g. Lean proves the exponential lower bound already from agreement on the test trees. The all-model constructions and the profile theorem are on paper.
+
+[Bianco–Mogavero–Murano，第 9 节，25:50](https://www.fabiomogavero.com/publications/jarticles/2012/bmm%28tocl12%29.pdf#page=50)。分级两步测试的每个 Counting-CTL* 等价式均须含 2 至 g 的所有阈值。Lean 证明仅在证据树族上一致即蕴含指数下界。全模型上的上界构造与计数刻画为纸面证明。
+
+**Reported checks** · Lean 4.36.0 with local Mathlib, one module and 18 standard-axiom checks. Indexed state/path syntax, path matching, strong-next prefix classes, mandatory thresholds and explicit bit bound. The all-model constructions and profile theorem are paper proofs.
+
+[Source · ACM TOCL 13(3), Article 25 (2012) · Bianco–Mogavero–Murano, Section 9, p. 25:50, unnumbered conjecture](https://www.fabiomogavero.com/publications/jarticles/2012/bmm%28tocl12%29.pdf#page=50)
+
+[Source · Moller–Rabinovich, Information and Computation 184 (2003), Section 1.3](https://www.math.tau.ac.il/~rabinoa/count.pdf#page=4)
+
+[Source · Aminof–Murano–Rubin, Information and Computation 262 (2018)](https://doi.org/10.1016/j.ic.2018.05.001)
+
+[Source · TOCL manuscript, Section 9, p. 53](https://www.cs.utexas.edu/~tocl/a/tocl-2010-0006-mogavero.pdf#page=53)
+
 ## Double-exponential size of unique fitting tree queries
 
 唯一拟合树合取查询的显式大小下界
@@ -249,6 +271,24 @@ Matching nondeterministic workspace scales and shortest-witness exponents for a 
 **Reported checks** · Lean 4.33.1 + Mathlib verifies the automaton and combinatorial proof core; 92 standard-only axiom probes. Exact Python and independent replay; complexity-class transfer proved in the paper.
 
 [Source · Wehar · arXiv v2 §4, Theorem 4 (prior space bound)](https://arxiv.org/pdf/2512.00297v2#page=5)
+
+## Two directions, one witness: two-variable logic on asymmetric distance spaces
+
+两个方向，同一见证：非对称距离空间上的二变量逻辑
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-two-directions-one-witness) · [Record](../data/records/tocl-two-directions-one-witness.json) · [PDF](https://github.com/zianyan233/tocl-two-directions-one-witness/blob/b9ba98d511640d141c8193727c0f75f445d7fb89/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-two-directions-one-witness/tree/b9ba98d511640d141c8193727c0f75f445d7fb89)
+
+Yuanhongde Wang
+
+[Kutz et al., §6(1)](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32). On both D and D_tr, MS[M] embeds into FM²[M], with equality of sentence expressiveness exactly for M={0}. Lean verifies the full two-class answer. Graded, inverse, finite-class and joint-guard refinements are on paper.
+
+[Kutz 等 §6(1)](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32)。D 和 D_tr 上均恰在 M={0} 时两语言等价，否则二变量逻辑严格更强。Lean 验证两类原题；计数、逆算子、有限类及联合守卫结果为纸面证明。
+
+**Reported checks** · Lean 4.36.0 with local Mathlib, Distance.answer and 11 supporting axiom checks: standard axioms only. Exact Python regressions and cached untrusted Tectonic passed.
+
+[Source · Kutz et al., ACM Transactions on Computational Logic 4(2), 260–294 (2003), §6 question (1), author manuscript p. 32](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32)
+
+[Source · Original article DOI](https://doi.org/10.1145/635499.635504)
 
 ## Unbounded shortest cycles in two-variable integer linear-constraint loops
 

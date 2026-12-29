@@ -2,7 +2,7 @@
 
 # Graph theory & networks · 图论与网络
 
-28 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+29 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A clique-maximizing model with a negative eigenvalue
 
@@ -51,6 +51,24 @@ Answers the fixed-gap question in [Kiefer–de Mel, SODA 2026, §8](https://arxi
 [Source · SODA 2026 · Kiefer and de Mel](https://doi.org/10.1137/1.9781611978971.18)
 
 [Source · Authors’ full version · arXiv:2510.20802v1, §8, pp. 39–40](https://arxiv.org/pdf/2510.20802v1#page=39)
+
+## A gap below two for the standard SDP for correlation clustering
+
+相关聚类标准 SDP 的积分间隙严格小于二
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/standard-sdp-correlation-clustering-below-two) · [Record](../data/records/standard-sdp-correlation-clustering-below-two.json) · [PDF](https://github.com/zianyan233/standard-sdp-correlation-clustering-below-two/blob/ff8dc7569ac0b5fec913072c98608cd2d05a602a/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/standard-sdp-correlation-clustering-below-two/tree/ff8dc7569ac0b5fec913072c98608cd2d05a602a)
+
+Yuanhongde Wang
+
+[Cao et al., STOC 2024, unnumbered question between Theorems 1 and 2](https://arxiv.org/pdf/2404.17509#page=4). The manuscript proves OPT ≤ (399/200) SDP for minimum disagreements on every unweighted complete signed graph. The SDP uses nonnegative unit-vector inner products and triangle inequalities. Lean checks the local-to-global reduction, not the whole theorem.
+
+[Cao 等 STOC 2024，定理 1 与 2 间无编号问题](https://arxiv.org/pdf/2404.17509#page=4)。对任意无权完全有符号图，论文证明最少分歧数不超过带非负内积、单位向量及三角约束的标准 SDP 值的 399/200 倍。Lean 核验局部到全局归约，并非全定理。
+
+**Reported checks** · Lean 4.36.0 with local Mathlib: Key.lean, 16 standard-axiom checks. Pivot.standardReduction takes amplitude bounds, endpoint inequalities and finite subset moment laws as inputs. The paper constructs the Gaussian law. Two integer Bernstein implementations verify the scalar lemma over closed boxes, not sampled lengths. Run sh verify.sh in the supplied environment.
+
+[Source · Cao, Cohen-Addad, Lee, Li, Newman and Vogl, STOC 2024, pp. 1605–1616, unnumbered question between Theorems 1 and 2](https://doi.org/10.1145/3618260.3649749)
+
+[Source · Author full version, p. 4 and Appendix A, pp. 44–45](https://arxiv.org/pdf/2404.17509#page=44)
 
 ## A Hereditary Factorial Class Without Sparse Signed Tree Models
 

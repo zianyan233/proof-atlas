@@ -2,7 +2,7 @@
 
 # Analysis, dynamics & probability · 分析、动力系统与概率
 
-14 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+15 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A dihedral counterexample to simultaneous infinite product sets
 
@@ -189,6 +189,28 @@ Yuanhongde Wang
 **Reported checks** · Lean 4.33.1 verifies the classification using the published two-sided theorem as an explicit hypothesis; nine probes report only standard axioms. Exact Python checks verify finite examples and counting identities.
 
 [Source · JAMS 2024 · Kra–Moreira–Richter–Robertson, §8.3, Question 8.8](https://par.nsf.gov/servlets/purl/10501685#page=44)
+
+## The relative dimension gap of Barański sponges grows as half the ambient dimension
+
+Barański 海绵的最大相对维数差渐近于环境维数的一半
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/baranski-relative-dimension-gap) · [Record](../data/records/baranski-relative-dimension-gap.json) · [PDF](https://github.com/zianyan233/baranski-relative-dimension-gap/blob/28e37e0a21e4b53fce77ee763827ff6f7006d645/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/baranski-relative-dimension-gap/tree/28e37e0a21e4b53fce77ee763827ff6f7006d645)
+
+Yuanhongde Wang
+
+[Das–Simmons, Questions 9.2, final asymptotic question](https://d-nb.info/1132306523/34#page=47). The paper proves floor((d−1)/2)−1 ≤ MDG′(d) ≤ d/2−1 and MDG(d)/d → 1, also under strong separation and strict ordering. The exact finite-dimensional suprema and their equality across classes are not claimed.
+
+[Das–Simmons，Questions 9.2 末问](https://d-nb.info/1132306523/34#page=47)。纸面证明最大相对维数差为 d/2+O(1)，最大绝对差除以 d 趋于 1；强分离且严格有序时也成立。不主张固定维数精确极值或两类逐维相等。
+
+**Reported checks** · Lean 4.36.0: Key.lean, nine standard-axiom checks. Reciprocal matrix bound, support slope given scalar inequalities, phase/prefix estimates at all sufficiently large scales for r=2, and the numerical squeeze given the bounds. The dimension theorem, entropy, integration and covering arguments remain paper proofs. Exact arithmetic regression and cached Tectonic build passed.
+
+[Source · Inventiones mathematicae 210 (2017), 85–134 · Das–Simmons, Questions 9.2, p. 131](https://d-nb.info/1132306523/34#page=47)
+
+[Source · Source article · Das and Simmons](https://doi.org/10.1007/s00222-017-0725-5)
+
+[Source · Correction · scope of the original variational estimates](https://doi.org/10.1007/s00222-025-01395-0)
+
+[Source · Barral–Brunet · related inhomogeneous variational principles](https://arxiv.org/abs/2505.11721v3)
 
 ## Verification materials for Refutation of the Simple Random Walk Green's Function Metric Conjecture on $\mathbb{Z}^n$
 

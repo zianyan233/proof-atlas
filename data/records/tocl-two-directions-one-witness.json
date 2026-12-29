@@ -1,0 +1,29 @@
+{
+  "id": "tocl-two-directions-one-witness",
+  "topic": "logic",
+  "title": "Two directions, one witness: two-variable logic on asymmetric distance spaces",
+  "zh": "两个方向，同一见证：非对称距离空间上的二变量逻辑",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Kutz et al., §6(1)](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32). On both D and D_tr, MS[M] embeds into FM²[M], with equality of sentence expressiveness exactly for M={0}. Lean verifies the full two-class answer. Graded, inverse, finite-class and joint-guard refinements are on paper.",
+  "scope_zh": "[Kutz 等 §6(1)](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32)。D 和 D_tr 上均恰在 M={0} 时两语言等价，否则二变量逻辑严格更强。Lean 验证两类原题；计数、逆算子、有限类及联合守卫结果为纸面证明。",
+  "verification": "Lean 4.36.0 with local Mathlib, Distance.answer and 11 supporting axiom checks: standard axioms only. Exact Python regressions and cached untrusted Tectonic passed.",
+  "sources": [
+    {
+      "label": "Kutz et al., ACM Transactions on Computational Logic 4(2), 260–294 (2003), §6 question (1), author manuscript p. 32",
+      "url": "https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32"
+    },
+    {
+      "label": "Original article DOI",
+      "url": "https://doi.org/10.1145/635499.635504"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/tocl-two-directions-one-witness",
+  "doi": [],
+  "claims": [],
+  "revision": "b9ba98d511640d141c8193727c0f75f445d7fb89"
+}

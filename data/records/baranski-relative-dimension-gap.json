@@ -1,0 +1,37 @@
+{
+  "id": "baranski-relative-dimension-gap",
+  "topic": "analysis",
+  "title": "The relative dimension gap of Barański sponges grows as half the ambient dimension",
+  "zh": "Barański 海绵的最大相对维数差渐近于环境维数的一半",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Das–Simmons, Questions 9.2, final asymptotic question](https://d-nb.info/1132306523/34#page=47). The paper proves floor((d−1)/2)−1 ≤ MDG′(d) ≤ d/2−1 and MDG(d)/d → 1, also under strong separation and strict ordering. The exact finite-dimensional suprema and their equality across classes are not claimed.",
+  "scope_zh": "[Das–Simmons，Questions 9.2 末问](https://d-nb.info/1132306523/34#page=47)。纸面证明最大相对维数差为 d/2+O(1)，最大绝对差除以 d 趋于 1；强分离且严格有序时也成立。不主张固定维数精确极值或两类逐维相等。",
+  "verification": "Lean 4.36.0: Key.lean, nine standard-axiom checks. Reciprocal matrix bound, support slope given scalar inequalities, phase/prefix estimates at all sufficiently large scales for r=2, and the numerical squeeze given the bounds. The dimension theorem, entropy, integration and covering arguments remain paper proofs. Exact arithmetic regression and cached Tectonic build passed.",
+  "sources": [
+    {
+      "label": "Inventiones mathematicae 210 (2017), 85–134 · Das–Simmons, Questions 9.2, p. 131",
+      "url": "https://d-nb.info/1132306523/34#page=47"
+    },
+    {
+      "label": "Source article · Das and Simmons",
+      "url": "https://doi.org/10.1007/s00222-017-0725-5"
+    },
+    {
+      "label": "Correction · scope of the original variational estimates",
+      "url": "https://doi.org/10.1007/s00222-025-01395-0"
+    },
+    {
+      "label": "Barral–Brunet · related inhomogeneous variational principles",
+      "url": "https://arxiv.org/abs/2505.11721v3"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/baranski-relative-dimension-gap",
+  "doi": [],
+  "claims": [],
+  "revision": "28e37e0a21e4b53fce77ee763827ff6f7006d645"
+}
