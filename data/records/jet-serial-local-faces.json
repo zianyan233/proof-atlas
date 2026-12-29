@@ -39,7 +39,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/jet-serial-local-faces",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25747105"
+  ],
   "claims": [],
   "revision": "530d999c72c118e6fdeabecdf7fb9374061b4f35"
 }

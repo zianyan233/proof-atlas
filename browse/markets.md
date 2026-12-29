@@ -84,7 +84,7 @@ Yuanhongde Wang
 
 只在一个首选向量上改变概率序列分配
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/jet-serial-local-faces) · [Record](../data/records/jet-serial-local-faces.json) · [PDF](https://github.com/zianyan233/jet-serial-local-faces/blob/530d999c72c118e6fdeabecdf7fb9374061b4f35/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jet-serial-local-faces/tree/530d999c72c118e6fdeabecdf7fb9374061b4f35)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/jet-serial-local-faces) · [Record](../data/records/jet-serial-local-faces.json) · [PDF](https://github.com/zianyan233/jet-serial-local-faces/blob/530d999c72c118e6fdeabecdf7fb9374061b4f35/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jet-serial-local-faces/tree/530d999c72c118e6fdeabecdf7fb9374061b4f35) · [10.5281/zenodo.25747105](https://doi.org/10.5281/zenodo.25747105)
 
 Yuanhongde Wang
 
