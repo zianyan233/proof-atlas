@@ -35,7 +35,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/dagstuhl-biclique-isolates-exact-cut",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741685"
+  ],
   "claims": [],
   "revision": "4e3b9c12147275fb4928e7504d6cb268801234c2"
 }
