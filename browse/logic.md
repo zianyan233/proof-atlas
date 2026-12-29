@@ -2,7 +2,7 @@
 
 # Logic, languages & computability · 逻辑、形式语言与可计算性
 
-29 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+30 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Doubly Exponential Cut-off for Random Population Control
 
@@ -345,6 +345,28 @@ Matching worst-case orders after three logarithms, for three fixed-schema CQ cla
 **Reported checks** · Lean 4.33.1 mathematical core: 174 declarations with only standard axioms. Paper-level asymptotic and cited-duality arguments were independently reviewed; exact Python checks accompany the preprint.
 
 [Source · JACM author version v3 · §3.3 and §5 (basis bounds)](https://arxiv.org/pdf/2206.05080v3#page=24)
+
+## The last marked valuation: a doubly exponential lower bound from LTL to nondeterministic co-Büchi automata
+
+最后一次标记的赋值：从 LTL 到非确定型共布希自动机的双指数下界
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-last-mark-ltl-ncw) · [Record](../data/records/tocl-last-mark-ltl-ncw.json) · [PDF](https://github.com/zianyan233/tocl-last-mark-ltl-ncw/blob/4e6a2b67c3b9078010716762d338aa398c6585c0/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-last-mark-ltl-ncw/tree/4e6a2b67c3b9078010716762d338aa398c6585c0)
+
+Yuanhongde Wang
+
+[Kupferman–Vardi, §6, final paragraph](https://www.cs.rice.edu/~vardi/papers/lics98rj.pdf#page=19). Negative answer for LTL to nondeterministic co-Büchi word automata whenever possible, and dually universal Büchi. A size 26n+12 formula admits a deterministic co-Büchi monitor yet forces at least 2^(2^n) states in every NCW. This is not an AFMC lower bound or a priority claim. The related tocl-pointed-subset-packing concerns NBW input instead.
+
+[Kupferman–Vardi，§6 末段](https://www.cs.rice.edu/~vardi/papers/lics98rj.pdf#page=19)。对可翻译的 LTL 公式，单指数规模的非确定型共布希自动机并不总是存在；对偶的全称布希问题亦同。大小 26n+12 的公式有确定型共布希监控器，但任意 NCW 至少需 2^(2^n) 个状态。不声称解决 AFMC 问题或取得优先权。相关条目 tocl-pointed-subset-packing 的输入是 NBW。
+
+**Reported checks** · Lean 4.36.0 with prebuilt Mathlib, one module, ten standard-axiom checks. Includes syntax size, word semantics, monitor correctness and cardinality, history intersections, arbitrary NCW lower bound and universal dual. General upper bound by citation, asymptotics and fixed-alphabet extension on paper.
+
+[Source · Kupferman and Vardi · ACM TOCL 6(2), 273–294 (2005)](https://doi.org/10.1145/1055686.1055689)
+
+[Source · Author full version · §6, p. 19, unnumbered final paragraph](https://www.cs.rice.edu/~vardi/papers/lics98rj.pdf#page=19)
+
+[Source · Precursor · LICS 1998](https://www.cs.rice.edu/~vardi/papers/lics98.pdf)
+
+[Source · Boker and Kupferman · upper construction, Theorem 3.6](https://faculty.runi.ac.il/udiboker/files/TranslatingToCoBuchi.pdf#page=8)
 
 ## Tight space bounds for binary DFA intersection
 
