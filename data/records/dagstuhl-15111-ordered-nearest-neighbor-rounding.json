@@ -35,7 +35,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/dagstuhl-15111-ordered-nearest-neighbor-rounding",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741795"
+  ],
   "claims": [],
   "revision": "f77cc227d73bfa677c52a27e4e73e473dc58661c"
 }
