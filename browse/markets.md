@@ -2,7 +2,7 @@
 
 # Games, mechanisms & markets · 博弈、机制设计与市场
 
-21 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+22 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A private price in a first-price auction: correlation beyond mixtures of Bayes–Nash outcomes
 
@@ -79,6 +79,32 @@ Yuanhongde Wang
 [Source · Badanidiyuru, ICML 2026, Appendix C, question 5 (p. 18)](https://raw.githubusercontent.com/mlresearch/v306/main/assets/badanidiyuru26a/badanidiyuru26a.pdf#page=18)
 
 [Source · Source paper in PMLR](https://proceedings.mlr.press/v306/badanidiyuru26a.html)
+
+## Changing probabilistic serial at a single first-choice profile
+
+只在一个首选向量上改变概率序列分配
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/jet-serial-local-faces) · [Record](../data/records/jet-serial-local-faces.json) · [PDF](https://github.com/zianyan233/jet-serial-local-faces/blob/530d999c72c118e6fdeabecdf7fb9374061b4f35/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jet-serial-local-faces/tree/530d999c72c118e6fdeabecdf7fb9374061b4f35)
+
+Yuanhongde Wang
+
+Another proof of a known negative answer to [Alcalde and Peris, JET 218 (2024), 105845, abstract p. 1](https://doi.org/10.1016/j.jet.2024.105845). [Saban and Sethuraman, Algorithm 1 and Theorem 2](https://www.columbia.edu/~js1353/pubs/ds-lex.pdf#page=9) already establish nonuniqueness. For every n ≥ 3 on the full strict unit assignment domain there are independent changes at labelled first-choice vectors with one duplicate, preserving support for weights below one, lexicographic efficiency, envy-freeness and strategy-proofness. A separate argument classifies all three-agent rules without symmetry assumptions. Not a refutation of the SD-envy characterization; no priority claim.
+
+[Alcalde 与 Peris，JET 218 (2024)，105845，第 1 页摘要](https://doi.org/10.1016/j.jet.2024.105845) 所问唯一性已有 [Saban 与 Sethuraman 算法 1、定理 2](https://www.columbia.edu/~js1353/pubs/ds-lex.pdf#page=9) 的否定答案。本稿是已知结论的另一证明：任意 n≥3、单位供需、完整严格排序域，分别在仅一项首选重复的向量上调整分配；权重小于一时不改支持，保持字典序效率、无嫉妒和如实报告的激励相容性。另独立刻画三人情形的所有规则，不假定匿名性或中立性。不反驳随机占优无嫉妒的刻画，不主张首解。
+
+**Reported checks** · Lean 4.36.0, pinned Mathlib, one portable module and eight standard-axiom checks. Real-matrix support transfer and a conditional gluing theorem for all three axioms are verified. PS inputs, collision timing and bounds, parameter recovery and the three-agent classification are paper proofs.
+
+[Source · Alcalde and Peris · Journal of Economic Theory 218 (2024), 105845, abstract p. 1](https://doi.org/10.1016/j.jet.2024.105845)
+
+[Source · Question · authors' abstract](https://personal.ua.es/jose.alcalde/cor.html)
+
+[Source · Saban and Sethuraman · Journal of Mathematical Economics 50 (2014), 283–289](https://doi.org/10.1016/j.jmateco.2013.12.002)
+
+[Source · Earlier proof · Hybrid, Algorithm 1 and Theorem 2](https://www.columbia.edu/~js1353/pubs/ds-lex.pdf#page=9)
+
+[Source · Bogomolnaia · Theorem 2 and Remark 6](https://doi.org/10.1016/j.jet.2015.04.008)
+
+[Source · Schulman and Vazirani · Theorems 1 and 2](https://doi.org/10.4230/LIPIcs.FSTTCS.2015.543)
 
 ## Computing dynamically stable matchings by learning from blocking pairs
 
