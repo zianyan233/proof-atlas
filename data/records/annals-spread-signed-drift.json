@@ -1,0 +1,53 @@
+{
+  "id": "annals-spread-signed-drift",
+  "topic": "structure",
+  "title": "A signed drift for minimum weight in spread hypergraphs",
+  "zh": "分散超图最小权重的带符号漂移证明",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Another proof of the known [Frankston–Kahn–Narayanan–Park Theorem 1.7](https://sites.math.rutgers.edu/~narayanan/pdf/frac_thresh.pdf#page=4). For any finite nonempty ℓ-bounded multihypergraph, any κ>0 and any edge law μ with μ{H:T⊆H}≤κ^(−|T|) for every vertex subset T, under independent uniform [0,1] vertex costs the minimum Z satisfies E Z≤12 Eμ|H|/κ and P(Z>18ℓ/κ)≤(ℓ+m)2^(−m), m=floor(√ℓ). Uniform sampling of occurrences gives the original theorem, including high probability as ℓ grows with κ allowed to vary. We use the known conditional-copy iteration with an untruncated signed exponential moment on the terminal edge. No priority claim. Lean checks finite rational endpoint minima under explicit tree hypotheses, not the continuous theorem end to end.",
+  "scope_zh": "已知定理的另一证明：[Frankston–Kahn–Narayanan–Park 定理 1.7](https://sites.math.rutgers.edu/~narayanan/pdf/frac_thresh.pdf#page=4)。任意非空有限超图允许重边，边大小至多 ℓ，κ>0。若边分布 μ 对每个顶点子集 T 满足 μ{H:T⊆H}≤κ^(−|T|)，在顶点费用独立均匀分布于 [0,1] 时，最小边费用 Z 满足 E Z≤12 Eμ|H|/κ，P(Z>18ℓ/κ)≤(ℓ+m)2^(−m)，m=⌊√ℓ⌋。均匀抽边实例即得原题两项，ℓ 趋于无穷时 κ 可变。沿用已有条件副本迭代，以非截断带符号指数矩在同一终边上计费。不主张首次解决。 Lean 在明确的树模型假设下核查有限有理端点价的最小值，非连续定理的端到端形式化。",
+  "verification": "Tested with Lean 4.36.0 (import Std) and Python 3.15.2. From a trusted source root with trusted PATH, Python environment and a nonempty LEAN_PATH pointing to the installed Lean library, run sh verify.sh. It prepends . to that path and runs lean --version, lean -j1 Key.lean and python3 -B check.py. It prints but does not enforce the version or authenticate paths or Std. -B is not isolated mode. Do not use an unset or empty LEAN_PATH: the source-only guard rejects it and the portable Lake wrapper instead uses lake env and re-enters the script; package dependencies including Git Mathlib may require fetching. No bare-environment offline guarantee. PDF separately: tectonic --only-cached --untrusted paper/main.tex. 36 standard-axiom reports. Rational averages: posterior square, inclusion expansion, mark and prefix laws, endpoint prices, noise projection and minimum over all labels. Tree.minimumMean and Tree.minimumTail require the supplied tree (pr=1, pκ=6), filter law and a covering enumeration. The tail also requires initial sizes at most integer ℓ and s²≤ℓ. Bernoulli instantiation, real costs and limits remain on paper.",
+  "sources": [
+    {
+      "label": "Frankston, Kahn, Narayanan and Park · Annals of Mathematics 194(2) (2021), 475–495",
+      "url": "https://doi.org/10.4007/annals.2021.194.2.2"
+    },
+    {
+      "label": "Annals of Mathematics · volume 194, issue 2, pp. 475–495",
+      "url": "https://annals.math.princeton.edu/2021/194-2/p02"
+    },
+    {
+      "label": "Author manuscript · (4)–(5), Theorem 1.7, pp. 3–4; §4",
+      "url": "https://sites.math.rutgers.edu/~narayanan/pdf/frac_thresh.pdf#page=4"
+    },
+    {
+      "label": "Tao · union coupling and author's 19 September 2022 reply on the gap in the entropy argument",
+      "url": "https://terrytao.wordpress.com/2020/07/20/the-sunflower-lemma-via-shannon-entropy/"
+    },
+    {
+      "label": "Hu · Entropy estimation via two chains, Lemma 2 (fixed-size noise)",
+      "url": "https://theorydish.blog/2021/05/19/entropy-estimation-via-two-chains-streamlining-the-proof-of-the-sunflower-lemma/"
+    },
+    {
+      "label": "Stoeckl · Lemma 7, following reduction of Lemma 5, and §3 (Bernoulli noise)",
+      "url": "https://mstoeckl.com/notes/research/sunflower_notes.html"
+    },
+    {
+      "label": "Mossel, Niles-Weed, Sun and Zadik · A Bayesian proof of the spread lemma, Random Structures & Algorithms 66 (2025), e70008, §2.3 (12)",
+      "url": "https://doi.org/10.1002/rsa.70008"
+    },
+    {
+      "label": "A second moment proof of the spread lemma · preprint §§2.1–2.4",
+      "url": "https://arxiv.org/pdf/2209.11347#page=2"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/annals-spread-signed-drift",
+  "doi": [],
+  "claims": [],
+  "revision": "68642ae253292be70065e0c53176f56630f04adb"
+}
