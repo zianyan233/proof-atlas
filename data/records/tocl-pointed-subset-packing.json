@@ -1,0 +1,37 @@
+{
+  "id": "tocl-pointed-subset-packing",
+  "topic": "structure",
+  "title": "The cost of remembering a point in a subset: Büchi to co-Büchi in Θ(n2ⁿ) states",
+  "zh": "记住子集中一个点的代价：Büchi 到 co-Büchi 转换的 Θ(n2ⁿ) 状态界",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Another proof of the known exponential-order theorem [Boker–Kupferman, Theorem 3.11](https://www.cs.utexas.edu/~tocl/a/tocl-2011-0009-boker.pdf#page=13) and a refinement: for n ≥ 5 the worst-case minimum NCW size for an NCW-recognizable n-state NBW lies between (n−4)2^(n−5) and n2^(n−1). Finite alphabets may vary; no sharper fixed-alphabet claim. Lean verifies the infinite-word lower-bound criterion and the source deadline separately. The full application and upper bound are on paper.",
+  "scope_zh": "已知指数阶定理 [Boker–Kupferman 定理 3.11](https://www.cs.utexas.edu/~tocl/a/tocl-2011-0009-boker.pdf#page=13) 的另一证明及精细化：n ≥ 5 时，在语言可由 NCW 识别的 n 状态 NBW 中，最小等价 NCW 的最坏状态数介于 (n−4)2^(n−5) 与 n2^(n−1)。允许有限字母表变化，不主张固定字母表的加强。Lean 分别验证无限词下界判据和源机时限；完整应用与上界见论文。",
+  "verification": "Lean 4.36.0 with Mathlib. Ten standard-axiom checks, including Layers.ncw_bound and Source.deadline. The witness language tests, co-Büchi recognizability and general upper bound are proved on paper. Independent finite regressions for m = 1, 2, 3.",
+  "sources": [
+    {
+      "label": "Boker and Kupferman · ACM TOCL 13(4), 29:1–29:26 (2012)",
+      "url": "https://doi.org/10.1145/2362355.2362357"
+    },
+    {
+      "label": "Public journal manuscript · §3, Theorems 3.10–3.11 and footnote 5, A:13",
+      "url": "https://www.cs.utexas.edu/~tocl/a/tocl-2011-0009-boker.pdf#page=13"
+    },
+    {
+      "label": "Upper construction · Theorem 3.6, A:8",
+      "url": "https://www.cs.utexas.edu/~tocl/a/tocl-2011-0009-boker.pdf#page=8"
+    },
+    {
+      "label": "Boker and Kupferman · LICS 2009, 245–254",
+      "url": "https://faculty.runi.ac.il/udiboker/files/coingbuchi.pdf"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/tocl-pointed-subset-packing",
+  "doi": [],
+  "claims": [],
+  "revision": "e713ee83b7b1b4b4c07bf617c53b0ab53a76f951"
+}

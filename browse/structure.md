@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-30 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+31 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -521,6 +521,28 @@ Resolves [Blasiak–Morse–Pun, Inventiones mathematicae 236 (2024), Conjecture
 **Reported checks** · Lean 4.33.1 proves the original tableau-set equality directly. Fresh import confirms exactly the three standard axioms. The preprint's separate affine-rank argument is not certified by this Lean development.
 
 [Source · Inventiones mathematicae 236 (2024) · Conjecture 2.22, p. 494](https://link.springer.com/content/pdf/10.1007/s00222-024-01237-5.pdf#page=12)
+
+## The cost of remembering a point in a subset: Büchi to co-Büchi in Θ(n2ⁿ) states
+
+记住子集中一个点的代价：Büchi 到 co-Büchi 转换的 Θ(n2ⁿ) 状态界
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-pointed-subset-packing) · [Record](../data/records/tocl-pointed-subset-packing.json) · [PDF](https://github.com/zianyan233/tocl-pointed-subset-packing/blob/e713ee83b7b1b4b4c07bf617c53b0ab53a76f951/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-pointed-subset-packing/tree/e713ee83b7b1b4b4c07bf617c53b0ab53a76f951)
+
+Yuanhongde Wang
+
+Another proof of the known exponential-order theorem [Boker–Kupferman, Theorem 3.11](https://www.cs.utexas.edu/~tocl/a/tocl-2011-0009-boker.pdf#page=13) and a refinement: for n ≥ 5 the worst-case minimum NCW size for an NCW-recognizable n-state NBW lies between (n−4)2^(n−5) and n2^(n−1). Finite alphabets may vary; no sharper fixed-alphabet claim. Lean verifies the infinite-word lower-bound criterion and the source deadline separately. The full application and upper bound are on paper.
+
+已知指数阶定理 [Boker–Kupferman 定理 3.11](https://www.cs.utexas.edu/~tocl/a/tocl-2011-0009-boker.pdf#page=13) 的另一证明及精细化：n ≥ 5 时，在语言可由 NCW 识别的 n 状态 NBW 中，最小等价 NCW 的最坏状态数介于 (n−4)2^(n−5) 与 n2^(n−1)。允许有限字母表变化，不主张固定字母表的加强。Lean 分别验证无限词下界判据和源机时限；完整应用与上界见论文。
+
+**Reported checks** · Lean 4.36.0 with Mathlib. Ten standard-axiom checks, including Layers.ncw_bound and Source.deadline. The witness language tests, co-Büchi recognizability and general upper bound are proved on paper. Independent finite regressions for m = 1, 2, 3.
+
+[Source · Boker and Kupferman · ACM TOCL 13(4), 29:1–29:26 (2012)](https://doi.org/10.1145/2362355.2362357)
+
+[Source · Public journal manuscript · §3, Theorems 3.10–3.11 and footnote 5, A:13](https://www.cs.utexas.edu/~tocl/a/tocl-2011-0009-boker.pdf#page=13)
+
+[Source · Upper construction · Theorem 3.6, A:8](https://www.cs.utexas.edu/~tocl/a/tocl-2011-0009-boker.pdf#page=8)
+
+[Source · Boker and Kupferman · LICS 2009, 245–254](https://faculty.runi.ac.il/udiboker/files/coingbuchi.pdf)
 
 ## Two Rare Distances for Fifteen and Sixteen Points in the Plane (Erdős Problem #132)
 
