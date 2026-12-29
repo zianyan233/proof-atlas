@@ -43,7 +43,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/ec-ftrl-signal-filter",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25748344"
+  ],
   "claims": [],
   "revision": "27d81c024d074794565aebf8d24ea76a19c18364"
 }

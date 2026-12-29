@@ -258,7 +258,7 @@ Exact product law $k = k_1 k_2$ for minimum list size in Cartesian-product list 
 
 仅凭反事实收益帕累托支配正则化领导者算法
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-ftrl-signal-filter) · [Record](../data/records/ec-ftrl-signal-filter.json) · [PDF](https://github.com/zianyan233/ec-ftrl-signal-filter/blob/27d81c024d074794565aebf8d24ea76a19c18364/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-ftrl-signal-filter/tree/27d81c024d074794565aebf8d24ea76a19c18364)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-ftrl-signal-filter) · [Record](../data/records/ec-ftrl-signal-filter.json) · [PDF](https://github.com/zianyan233/ec-ftrl-signal-filter/blob/27d81c024d074794565aebf8d24ea76a19c18364/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-ftrl-signal-filter/tree/27d81c024d074794565aebf8d24ea76a19c18364) · [10.5281/zenodo.25748344](https://doi.org/10.5281/zenodo.25748344)
 
 Yuanhongde Wang
 
