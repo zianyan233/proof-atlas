@@ -2,7 +2,7 @@
 
 # Games, mechanisms & markets · 博弈、机制设计与市场
 
-17 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+18 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Query Lower Bound for Computing One Vector of Approximate XOS Median Prices (FOCS 2024 §§II, IV.E)
 
@@ -181,6 +181,30 @@ Yuanhongde Wang
 **Reported checks** · Lean 4.33.1 verifies the six-player game and trajectory, all-time two-sided distance bounds and failure of geometric convergence. The asymptotic equivalent, gap estimates and higher-order family are proved in the manuscript, not in Lean.
 
 [Source · NeurIPS 2024 · Legacci, Mertikopoulos, Papadimitriou, Piliouras and Pradelski, §5, p. 10, linear-rate conjecture](https://proceedings.neurips.cc/paper_files/paper/2024/file/df5a8051be8bf4eaaabceb67c6d48332-Paper-Conference.pdf#page=10)
+
+## Price bands and threshold counts: another proof for common base values
+
+价格带与阈值计数：共同基值拍卖常数近似的另一证明
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/focs-common-base-price-bands) · [Record](../data/records/focs-common-base-price-bands.json) · [PDF](https://github.com/zianyan233/focs-common-base-price-bands/blob/9f950acec124a64a24f09c6f71c6d0356d31c47a/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/focs-common-base-price-bands/tree/9f950acec124a64a24f09c6f71c6d0356d31c47a)
+
+Yuanhongde Wang
+
+[FOCS 2014, Open Problem 3, pp. 23–24](https://ieee-focs.org/FOCS-2014-Papers/6517a021.pdf#page=3). Another proof of the known positive answer for one additive buyer with a common base value. Bateni et al. give factor 12. This proof gives the weaker factor 74 and extends to dependent factors with a same-threshold second-moment bound. It compares separate and bundle prices to all randomized truthful, individually rational mechanisms.
+
+[FOCS 2014，开放问题 3，第 23–24 页](https://ieee-focs.org/FOCS-2014-Papers/6517a021.pdf#page=3)。单一加性买家共同基值问题已知肯定结论的另一证明。Bateni 等已有 12 倍保证。本证给出较弱的 74 倍保证，并扩展到满足同阈值计数二阶矩界的相关因子。比较单卖与整包定价中较优者和一切随机激励相容、个体理性机制。
+
+**Reported checks** · Lean 4.36.0 + pinned Mathlib, sh verify.sh, 14 standard-axiom reports. PriceBands.menu_bound proves finite-event payment packing; common_base combines IC, IR, observed reserve tests and supplied finite Layers data. Deriving the layers from a law, the independence implication and unrestricted integration are paper arguments.
+
+[Source · Babaioff, Immorlica, Lucier and Weinberg · FOCS 2014, 21–30, Open Problem 3 and footnote 7](https://ieee-focs.org/FOCS-2014-Papers/6517a021.pdf#page=3)
+
+[Source · FOCS proceedings DOI](https://doi.org/10.1109/FOCS.2014.11)
+
+[Source · Bateni, Dehghani, Hajiaghayi and Seddighin · ESA 2015, 95–105; known solution, full version Theorem 7.1](https://arxiv.org/pdf/1412.3187v2#page=12)
+
+[Source · Cai and Oikonomou · conditional favorite benchmark, Lemma 4](https://www.cs.yale.edu/homes/cai/publication/simple-dependent/simple-dependent.pdf#page=11)
+
+[Source · Rubinstein and Weinberg · discounted menu comparison, Lemma 3.4](https://people.csail.mit.edu/smweinberg/ec15subadditive.pdf)
 
 ## Strong Nash Stability Under Shapley Sharing
 

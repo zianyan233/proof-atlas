@@ -1,0 +1,41 @@
+{
+  "id": "focs-common-base-price-bands",
+  "topic": "markets",
+  "title": "Price bands and threshold counts: another proof for common base values",
+  "zh": "价格带与阈值计数：共同基值拍卖常数近似的另一证明",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[FOCS 2014, Open Problem 3, pp. 23–24](https://ieee-focs.org/FOCS-2014-Papers/6517a021.pdf#page=3). Another proof of the known positive answer for one additive buyer with a common base value. Bateni et al. give factor 12. This proof gives the weaker factor 74 and extends to dependent factors with a same-threshold second-moment bound. It compares separate and bundle prices to all randomized truthful, individually rational mechanisms.",
+  "scope_zh": "[FOCS 2014，开放问题 3，第 23–24 页](https://ieee-focs.org/FOCS-2014-Papers/6517a021.pdf#page=3)。单一加性买家共同基值问题已知肯定结论的另一证明。Bateni 等已有 12 倍保证。本证给出较弱的 74 倍保证，并扩展到满足同阈值计数二阶矩界的相关因子。比较单卖与整包定价中较优者和一切随机激励相容、个体理性机制。",
+  "verification": "Lean 4.36.0 + pinned Mathlib, sh verify.sh, 14 standard-axiom reports. PriceBands.menu_bound proves finite-event payment packing; common_base combines IC, IR, observed reserve tests and supplied finite Layers data. Deriving the layers from a law, the independence implication and unrestricted integration are paper arguments.",
+  "sources": [
+    {
+      "label": "Babaioff, Immorlica, Lucier and Weinberg · FOCS 2014, 21–30, Open Problem 3 and footnote 7",
+      "url": "https://ieee-focs.org/FOCS-2014-Papers/6517a021.pdf#page=3"
+    },
+    {
+      "label": "FOCS proceedings DOI",
+      "url": "https://doi.org/10.1109/FOCS.2014.11"
+    },
+    {
+      "label": "Bateni, Dehghani, Hajiaghayi and Seddighin · ESA 2015, 95–105; known solution, full version Theorem 7.1",
+      "url": "https://arxiv.org/pdf/1412.3187v2#page=12"
+    },
+    {
+      "label": "Cai and Oikonomou · conditional favorite benchmark, Lemma 4",
+      "url": "https://www.cs.yale.edu/homes/cai/publication/simple-dependent/simple-dependent.pdf#page=11"
+    },
+    {
+      "label": "Rubinstein and Weinberg · discounted menu comparison, Lemma 3.4",
+      "url": "https://people.csail.mit.edu/smweinberg/ec15subadditive.pdf"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/focs-common-base-price-bands",
+  "doi": [],
+  "claims": [],
+  "revision": "9f950acec124a64a24f09c6f71c6d0356d31c47a"
+}
