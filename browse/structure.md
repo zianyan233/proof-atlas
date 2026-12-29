@@ -138,7 +138,7 @@ Yuanhongde Wang
 
 图依赖下在线度量设施选址的单样本紧界
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stoc-mrf-metric-facility-location) · [Record](../data/records/stoc-mrf-metric-facility-location.json) · [PDF](https://github.com/zianyan233/stoc-mrf-metric-facility-location/blob/a2b68f17457636cbfadec3ff5ec34a8abb8a6bc6/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/stoc-mrf-metric-facility-location/tree/a2b68f17457636cbfadec3ff5ec34a8abb8a6bc6)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stoc-mrf-metric-facility-location) · [Record](../data/records/stoc-mrf-metric-facility-location.json) · [PDF](https://github.com/zianyan233/stoc-mrf-metric-facility-location/blob/a2b68f17457636cbfadec3ff5ec34a8abb8a6bc6/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/stoc-mrf-metric-facility-location/tree/a2b68f17457636cbfadec3ff5ec34a8abb8a6bc6) · [10.5281/zenodo.25740787](https://doi.org/10.5281/zenodo.25740787)
 
 Yuanhongde Wang
 

@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/stoc-mrf-metric-facility-location",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25740787"
+  ],
   "claims": [],
   "revision": "a2b68f17457636cbfadec3ff5ec34a8abb8a6bc6"
 }
