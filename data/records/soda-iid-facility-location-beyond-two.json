@@ -35,7 +35,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/soda-iid-facility-location-beyond-two",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741780"
+  ],
   "claims": [],
   "revision": "f5b5f4dcb673d4f2d497bbc9fdaf11bb50da01c9"
 }

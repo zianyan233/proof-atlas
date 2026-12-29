@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/m22-cubic-saddle",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741925"
+  ],
   "claims": [],
   "revision": "017868b02aaef207d1da72dc6c76e632288d2b98"
 }

@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-near-far-binary-thresholds",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741629"
+  ],
   "claims": [],
   "revision": "0347a73756bb5560ee3e7173efd60a86bd3869df"
 }

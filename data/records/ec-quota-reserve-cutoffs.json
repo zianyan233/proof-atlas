@@ -27,7 +27,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/ec-quota-reserve-cutoffs",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741911"
+  ],
   "claims": [],
   "revision": "b0de9691b87e803bc09d916502e25e550625c212"
 }

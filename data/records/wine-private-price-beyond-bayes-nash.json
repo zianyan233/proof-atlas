@@ -35,7 +35,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/wine-private-price-beyond-bayes-nash",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741963"
+  ],
   "claims": [],
   "revision": "4769e5e9e1d1267798216de5eac9acab6aa344a4"
 }

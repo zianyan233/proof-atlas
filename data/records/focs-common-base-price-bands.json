@@ -35,7 +35,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/focs-common-base-price-bands",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741941"
+  ],
   "claims": [],
   "revision": "9f950acec124a64a24f09c6f71c6d0356d31c47a"
 }
