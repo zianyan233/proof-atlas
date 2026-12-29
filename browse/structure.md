@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-35 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+36 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -401,6 +401,42 @@ Yuanhongde Wang
 [Source · Author version, unnumbered question following Theorem 1, p. 2](https://arxiv.org/pdf/2508.16875#page=2)
 
 [Source · Author version, §5, p. 10](https://arxiv.org/pdf/2508.16875#page=10)
+
+## First hits in regular graphs: another proof of the independent-set bound
+
+正则图中首个入选邻点：独立集极值定理的另一证明
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/inventiones-first-hit-independent-sets) · [Record](../data/records/inventiones-first-hit-independent-sets.json) · [PDF](https://github.com/zianyan233/inventiones-first-hit-independent-sets/blob/237e0cc5b59ad9db09f6ba294c53e0cd9e7783db/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/inventiones-first-hit-independent-sets/tree/237e0cc5b59ad9db09f6ba294c53e0cd9e7783db)
+
+Yuanhongde Wang
+
+Another proof of the known Kahn–Zhao answer to [Sah–Sawhney–Stoner–Zhao, Question 1.1](https://arxiv.org/pdf/1809.09462v3#page=1). Among all nonempty finite simple d-regular graphs, for each integer d ≥ 1 the geometric per-vertex independent-set count is maximized exactly by disjoint unions of K_{d,d}; at d = 0 every nonempty edgeless graph gives 2. The positive common activity extension, including equality, is also known [from the irregular theorem, 1.5](https://arxiv.org/pdf/1805.04021v3#page=3). [Perkins’s second proof in Zhao, Theorem 7.2, (11)–(12)](https://yufeizhao.com/research/extremal-regular-graphs.pdf#page=12) already avoids the free graph. Its one-neighbor layer comparison gives the same scalar inequality and even the coefficientwise sign. Here a marked site and its specified prefix give an exact missing-label identity before aggregation. A sorted order separates the marginal spread from these losses; the unequal-activity inequalities give a conditional marginal hull. We retain the occupancy-to-partition-function step of [Davies et al.](https://arxiv.org/pdf/1508.04675). No priority or new fixed-size claim. FirstHit.allMaximizers compares the normalized count across all nonempty finite orders.
+
+[Sah、Sawhney、Stoner、Zhao 第 1.1 题](https://arxiv.org/pdf/1809.09462v3#page=1)已知 Kahn–Zhao 答案的另一证明。对每个整数 d≥1，在所有非空有限简单 d 正则图中，独立集数的 n 次方根（n 为顶点数）恰由若干 K_{d,d} 的不交并最大化；正共同活度的配分函数界及等号刻画也是[非正则图定理 1.5](https://arxiv.org/pdf/1805.04021v3#page=3)的已知推论。零度时任一非空无边图的归一化值均为 2。[Zhao 综述定理 7.2 的 Perkins 第二证，式 (11)–(12)](https://yufeizhao.com/research/extremal-regular-graphs.pdf#page=12) 已不需自由图，其单邻点删除的相邻层比较还可推出同一标量界及逐系数非负性。本稿保留标记点和指定前缀，先给出缺失标签恒等式，再按边缘排序把边缘差项与缺失项分开；异权时刻画条件边缘凸包。沿用 [Davies 等](https://arxiv.org/pdf/1508.04675) 从占据率到配分函数的步骤。不主张首创或新的固定大小界。FirstHit.allMaximizers 直接比较同度数、任意非空有限阶图的归一化计数。
+
+**Reported checks** · Local replay: sh verify.sh from a trusted root with native Lean 4.36.0 and Python 3.15.2 on PATH and an exported, nonempty LEAN_PATH of trusted precompiled dependencies (Mathlib manifest fc4f59e577feb1a4956671bc04ac18aaaf8cd842). The local script requires this path. The publisher wrapper prepends . when nonempty, without checking empty or relative components, directories or direct imports. With the path empty or unset it uses lake env; Git dependencies in lakefile.toml may trigger resolution or downloads. That branch was not run. TOOLBIN is not used; lean --version reports but does not enforce a version. python3 -B check.py suppresses bytecode writes, not import paths or startup hooks. No isolation or offline guarantee: enforce network restrictions externally. TeX is a separate cached build. 35 standard-axiom reports; exact regression passed. FirstHit.question11, realizes and allMaximizers cover normalization, attainment and equality across orders, including degree zero. weightedMaximizers addresses positive activity. labelIdentity and markedStrict certify marked losses. Sorting, the marginal hull, polynomial recursion and layer bridge remain paper proofs.
+
+[Source · Sah–Sawhney–Stoner–Zhao · Inventiones mathematicae 221 (2020), 665–711](https://doi.org/10.1007/s00222-020-00956-9)
+
+[Source · Author version v3, §1.1, Question 1.1, pp. 1–2](https://arxiv.org/pdf/1809.09462v3#page=1)
+
+[Source · J. Kahn · bipartite entropy bound, Combin. Probab. Comput. 10 (2001), 219–237](https://doi.org/10.1017/S0963548301004631)
+
+[Source · Zhao · Combinatorics, Probability and Computing 19 (2010), 315–320, including Kahn's bipartite bound](https://arxiv.org/pdf/0909.3354)
+
+[Source · Y. Zhao · American Mathematical Monthly 124 (2017), 827–843, §7 pp. 838–839, second proof of Theorem 7.2 (Perkins), (11)–(12)](https://yufeizhao.com/research/extremal-regular-graphs.pdf#page=12)
+
+[Source · Davies–Jenssen–Perkins–Roberts · Theorem 1 and equation (6)](https://arxiv.org/pdf/1508.04675)
+
+[Source · Sah–Sawhney–Stoner–Zhao · irregular graph extension, Theorems 1.2 and 1.5, pp. 2–3](https://arxiv.org/pdf/1805.04021v3#page=2)
+
+[Source · Davies–Jenssen–Perkins–Roberts · stability via occupancy](https://arxiv.org/pdf/1704.07784)
+
+[Source · Mani–Mittal · fixed-size comparison, Hexagon 2612.02552v1](https://hexagonmath.org/pdf/2612.02552v1)
+
+[Source · Fixed-size comparison · separate public formalization](https://github.com/cosecantai/kahns-conjecture)
+
+[Source · Bach · Lovász extension, Chapter 3](https://arxiv.org/abs/1111.6453)
 
 ## Left and right turns in path compression: a top-down proof of the inverse-Ackermann bound
 

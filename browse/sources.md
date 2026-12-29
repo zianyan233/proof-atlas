@@ -19,6 +19,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [graph-sandwich-csp-undecidable](../data/records/graph-sandwich-csp-undecidable.json)
 - [graph-sandwich-tractability](../data/records/graph-sandwich-tractability.json)
 
+[Source](https://arxiv.org/pdf/1809.09462v3)
+
+- [inventiones-first-hit-independent-sets](../data/records/inventiones-first-hit-independent-sets.json)
+- [non-ferromagnetic-clique-maximizing-model](../data/records/non-ferromagnetic-clique-maximizing-model.json)
+
 [Source](https://arxiv.org/pdf/2206.05080v3)
 
 - [triply-exponential-cq-bases](../data/records/triply-exponential-cq-bases.json)
