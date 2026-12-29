@@ -2,7 +2,7 @@
 
 # Learning theory & statistics · 学习理论与统计
 
-34 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+35 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A direct comparison for instance-optimal identity testing
 
@@ -177,6 +177,34 @@ Yuanhongde Wang
 **Reported checks** · Lean 4.33.1 and Mathlib check the minimax comparison polynomial ≤ exponential ≤ full, and the conditional equality under a polynomial benchmark or scaled interpolation. The paper proves the interpolation step and the positive-integer extension. Exact rational tests supplement the proof.
 
 [Source · COLT 2026 · Xie, §5, exponential sums (PDF p. 13)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/xie26a/xie26a.pdf#page=13)
+
+## Exponential time to reach equilibrium in OMWU with a fixed payoff alphabet
+
+固定收益字母表下乐观乘法权重更新达到均衡所需的指数时间
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/itcs-omwu-finite-alphabet) · [Record](../data/records/itcs-omwu-finite-alphabet.json) · [PDF](https://github.com/zianyan233/itcs-omwu-finite-alphabet/blob/a5c5097673a0e82b3cc7436c625316ff7e1e4155/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/itcs-omwu-finite-alphabet/tree/a5c5097673a0e82b3cc7436c625316ff7e1e4155)
+
+Yuanhongde Wang
+
+Another proof of the known negative uniform strategy-distance result for [Daskalakis and Panageas, ITCS 2019, §5, p. 27:12](https://drops.dagstuhl.de/storage/00lipics/lipics-vol124-itcs2019/LIPIcs.ITCS.2019.27/LIPIcs.ITCS.2019.27.pdf#page=12); compare [Lazarsfeld et al., Theorem 5.1](https://arxiv.org/pdf/2605.13242v2#page=79). This argument uses paired log odds of one player rather than coupled thresholds in a horizon-dependent two-action game. With repeated uniform initialization, exact exponential OMWU and any game-dependent constant step in (0,1), for every d ≥ 4 a d-by-d zero-sum game with fixed payoff alphabet misses the unique fully mixed solution by more than 0.1 through 2^(d−4) updates. With unrestricted bounded rational entries there is no finite uniform hitting time at tolerance 0.1 even for fixed d ≥ 4. Not a duality-gap or average-case bound, nor an exact per-instance asymptotic. For unrestricted bounded N-by-M games with unique solution, the supremum over games of the step-optimized best and last strategy errors at every finite horizon is exactly 4−2/N−2/M (sum of the two ℓ1 distances).
+
+[Daskalakis 与 Panageas，ITCS 2019，§5，第 27:12 页](https://drops.dagstuhl.de/storage/00lipics/lipics-vol124-itcs2019/LIPIcs.ITCS.2019.27/LIPIcs.ITCS.2019.27.pdf#page=12) 策略距离一致速率问题的已知否定结论之另一证明，参见 [Lazarsfeld 等定理 5.1](https://arxiv.org/pdf/2605.13242v2#page=79)。本证明用单方配对对数比替代依赖时域的两行动例中的双方阈值传递。重复均匀初值、精确指数 OMWU、任取逐局常步长 0<η<1，每个 d≥4 都存在固定收益字母表的 d 阶零和博弈，在 2^(d−4) 次更新内到唯一完全混合均衡的误差始终大于 0.1。允许任意有界有理收益时，固定 d≥4 也无容差 0.1 的有限一致到达时间。非对偶间隙、平均情形或每个实例的渐近等价式。对有唯一解、收益有界而不限格点的 N×M 博弈，每个有限时域内逐局优化常步长后，最佳与末次策略误差（双方 ℓ1 距离之和）在博弈上的上确界均恰为 4−2/N−2/M。
+
+**Reported checks** · Lean 4.36.0 with prebuilt Mathlib; 22 standard-axiom reports. The matrix formula for the row update exponent, fixed alphabet, normalized row trajectory for arbitrary opponent distributions, target left equations, paired log obstruction and joint strategy error through the stated horizon are formalized. Saddle-point identification and uniqueness, coupled specialization, encoding and exact unrestricted rate are paper arguments. Requires a trusted installed compiler and a nonempty compiled library path. Independent rational regression: 63 cases. Typesetting is separate.
+
+[Source · Daskalakis and Panageas · ITCS 2019, LIPIcs 124, 27:1–27:18](https://doi.org/10.4230/LIPIcs.ITCS.2019.27)
+
+[Source · Section 5, p. 27:12 · convergence time](https://drops.dagstuhl.de/storage/00lipics/lipics-vol124-itcs2019/LIPIcs.ITCS.2019.27/LIPIcs.ITCS.2019.27.pdf#page=12)
+
+[Source · Section 4, p. 27:11 · strategy error](https://drops.dagstuhl.de/storage/00lipics/lipics-vol124-itcs2019/LIPIcs.ITCS.2019.27/LIPIcs.ITCS.2019.27.pdf#page=11)
+
+[Source · Lazarsfeld et al. · Theorem 5.1 and Appendix K](https://arxiv.org/pdf/2605.13242v2#page=79)
+
+[Source · Zou · Theorems 1 and 2, duality gap and multiblock construction](https://arxiv.org/pdf/2612.26146v2#page=6)
+
+[Source · Wei–Lee–Zhang–Luo · ICLR 2021, Theorem 3, game-dependent linear rate](https://arxiv.org/pdf/2006.09517#page=6)
+
+[Source · Daskalakis and Panageas · revised author version v5, appendix correction](https://arxiv.org/abs/1807.04252v5)
 
 ## Fictitious play with a dense extra row: paying for ties by tracking priority
 
