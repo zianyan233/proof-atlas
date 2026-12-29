@@ -2,7 +2,7 @@
 
 # Fair division & allocation · 公平分配与资源配置
 
-19 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+18 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Polynomial-Time 5/6-EPMMS Algorithm and Improved Simultaneous PMMS–EFX Guarantees
 
@@ -83,24 +83,6 @@ Yuanhongde Wang
 Formalizes additive chores `IsEFX`/`AllEFX`, Zero-Row Lemma, `efx_acyclic_envy`, 5-case `efx_insertion_shared_cheapest`, full canonical reduction `efx_of_canonical_alt`, `badUnpruned_iff_badPruned`, `SplitTree`/`tree_sound`, `zhang16_implies_alt_rev`, rational Farkas checker, and conditional `efx_3_9_from_verified_tree` (`0` sorry, standard axioms only). Base case $m=8$ and 16,740-leaf QF\_LRA refutations (`417.05s` 7-layer audit `ALL_PASSED: true`) are externally discharged by both `Z3` and `cvc5 --check-proofs`; `companion_studies/` holds separate $m \in \{9..12\}$ counterexample search, cubic lower bounds, and `<3`-EFX experiments.
 
 形式化加性坏物 `IsEFX`/`AllEFX`、零行引理、`efx_acyclic_envy`、5 情况插入引理 `efx_insertion_shared_cheapest`、完整规范化归约 `efx_of_canonical_alt`、剪枝等价 `badUnpruned_iff_badPruned`、`SplitTree`/`tree_sound`、`zhang16_implies_alt_rev`、有理数 Farkas 检查器及条件主定理 `efx_3_9_from_verified_tree`（零 `sorry`，仅标准公理）。基础情况 $m=8$ 与 16,740 叶 QF\_LRA 树（`417.05s` 七层审计 `ALL_PASSED: true`）由 `Z3` 与 `cvc5 --check-proofs` 外部验证；`companion_studies/` 另附 $m \in \{9..12\}$ 搜寻、三次下界及 `<3`-EFX 实验分析。
-
-## How much envy can independent allocation rules avoid? First receipts, exchange cycles and two monotonicity guarantees
-
-独立分配规则能避免多少嫉妒？首次获配、交换环与两种单调性
-
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-independent-allocation-first-receipts) · [Record](../data/records/dagstuhl-independent-allocation-first-receipts.json) · [PDF](https://github.com/zianyan233/dagstuhl-independent-allocation-first-receipts/blob/ba0df7de15b0991f029f84f690d7feea7ea037c9/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-independent-allocation-first-receipts/tree/ba0df7de15b0991f029f84f690d7feea7ea037c9)
-
-Yuanhongde Wang
-
-Independent preprint motivated by [Peters, Dagstuhl 24401 §4.5, p. 163](https://doi.org/10.4230/DagRep.14.9.145). Characterizes the optimal EFk budget under category locality, proportional within-category values, Pareto efficiency and resource monotonicity. The construction also gives population monotonicity. Not a resolution on unrestricted additive profiles.
-
-受 Peters 在 Dagstuhl 24401 §4.5 所提方向启发。在类别独立、类内按比例赋值的模型下，刻画帕累托最优与资源单调规则的最小 EFk 删除预算；构造还满足人口单调性。不是一般加性估值问题的全解。
-
-**Reported checks** · Lean 4.37.0 Std, ten axiom reports for load domination and local fairness/obstruction lemmas. The classification, cycle argument and profile corollary are paper proofs. Finite Python regression: 5625 template-profile tests.
-
-[Source · Dominik Peters, Dagstuhl Reports 14(9), §4.5, p. 163](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume14/issue09/24401/DagRep.14.9.145/DagRep.14.9.145.pdf#page=19)
-
-[Source · Chakraborty, Schmidt-Kraepelin and Suksompong, Artificial Intelligence 301, 103578](https://doi.org/10.1016/j.artint.2021.103578)
 
 ## Non-Excludable Truthful Cake Sharing Beyond Position-Obliviousness
 
