@@ -23,7 +23,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/acta-complete-monotonicity-double-zero",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25740821"
+  ],
   "claims": [],
   "revision": "6b54fc103abf711ecac3eec3cf1985d21ff91fa1"
 }
