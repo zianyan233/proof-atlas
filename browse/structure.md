@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-17 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+18 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -265,3 +265,21 @@ Yuanhongde Wang
 Selected algebraic or finite checks only. The general argument is on paper.
 
 局部代数引理或有限实例核验；一般论证依赖纸面证明。
+
+## Unbounded isometric Ramsey numbers for ℓ₁
+
+ℓ₁ 等距 Ramsey 保证无界
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-isometric-ramsey-l1) · [Record](../data/records/annals-isometric-ramsey-l1.json) · [PDF](https://github.com/zianyan233/annals-isometric-ramsey-l1/blob/5579400960d49d59591a32e656d7e99ea0caf07b/paper/main.pdf) · [Tree · 5 Lean](https://github.com/zianyan233/annals-isometric-ramsey-l1/tree/5579400960d49d59591a32e656d7e99ea0caf07b)
+
+Yuanhongde Wang
+
+[Bartal–Linial–Mendel–Naor, p. 648, after Theorem 1.8](https://annals.math.princeton.edu/wp-content/uploads/annals-v162-n2-p02.pdf#page=6). Every sufficiently large finite metric has an isometric ℓ₁ subset of any prescribed size. The paper gives a lower bound of order (log log log n)^(1/8); the sharp growth rate is not determined.
+
+[原文第 648 页定理 1.8 后](https://annals.math.princeton.edu/wp-content/uploads/annals-v162-n2-p02.pdf#page=6)的等距 Ramsey 界。任意有限度量均有随规模发散的 ℓ₁ 等距子集保证。纸面给出三重对数的 1/8 次幂下界；未确定最优阶。
+
+**Reported checks** · Lean 4.36.0: Atlas.isometric_ramsey proves the full unboundedness statement by a separate finite Ramsey argument. Five modules and six standard-axiom checks. The rate, dimension estimate and comparison upper bound are on paper only.
+
+[Source · Annals of Mathematics 162 (2005), 643–709 · §1.1, p. 648, unnumbered question after Theorem 1.8](https://annals.math.princeton.edu/wp-content/uploads/annals-v162-n2-p02.pdf#page=6)
+
+[Source · Publication record · On metric Ramsey-type phenomena](https://doi.org/10.4007/annals.2005.162.643)
