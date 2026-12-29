@@ -9,6 +9,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [acta-complete-monotonicity-double-zero](../data/records/acta-complete-monotonicity-double-zero.json)
 - [scott-sokal-clique-duality](../data/records/scott-sokal-clique-duality.json)
 
+[Source](https://arxiv.org/abs/2505.11721v3)
+
+- [baranski-relative-dimension-gap](../data/records/baranski-relative-dimension-gap.json)
+- [dimension-gaps-beyond-self-affine-sponges](../data/records/dimension-gaps-beyond-self-affine-sponges.json)
+
 [Source](https://arxiv.org/html/2510.09128v2)
 
 - [graph-sandwich-csp-undecidable](../data/records/graph-sandwich-csp-undecidable.json)
@@ -46,6 +51,21 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [mnw-positive-set-rat-degree](../data/records/mnw-positive-set-rat-degree.json)
 - [stable-matching-cycle-rat-bounds](../data/records/stable-matching-cycle-rat-bounds.json)
 - [volatile-priority-round-robin-rat-degree](../data/records/volatile-priority-round-robin-rat-degree.json)
+
+[Source](https://d-nb.info/1132306523/34)
+
+- [baranski-relative-dimension-gap](../data/records/baranski-relative-dimension-gap.json)
+- [dimension-gaps-beyond-self-affine-sponges](../data/records/dimension-gaps-beyond-self-affine-sponges.json)
+
+[Source](https://doi.org/10.1007/s00222-017-0725-5)
+
+- [baranski-relative-dimension-gap](../data/records/baranski-relative-dimension-gap.json)
+- [dimension-gaps-beyond-self-affine-sponges](../data/records/dimension-gaps-beyond-self-affine-sponges.json)
+
+[Source](https://doi.org/10.1007/s00222-025-01395-0)
+
+- [baranski-relative-dimension-gap](../data/records/baranski-relative-dimension-gap.json)
+- [dimension-gaps-beyond-self-affine-sponges](../data/records/dimension-gaps-beyond-self-affine-sponges.json)
 
 [Source](https://doi.org/10.1090/jams/1030)
 

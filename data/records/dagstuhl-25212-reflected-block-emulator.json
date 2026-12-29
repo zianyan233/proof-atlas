@@ -1,0 +1,33 @@
+{
+  "id": "dagstuhl-25212-reflected-block-emulator",
+  "topic": "structure",
+  "title": "Sharing edges across reflected blocks: sparse emulators for two sides of a square",
+  "zh": "反射分块与共享边：正方形两条对边的稀疏距离模拟图",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Hung Le, Seminar 25212, §5.7, final question](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue05/25212/DagRep.15.5.134/DagRep.15.5.134.pdf#page=17). On opposite sides of the unit square, with n terminals per side spaced √ε apart and arbitrary starting positions, a positive undirected graph with abstract auxiliary vertices uses O(n^(7/4)) edges. It preserves same-side distances exactly and incurs between zero and ε additive error across sides. No bound of this order for arbitrary planar inputs or optimality claim.",
+  "scope_zh": "[Hung Le，25212 §5.7 末问](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue05/25212/DagRep.15.5.134/DagRep.15.5.134.pdf#page=17)。单位正方形两对边各 n 个间距 √ε 的点，两排起点无须对齐。正权无向图允许非几何辅助点，O(n^(7/4)) 条边即足够；同侧距离准确，跨侧加性误差在 [0,ε] 内。不主张任意平面点集上同阶或最优。",
+  "verification": "Lean 4.36.0 and local Mathlib: 13 axiom reports for the midpoint and crossing estimates, detour inequalities, safe concatenation and conditional edge accounting. Batching, finite graph construction, walk decomposition and Theorem 1 as a whole are on paper. Rational regression tests include a parity-deletion control.",
+  "sources": [
+    {
+      "label": "Hung Le · Dagstuhl Reports 15(5), Seminar 25212, §5.7 p. 150, final unnumbered question",
+      "url": "https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue05/25212/DagRep.15.5.134/DagRep.15.5.134.pdf#page=17"
+    },
+    {
+      "label": "Le and Solomon · Truly optimal Euclidean spanners, SIAM J. Comput. 54(4)",
+      "url": "https://doi.org/10.1137/20M1317906"
+    },
+    {
+      "label": "Fung and Tóth · Bichromatic geometric spanners, §4.1 (different terminal metric)",
+      "url": "https://arxiv.org/pdf/2607.10062"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/dagstuhl-25212-reflected-block-emulator",
+  "doi": [],
+  "claims": [],
+  "revision": "30cecd820be6cd65b443d3f9ee3359aa652af9df"
+}

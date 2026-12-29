@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-21 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+23 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -180,6 +180,28 @@ Yuanhongde Wang
 
 [Source · SODA 2026 · Doron-Arad, Kulik and Shachnai, full version §6, “Monotone Local Search”, p. 31 (PDF p. 33)](https://arxiv.org/pdf/2412.02217v2#page=33)
 
+## Dimension gaps beyond self-affine sponges
+
+自仿射海绵之外的维数间隙
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dimension-gaps-beyond-self-affine-sponges) · [Record](../data/records/dimension-gaps-beyond-self-affine-sponges.json) · [PDF](https://github.com/zianyan233/dimension-gaps-beyond-self-affine-sponges/blob/6c0331f8d31ac1463e8ff4f98ad3fdcff40e4a34/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dimension-gaps-beyond-self-affine-sponges/tree/6c0331f8d31ac1463e8ff4f98ad3fdcff40e4a34)
+
+Yuanhongde Wang
+
+[Das–Simmons, Questions 9.4, p. 131](https://d-nb.info/1132306523/34#page=47). In every dimension at least three there are real-analytic expanding repellers that are not finite self-affine attractors, with a log-periodic law of dimension strictly above the supremum over invariant probabilities. The gap survives sparse couplings and small triangular perturbations preserving symbolic projections. No general variational formula is claimed.
+
+[Das–Simmons，Questions 9.4，第131页](https://d-nb.info/1132306523/34#page=47)。在每一维 d≥3 构造实解析膨胀排斥子，其集合不是任何有限自仿射吸引子。对数周期乘积律的维数严格超过所有不变概率测度的维数上确界。稀疏耦合和保持符号投影的小三角扰动均保留间隙；不声称一般变分公式。
+
+**Reported checks** · Lean 4.36.0 with Mathlib; sh verify.sh with compiled dependencies on LEAN_PATH. Twelve standard axiom reports. Chord.compare proves a finite comparison from increment and terminal data. Coding.gap and Coding.residualGap prove Hausdorff-dimension transfer and density given compatible Hölder maps, a reference margin and open observation tests. Constructing these inputs, sparse coupling and the exclusions of affine models are paper proofs. Seven-page offline TeX build.
+
+[Source · Das and Simmons, Invent. Math. 210 (2017), 85–134, §9 Questions 9.4, p. 131](https://d-nb.info/1132306523/34#page=47)
+
+[Source · Original article](https://doi.org/10.1007/s00222-017-0725-5)
+
+[Source · Correction: scope of Theorems 2.7–2.11 and 2.15](https://doi.org/10.1007/s00222-025-01395-0)
+
+[Source · Barral and Brunet, related inhomogeneous measures in fractal percolation](https://arxiv.org/abs/2505.11721v3)
+
 ## Distortion of Heisenberg word balls
 
 海森堡字度量球的失真
@@ -287,6 +309,26 @@ Yuanhongde Wang
 **Reported checks** · Lean 4.33.1 checks the nonzero scalar two-point criterion, its weighted coordinate pullback, and the conditional refined bound and converse. The proof of complex splitting is included. The Specht-module construction of the splitting data, the positive-semidefinite and Toeplitz criteria, and sharpness remain paper proofs. Five axiom reports use only standard axioms; exact checks include 4,007 rational planes.
 
 [Source · JAMS Early View · Karp–Purbhoo, §5.6, Problem 5.28 (authors’ v2, p. 69)](https://arxiv.org/pdf/2309.04645v2#page=69)
+
+## Sharing edges across reflected blocks: sparse emulators for two sides of a square
+
+反射分块与共享边：正方形两条对边的稀疏距离模拟图
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-25212-reflected-block-emulator) · [Record](../data/records/dagstuhl-25212-reflected-block-emulator.json) · [PDF](https://github.com/zianyan233/dagstuhl-25212-reflected-block-emulator/blob/30cecd820be6cd65b443d3f9ee3359aa652af9df/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-25212-reflected-block-emulator/tree/30cecd820be6cd65b443d3f9ee3359aa652af9df)
+
+Yuanhongde Wang
+
+[Hung Le, Seminar 25212, §5.7, final question](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue05/25212/DagRep.15.5.134/DagRep.15.5.134.pdf#page=17). On opposite sides of the unit square, with n terminals per side spaced √ε apart and arbitrary starting positions, a positive undirected graph with abstract auxiliary vertices uses O(n^(7/4)) edges. It preserves same-side distances exactly and incurs between zero and ε additive error across sides. No bound of this order for arbitrary planar inputs or optimality claim.
+
+[Hung Le，25212 §5.7 末问](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue05/25212/DagRep.15.5.134/DagRep.15.5.134.pdf#page=17)。单位正方形两对边各 n 个间距 √ε 的点，两排起点无须对齐。正权无向图允许非几何辅助点，O(n^(7/4)) 条边即足够；同侧距离准确，跨侧加性误差在 [0,ε] 内。不主张任意平面点集上同阶或最优。
+
+**Reported checks** · Lean 4.36.0 and local Mathlib: 13 axiom reports for the midpoint and crossing estimates, detour inequalities, safe concatenation and conditional edge accounting. Batching, finite graph construction, walk decomposition and Theorem 1 as a whole are on paper. Rational regression tests include a parity-deletion control.
+
+[Source · Hung Le · Dagstuhl Reports 15(5), Seminar 25212, §5.7 p. 150, final unnumbered question](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue05/25212/DagRep.15.5.134/DagRep.15.5.134.pdf#page=17)
+
+[Source · Le and Solomon · Truly optimal Euclidean spanners, SIAM J. Comput. 54(4)](https://doi.org/10.1137/20M1317906)
+
+[Source · Fung and Tóth · Bichromatic geometric spanners, §4.1 (different terminal metric)](https://arxiv.org/pdf/2607.10062)
 
 ## Single-Exponential Algorithms for Ulam k-Median
 

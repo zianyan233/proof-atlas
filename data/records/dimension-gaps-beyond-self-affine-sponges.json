@@ -1,0 +1,37 @@
+{
+  "id": "dimension-gaps-beyond-self-affine-sponges",
+  "topic": "structure",
+  "title": "Dimension gaps beyond self-affine sponges",
+  "zh": "自仿射海绵之外的维数间隙",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Das–Simmons, Questions 9.4, p. 131](https://d-nb.info/1132306523/34#page=47). In every dimension at least three there are real-analytic expanding repellers that are not finite self-affine attractors, with a log-periodic law of dimension strictly above the supremum over invariant probabilities. The gap survives sparse couplings and small triangular perturbations preserving symbolic projections. No general variational formula is claimed.",
+  "scope_zh": "[Das–Simmons，Questions 9.4，第131页](https://d-nb.info/1132306523/34#page=47)。在每一维 d≥3 构造实解析膨胀排斥子，其集合不是任何有限自仿射吸引子。对数周期乘积律的维数严格超过所有不变概率测度的维数上确界。稀疏耦合和保持符号投影的小三角扰动均保留间隙；不声称一般变分公式。",
+  "verification": "Lean 4.36.0 with Mathlib; sh verify.sh with compiled dependencies on LEAN_PATH. Twelve standard axiom reports. Chord.compare proves a finite comparison from increment and terminal data. Coding.gap and Coding.residualGap prove Hausdorff-dimension transfer and density given compatible Hölder maps, a reference margin and open observation tests. Constructing these inputs, sparse coupling and the exclusions of affine models are paper proofs. Seven-page offline TeX build.",
+  "sources": [
+    {
+      "label": "Das and Simmons, Invent. Math. 210 (2017), 85–134, §9 Questions 9.4, p. 131",
+      "url": "https://d-nb.info/1132306523/34#page=47"
+    },
+    {
+      "label": "Original article",
+      "url": "https://doi.org/10.1007/s00222-017-0725-5"
+    },
+    {
+      "label": "Correction: scope of Theorems 2.7–2.11 and 2.15",
+      "url": "https://doi.org/10.1007/s00222-025-01395-0"
+    },
+    {
+      "label": "Barral and Brunet, related inhomogeneous measures in fractal percolation",
+      "url": "https://arxiv.org/abs/2505.11721v3"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/dimension-gaps-beyond-self-affine-sponges",
+  "doi": [],
+  "claims": [],
+  "revision": "6c0331f8d31ac1463e8ff4f98ad3fdcff40e4a34"
+}
