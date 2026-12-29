@@ -1,0 +1,29 @@
+{
+  "id": "inventiones-sft-linear-quadratic-gap",
+  "topic": "structure",
+  "title": "A gap between linear and quadratic block growth for shifts of finite type in every dimension",
+  "zh": "任意维有限型子移位在线性与二次块增长之间的空档",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Meyerovitch, §6.5, final paragraph](https://arxiv.org/pdf/0902.0223#page=16). Neither polynomial growth exponent of a nonempty finite-alphabet Z^d SFT lies strictly between one and two. The paper proves the full result; Lean verifies the finite-window cover implication for bounded layers.",
+  "scope_zh": "[Meyerovitch 作者稿 §6.5 末段](https://arxiv.org/pdf/0902.0223#page=16)。任意维非空有限字母表有限型子移位的上下多项式增长指数均不能严格介于 1 和 2。纸面证明完整，Lean 验证有界层的有限窗口覆盖推论。",
+  "verification": "Lean 4.36.0: Key.lean, 11 standard-axiom checks including Gap.finiteWindowCover. The common layer construction, lattice data, scale selection, SFT coding and graph count, and final asymptotics are proved on paper. Six-page PDF built offline with Tectonic.",
+  "sources": [
+    {
+      "label": "Inventiones mathematicae 184 (2011), 567–589 · Tom Meyerovitch",
+      "url": "https://doi.org/10.1007/s00222-010-0296-1"
+    },
+    {
+      "label": "Author version §6.5, p. 16, unnumbered realization target",
+      "url": "https://arxiv.org/pdf/0902.0223#page=16"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/inventiones-sft-linear-quadratic-gap",
+  "doi": [],
+  "claims": [],
+  "revision": "2f7d557f670a8a699f6907203929927477c65f00"
+}

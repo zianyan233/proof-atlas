@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-26 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+27 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -37,6 +37,24 @@ Yuanhongde Wang
 **Reported checks** · Lean 4.33.1 checks the dimension-three existence theorem with six standard-axiom probes. The all-dimensions extension is a paper proof; Python replays finite consistency checks.
 
 [Source · Annals of Mathematics 2024 · Greenfeld and Tao, §10.5, Question 10.7](https://arxiv.org/pdf/2211.15847v3#page=48)
+
+## A gap between linear and quadratic block growth for shifts of finite type in every dimension
+
+任意维有限型子移位在线性与二次块增长之间的空档
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/inventiones-sft-linear-quadratic-gap) · [Record](../data/records/inventiones-sft-linear-quadratic-gap.json) · [PDF](https://github.com/zianyan233/inventiones-sft-linear-quadratic-gap/blob/2f7d557f670a8a699f6907203929927477c65f00/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/inventiones-sft-linear-quadratic-gap/tree/2f7d557f670a8a699f6907203929927477c65f00)
+
+Yuanhongde Wang
+
+[Meyerovitch, §6.5, final paragraph](https://arxiv.org/pdf/0902.0223#page=16). Neither polynomial growth exponent of a nonempty finite-alphabet Z^d SFT lies strictly between one and two. The paper proves the full result; Lean verifies the finite-window cover implication for bounded layers.
+
+[Meyerovitch 作者稿 §6.5 末段](https://arxiv.org/pdf/0902.0223#page=16)。任意维非空有限字母表有限型子移位的上下多项式增长指数均不能严格介于 1 和 2。纸面证明完整，Lean 验证有界层的有限窗口覆盖推论。
+
+**Reported checks** · Lean 4.36.0: Key.lean, 11 standard-axiom checks including Gap.finiteWindowCover. The common layer construction, lattice data, scale selection, SFT coding and graph count, and final asymptotics are proved on paper. Six-page PDF built offline with Tectonic.
+
+[Source · Inventiones mathematicae 184 (2011), 567–589 · Tom Meyerovitch](https://doi.org/10.1007/s00222-010-0296-1)
+
+[Source · Author version §6.5, p. 16, unnumbered realization target](https://arxiv.org/pdf/0902.0223#page=16)
 
 ## A recognizable substitution for a Greenfeld–Tao tiling
 
