@@ -2,7 +2,7 @@
 
 # Graph theory & networks · 图论与网络
 
-31 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+32 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A clique-maximizing model with a negative eigenvalue
 
@@ -185,6 +185,32 @@ Yuanhongde Wang
 **Reported checks** · Lean 4.33.1 checks seven results on the encoding, arc recovery, coherent cuts, the 1 + 2k rank cap, profile counts and semantic compilation. The paper expands the first-order guards, proves the sharper rank bound and applies published Corollary 5.
 
 [Source · LICS 2026 · Bojańczyk et al., Low Rank MSO, §7, Question 28, p. 22:19](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.22/LIPIcs.LICS.2026.22.pdf#page=19)
+
+## Every multiplicity threshold for precoloring extension: Disjoint neighborhoods that meet every cycle of a core
+
+预着色扩张的每一道重数门槛：以互不相交的邻域截断核心中的所有环
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-19271-precoloring-multiplicity) · [Record](../data/records/dagstuhl-19271-precoloring-multiplicity.json) · [PDF](https://github.com/zianyan233/dagstuhl-19271-precoloring-multiplicity/blob/fa212b59832794a8406331c83c16d56005c965e6/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-19271-precoloring-multiplicity/tree/fa212b59832794a8406331c83c16d56005c965e6)
+
+Yuanhongde Wang
+
+[Zsolt Tuza, Dagstuhl Seminar 19271, §4.6, Problem 1, p. 141](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume09/issue06/19271/DagRep.9.6.125/DagRep.9.6.125.pdf#page=17). For every fixed integer t > 1 we construct a polynomially recognizable class of connected graphs on which t-PrExt is in P for any input integer k ≥ 0 and any proper precoloring of an induced subgraph within the bound, but (t+1)-PrExt is NP-complete even at k = 4t+5 with independent pins. The bound counts occurrences of each color in the input only. No hereditary-class claim or solution to Problem 2. The complexity proof is on paper.
+
+[Zsolt Tuza，Dagstuhl 19271，§4.6 问题 1，第 141 页](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume09/issue06/19271/DagRep.9.6.125/DagRep.9.6.125.pdf#page=17)。对每个固定整数 t>1，构造一个可多项式识别的连通图类。每色至多预用 t 次时对任意输入整数 k≥0 及任意诱导子图上的合法预着色有多项式算法；改为 t+1 次即 NP 完全，甚至可固定 k=4t+5 且预着色点独立。重数只限输入。不要求遗传性，不涉及问题 2。完整复杂度证明在正文。
+
+**Reported checks** · Lean 4.36.0 with Std only; 14 axiom reports. Counting from block totals, graph restoration, list elimination along any valid supplied order, extension versus a passing branch under the local hypotheses, and the path and compressed SAT equivalences are formalized. Partition search, derivation of the hypotheses and order, graph assembly, and complexity bounds are on paper. Standard-library Python regression: 39 graphs (33 yes, 6 no). PDF built separately with cached Tectonic.
+
+[Source · Zsolt Tuza · Dagstuhl Reports 9(6), Seminar 19271, §4.6, Problem 1, p. 141](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume09/issue06/19271/DagRep.9.6.125/DagRep.9.6.125.pdf#page=17)
+
+[Source · Graph Colouring: from Structure to Algorithms, 125–142 (2019)](https://doi.org/10.4230/DagRep.9.6.125)
+
+[Source · Biró, Hujter &amp; Tuza · interval graphs, Theorems 4.1 and 5.1](https://doi.org/10.1016/0012-365X%2892%2990646-W)
+
+[Source · Hujter &amp; Tuza · bipartite list simulation, Lemmas 2.2–2.4](https://math.bme.hu/~hujter/prext2.pdf#page=3)
+
+[Source · Chlebíková &amp; Jansen · degeneracy and safe elimination](https://doi.org/10.1016/j.disc.2005.12.049)
+
+[Source · Marx · chordal graphs, Theorem 4.1](https://www.cs.bme.hu/~dmarx/papers/marx-chordal-prext.pdf)
 
 ## Exact Global Minimum Cut in Directed Graphs with Truly Subquadratic Cut Queries
 
