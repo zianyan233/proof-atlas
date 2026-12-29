@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-37 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+38 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -713,6 +713,30 @@ Another proof of the known exponential-order theorem [Boker–Kupferman, Theorem
 [Source · Upper construction · Theorem 3.6, A:8](https://www.cs.utexas.edu/~tocl/a/tocl-2011-0009-boker.pdf#page=8)
 
 [Source · Boker and Kupferman · LICS 2009, 245–254](https://faculty.runi.ac.il/udiboker/files/coingbuchi.pdf)
+
+## Two determinant transversals for progression-free sets modulo four
+
+模四无三项等差数列集的双重行列式配对证明
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-clp-parity-pivot-pairing) · [Record](../data/records/annals-clp-parity-pivot-pairing.json) · [PDF](https://github.com/zianyan233/annals-clp-parity-pivot-pairing/blob/47a680db535c82e959b178038bf72e1b81729a85/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-clp-parity-pivot-pairing/tree/47a680db535c82e959b178038bf72e1b81729a85)
+
+Yuanhongde Wang
+
+Another proof of the known [Croot–Lev–Pach Theorem 1, p. 332](https://annals.math.princeton.edu/wp-content/uploads/annals-v185-n1-p07-p.pdf#page=2). For every n ≥ 1 and every subset of (ℤ/4ℤ)ⁿ with no pairwise distinct a,b,c satisfying a+b=2c, the exact original entropy bound holds. Two determinant transversals assign distinct parity pivots and pair fibre pivots, without regularization or Cartesian powers. The ordered version and finite coefficient estimate are additional paper results. No claim of optimality or priority.
+
+已知定理的另一证明：[Croot–Lev–Pach 定理 1，第 332 页](https://annals.math.princeton.edu/wp-content/uploads/annals-v185-n1-p07-p.pdf#page=2)。对每个 n≥1，凡 (ℤ/4ℤ)ⁿ 中无两两互异 a,b,c 满足 a+b=2c 的子集，均得原文精确熵上界。先给各奇偶类分配互异主元，再配对类内主元，不需等大化或取笛卡尔幂。不同列序推广和有限系数界为纸面附加结论。不声称最优或首次证明。
+
+**Reported checks** · Lean 4.36.0 with Mathlib, eleven standard-axiom reports. Budget.clp_theorem_1 proves the original bound and attainment of its entropy maximum, including n=0. Ordered tails for independent orders, the finite coefficient corollary and its asymptotic estimate are on paper. Python checks every subset through n=2.
+
+[Source · Croot–Lev–Pach, Annals of Mathematics 185 (2017), 331–337, Theorem 1](https://doi.org/10.4007/annals.2017.185.1.7)
+
+[Source · Definition and Theorem 1, pp. 331–332](https://annals.math.princeton.edu/wp-content/uploads/annals-v185-n1-p07-p.pdf#page=2)
+
+[Source · Petrov–Pohoata, Israel Journal of Mathematics 236 (2020), 345–363, group ring proof](https://doi.org/10.1007/s11856-020-1977-0)
+
+[Source · Petrov–Pohoata, preprint Section 4, Theorem 4.1](https://arxiv.org/pdf/1805.05549#page=6)
+
+[Source · CslibFrontier, CrootLevPach module](https://www.cslib.io/cslib-frontier/CslibFrontier/Foundations/Combinatorics/Additive/EllenbergGijswijtCapSetAndNaslundSawin/CrootLevPach.html)
 
 ## Two Rare Distances for Fifteen and Sixteen Points in the Plane (Erdős Problem #132)
 

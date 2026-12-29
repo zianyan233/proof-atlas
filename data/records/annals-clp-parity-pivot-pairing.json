@@ -1,0 +1,41 @@
+{
+  "id": "annals-clp-parity-pivot-pairing",
+  "topic": "structure",
+  "title": "Two determinant transversals for progression-free sets modulo four",
+  "zh": "模四无三项等差数列集的双重行列式配对证明",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Another proof of the known [Croot–Lev–Pach Theorem 1, p. 332](https://annals.math.princeton.edu/wp-content/uploads/annals-v185-n1-p07-p.pdf#page=2). For every n ≥ 1 and every subset of (ℤ/4ℤ)ⁿ with no pairwise distinct a,b,c satisfying a+b=2c, the exact original entropy bound holds. Two determinant transversals assign distinct parity pivots and pair fibre pivots, without regularization or Cartesian powers. The ordered version and finite coefficient estimate are additional paper results. No claim of optimality or priority.",
+  "scope_zh": "已知定理的另一证明：[Croot–Lev–Pach 定理 1，第 332 页](https://annals.math.princeton.edu/wp-content/uploads/annals-v185-n1-p07-p.pdf#page=2)。对每个 n≥1，凡 (ℤ/4ℤ)ⁿ 中无两两互异 a,b,c 满足 a+b=2c 的子集，均得原文精确熵上界。先给各奇偶类分配互异主元，再配对类内主元，不需等大化或取笛卡尔幂。不同列序推广和有限系数界为纸面附加结论。不声称最优或首次证明。",
+  "verification": "Lean 4.36.0 with Mathlib, eleven standard-axiom reports. Budget.clp_theorem_1 proves the original bound and attainment of its entropy maximum, including n=0. Ordered tails for independent orders, the finite coefficient corollary and its asymptotic estimate are on paper. Python checks every subset through n=2.",
+  "sources": [
+    {
+      "label": "Croot–Lev–Pach, Annals of Mathematics 185 (2017), 331–337, Theorem 1",
+      "url": "https://doi.org/10.4007/annals.2017.185.1.7"
+    },
+    {
+      "label": "Definition and Theorem 1, pp. 331–332",
+      "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v185-n1-p07-p.pdf#page=2"
+    },
+    {
+      "label": "Petrov–Pohoata, Israel Journal of Mathematics 236 (2020), 345–363, group ring proof",
+      "url": "https://doi.org/10.1007/s11856-020-1977-0"
+    },
+    {
+      "label": "Petrov–Pohoata, preprint Section 4, Theorem 4.1",
+      "url": "https://arxiv.org/pdf/1805.05549#page=6"
+    },
+    {
+      "label": "CslibFrontier, CrootLevPach module",
+      "url": "https://www.cslib.io/cslib-frontier/CslibFrontier/Foundations/Combinatorics/Additive/EllenbergGijswijtCapSetAndNaslundSawin/CrootLevPach.html"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/annals-clp-parity-pivot-pairing",
+  "doi": [],
+  "claims": [],
+  "revision": "47a680db535c82e959b178038bf72e1b81729a85"
+}
