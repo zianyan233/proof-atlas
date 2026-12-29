@@ -2,7 +2,7 @@
 
 # Social choice & matching · 社会选择与匹配
 
-18 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+19 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## An 11/8-Approximation and Exact Certificates for Strategyproof Facility Location on a Circle
 
@@ -79,6 +79,34 @@ Pareto-optimal individually rational coalition partitions can be constructed in 
 回答 IJCAI 2026 第 5 篇 §4 的三个无差别偏好参数：标记少量例外代理和联盟即可固定参数求解帕累托最优分组；并列宽度三的困难性注明已有出处。
 
 **Reported checks** · 14 Lean 4.33.1 modules and 84 standard-only reports verify prefix feasibility, exact counting and Pareto optimality. Independent clean Lean and exact Python replay passed; computation and source hardness are justified in the paper.
+
+## How many item counts certify bundle choice? Another proof of transitive rationalizability
+
+物品联合计数能否检验组合选择？传递可理性化的另一证明
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/jet-bundle-counts-interaction-degree) · [Record](../data/records/jet-bundle-counts-interaction-degree.json) · [PDF](https://github.com/zianyan233/jet-bundle-counts-interaction-degree/blob/a030f175e802a2485a448dc97516096d42cf710c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jet-bundle-counts-interaction-degree/tree/a030f175e802a2485a448dc97516096d42cf710c)
+
+Yuanhongde Wang
+
+Another proof for the known [Alva question, author p. 3](https://samsonalva.com/WARP.pdf#page=3), not a first solution. For single-valued choice on every subset of any nonempty item set, unique-greatest transitive rationalization is equivalent to this test for every finite list of menus and every integer k ≥ 0: if fewer than 2^k distinct bundles win, any feasible replacements preserving joint counts through order k must leave each row unchanged. Unlike [jet-private-bundles-crown-width](https://github.com/zianyan233/jet-private-bundles-crown-width), the proof uses signed frequencies and binary marginal support. For n,D ≥ 1, among transitively rationalizable rules on n items with at most D different winning bundles, the sharp worst-case interaction degree is min(n, 1 + floor(log₂ D)).
+
+对已知的 [Alva 问题，作者稿第3页](https://samsonalva.com/WARP.pdf#page=3) 给出另一证明，并非首解。任意非空物品集的所有子菜单上，单值选择具有唯一最大元意义下的传递理性化，当且仅当对每个整数 k≥0 和任何有限记录，若不同赢家少于 2^k 种，保持至 k 阶物品联合计数的逐行可行替换必不改变任何行。区别于 [jet-private-bundles-crown-width](https://github.com/zianyan233/jet-private-bundles-crown-width)，本稿使用带符号频数与二元边际支撑。对 n,D≥1，在 n 项、至多 D 种赢家的传递可理性化规则中，最坏情形所需交互次数恰为 min(n, 1 + floor(log₂ D))。
+
+**Reported checks** · Lean 4.36.0, Std only, eight axiom reports. Theorem 1 in both directions for arbitrary item types, integer recovery, and reflexivity and antisymmetry of the constructed relation. Real weights, linear extension and the sharp interaction degree (Theorem 3) are paper arguments. Independent exact checks on three-item rules and 36 parity examples. TeX is built separately.
+
+[Source · Samson Alva · Journal of Economic Theory 173 (2018), 320–333](https://doi.org/10.1016/j.jet.2017.11.007)
+
+[Source · Alva, author version p. 3, unnumbered question before Related Literature; model pp. 5 and 7](https://samsonalva.com/WARP.pdf#page=3)
+
+[Source · Yi-You Yang · Rationalizable choice functions · Games and Economic Behavior 123 (2020), 120–126](https://doi.org/10.1016/j.geb.2020.07.003)
+
+[Source · Same question, different proof · jet-private-bundles-crown-width](https://github.com/zianyan233/jet-private-bundles-crown-width)
+
+[Source · Thomas Kahle · Neighborliness of Marginal Polytopes, Lemma 9](https://arxiv.org/pdf/0809.0786#page=4)
+
+[Source · Gonczarowski, Kominers &amp; Shorrer · Theoretical Economics 20 (2025), §3, Theorem 3](https://doi.org/10.3982/TE5878)
+
+[Source · Kahle · Erratum to Neighborliness of marginal polytopes (2012)](https://doi.org/10.1007/s13366-011-0020-3)
 
 ## Identifying Voting Winners from Improvement Feedback
 

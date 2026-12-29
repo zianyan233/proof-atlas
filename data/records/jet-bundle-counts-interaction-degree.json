@@ -1,0 +1,49 @@
+{
+  "id": "jet-bundle-counts-interaction-degree",
+  "topic": "choice",
+  "title": "How many item counts certify bundle choice? Another proof of transitive rationalizability",
+  "zh": "物品联合计数能否检验组合选择？传递可理性化的另一证明",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Another proof for the known [Alva question, author p. 3](https://samsonalva.com/WARP.pdf#page=3), not a first solution. For single-valued choice on every subset of any nonempty item set, unique-greatest transitive rationalization is equivalent to this test for every finite list of menus and every integer k ≥ 0: if fewer than 2^k distinct bundles win, any feasible replacements preserving joint counts through order k must leave each row unchanged. Unlike [jet-private-bundles-crown-width](https://github.com/zianyan233/jet-private-bundles-crown-width), the proof uses signed frequencies and binary marginal support. For n,D ≥ 1, among transitively rationalizable rules on n items with at most D different winning bundles, the sharp worst-case interaction degree is min(n, 1 + floor(log₂ D)).",
+  "scope_zh": "对已知的 [Alva 问题，作者稿第3页](https://samsonalva.com/WARP.pdf#page=3) 给出另一证明，并非首解。任意非空物品集的所有子菜单上，单值选择具有唯一最大元意义下的传递理性化，当且仅当对每个整数 k≥0 和任何有限记录，若不同赢家少于 2^k 种，保持至 k 阶物品联合计数的逐行可行替换必不改变任何行。区别于 [jet-private-bundles-crown-width](https://github.com/zianyan233/jet-private-bundles-crown-width)，本稿使用带符号频数与二元边际支撑。对 n,D≥1，在 n 项、至多 D 种赢家的传递可理性化规则中，最坏情形所需交互次数恰为 min(n, 1 + floor(log₂ D))。",
+  "verification": "Lean 4.36.0, Std only, eight axiom reports. Theorem 1 in both directions for arbitrary item types, integer recovery, and reflexivity and antisymmetry of the constructed relation. Real weights, linear extension and the sharp interaction degree (Theorem 3) are paper arguments. Independent exact checks on three-item rules and 36 parity examples. TeX is built separately.",
+  "sources": [
+    {
+      "label": "Samson Alva · Journal of Economic Theory 173 (2018), 320–333",
+      "url": "https://doi.org/10.1016/j.jet.2017.11.007"
+    },
+    {
+      "label": "Alva, author version p. 3, unnumbered question before Related Literature; model pp. 5 and 7",
+      "url": "https://samsonalva.com/WARP.pdf#page=3"
+    },
+    {
+      "label": "Yi-You Yang · Rationalizable choice functions · Games and Economic Behavior 123 (2020), 120–126",
+      "url": "https://doi.org/10.1016/j.geb.2020.07.003"
+    },
+    {
+      "label": "Same question, different proof · jet-private-bundles-crown-width",
+      "url": "https://github.com/zianyan233/jet-private-bundles-crown-width"
+    },
+    {
+      "label": "Thomas Kahle · Neighborliness of Marginal Polytopes, Lemma 9",
+      "url": "https://arxiv.org/pdf/0809.0786#page=4"
+    },
+    {
+      "label": "Gonczarowski, Kominers & Shorrer · Theoretical Economics 20 (2025), §3, Theorem 3",
+      "url": "https://doi.org/10.3982/TE5878"
+    },
+    {
+      "label": "Kahle · Erratum to Neighborliness of marginal polytopes (2012)",
+      "url": "https://doi.org/10.1007/s13366-011-0020-3"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/jet-bundle-counts-interaction-degree",
+  "doi": [],
+  "claims": [],
+  "revision": "a030f175e802a2485a448dc97516096d42cf710c"
+}

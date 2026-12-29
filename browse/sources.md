@@ -83,6 +83,16 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [baranski-relative-dimension-gap](../data/records/baranski-relative-dimension-gap.json)
 - [dimension-gaps-beyond-self-affine-sponges](../data/records/dimension-gaps-beyond-self-affine-sponges.json)
 
+[Source](https://doi.org/10.1016/j.geb.2020.07.003)
+
+- [jet-bundle-counts-interaction-degree](../data/records/jet-bundle-counts-interaction-degree.json)
+- [jet-private-bundles-crown-width](../data/records/jet-private-bundles-crown-width.json)
+
+[Source](https://doi.org/10.1016/j.jet.2017.11.007)
+
+- [jet-bundle-counts-interaction-degree](../data/records/jet-bundle-counts-interaction-degree.json)
+- [jet-private-bundles-crown-width](../data/records/jet-private-bundles-crown-width.json)
+
 [Source](https://doi.org/10.1090/jams/1030)
 
 - [dihedral-two-order-sumset-counterexample](../data/records/dihedral-two-order-sumset-counterexample.json)
@@ -111,6 +121,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [tocl-near-far-binary-thresholds](../data/records/tocl-near-far-binary-thresholds.json)
 - [tocl-two-directions-one-witness](../data/records/tocl-two-directions-one-witness.json)
 
+[Source](https://doi.org/10.3982/TE5878)
+
+- [jet-bundle-counts-interaction-degree](../data/records/jet-bundle-counts-interaction-degree.json)
+- [jet-private-bundles-crown-width](../data/records/jet-private-bundles-crown-width.json)
+
 [Source](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf)
 
 - [oligomorphic-ascending-chain](../data/records/oligomorphic-ascending-chain.json)
@@ -126,6 +141,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 
 - [ec-unbounded-mean-based-fingerprints](../data/records/ec-unbounded-mean-based-fingerprints.json)
 - [neurips-mean-based-region-revisit](../data/records/neurips-mean-based-region-revisit.json)
+
+[Source](https://samsonalva.com/WARP.pdf)
+
+- [jet-bundle-counts-interaction-degree](../data/records/jet-bundle-counts-interaction-degree.json)
+- [jet-private-bundles-crown-width](../data/records/jet-private-bundles-crown-width.json)
 
 [Source](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf)
 
