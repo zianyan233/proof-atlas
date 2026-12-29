@@ -2,7 +2,7 @@
 
 # Learning theory & statistics · 学习理论与统计
 
-33 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+34 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A direct comparison for instance-optimal identity testing
 
@@ -279,6 +279,28 @@ Yuanhongde Wang
 Exact product law $k = k_1 k_2$ for minimum list size in Cartesian-product list PAC learning (COLT 2024 Open Question 4), with Lean 4 + Mathlib proof and exact checks.
 
 笛卡尔积列表 PAC 学习的精确乘积律 $k = k_1 k_2$（COLT 2024 开放问题 4），附 Lean 4 + Mathlib 证明与精确检验。
+
+## No finite set of fingerprints suffices for a mean-based menu
+
+平均型菜单的指纹不能限于有限集合
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-unbounded-mean-based-fingerprints) · [Record](../data/records/ec-unbounded-mean-based-fingerprints.json) · [PDF](https://github.com/zianyan233/ec-unbounded-mean-based-fingerprints/blob/80459d2ed3653858b58c2a4eb48598979261ce80/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-unbounded-mean-based-fingerprints/tree/80459d2ed3653858b58c2a4eb48598979261ce80)
+
+Yuanhongde Wang
+
+[Arunachaleswaran, Collina and Schneider, EC 2024, full version §5.2, p. 23, after Theorem 5.11](https://arxiv.org/pdf/2402.09549v1#page=23). Negative answer: in one 5×5 game, a fixed linear objective loses Θ(1/K) even on the closed convex hull of all trajectories and spirals of length at most K. This allows repeated regions, unlike the restriction in [the earlier return example](https://github.com/zianyan233/neurips-mean-based-region-revisit). No assertion of nonpolyhedrality or priority. The same loss lower bound holds under a mean segment cap for finite lotteries over normalized profiles.
+
+[Arunachaleswaran、Collina、Schneider，EC 2024 作者稿 §5.2 第23页，定理5.11后无编号问题](https://arxiv.org/pdf/2402.09549v1#page=23)。否定答案：固定 5×5 博弈的固定线性目标，即便在全部至多 K 段轨迹与螺旋的闭凸包上也损失 Θ(1/K)。允许任意重访，不同于[已有回访例](https://github.com/zianyan233/neurips-mean-based-region-revisit)的限制。不声称非多面性或优先权。 有限彩票抽取归一化轨迹或螺旋时，仅设平均段数上限仍有同一损失下界。
+
+**Reported checks** · Lean 4.36.0 and Mathlib, 13 standard-axiom checks. Real mixed segments, both endpoints, arbitrary proportional offsets, strict separation for every K, exact mean for every repetition count, j = 0 and 1, and equality-case row algebra. Independent exact Python replay. The state interpretation, regularity, primitivity, closure, joint-profile identification, asymptotic order and mean-budget extension are outside Key.lean.
+
+[Source · ACM EC 2024, 490–510 · Pareto-Optimal Algorithms for Learning in Games](https://doi.org/10.1145/3670865.3673517)
+
+[Source · Author manuscript §5.2 p. 23 · question after Theorem 5.11](https://arxiv.org/pdf/2402.09549v1#page=23)
+
+[Source · Deng, Schneider and Sivan · NeurIPS 2019, Conjecture 10](https://proceedings.neurips.cc/paper_files/paper/2019/file/8b6dd7db9af49e67306feb59a8bdc52c-Paper.pdf#page=8)
+
+[Source · Related Atlas entry · neurips-mean-based-region-revisit](https://github.com/zianyan233/neurips-mean-based-region-revisit)
 
 ## Pareto domination of regularized leaders from payoff feedback alone
 

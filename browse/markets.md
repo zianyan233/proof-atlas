@@ -2,7 +2,39 @@
 
 # Games, mechanisms & markets · 博弈、机制设计与市场
 
-25 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+27 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+
+## A deletion normal form for many-to-many matching
+
+多对多匹配的删除正规形
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/geb-many-to-many-deletion-normal-form) · [Record](../data/records/geb-many-to-many-deletion-normal-form.json) · [PDF](https://github.com/zianyan233/geb-many-to-many-deletion-normal-form/blob/9deeb786192e96c3ae15eedd847e0973991faf38/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/geb-many-to-many-deletion-normal-form/tree/9deeb786192e96c3ae15eedd847e0973991faf38)
+
+Yuanhongde Wang
+
+[Gutin, Neary and Yeo, §5, p. 541](https://findresearcher.sdu.dk/ws/portalfiles/portal/238569725/1_s2.0_S0899825623001033_main.pdf#page=14). For arbitrary bilateral contract sets, substitutes, set IRC and blocking by sets of new contracts, every exhaustive batch order preserves the entire stable family and computes the greatest fixed menu. Uniqueness is equivalent to full acceptance and to a sink in every nonempty induced rejection subgraph (acyclicity for finite menus). Smaller fixed menus encode stable intervals. This gives another proof of known stable existence and a contract-menu derivation of an interval reduction known in preference models. No priority claim; not unrestricted complementarities or every core notion.
+
+[Gutin、Neary 与 Yeo 第 5 节第 541 页](https://findresearcher.sdu.dk/ws/portalfiles/portal/238569725/1_s2.0_S0899825623001033_main.pdf#page=14)。对任意双边合同集、可替代性、集合式 IRC 与新合同集阻挡，任意穷尽的分批删除均保持全部稳定结果，得到最大不动菜单。稳定结果唯一、双方全收、正规形拒绝图每个非空诱导子图有汇点等价；有限时图条件即无环。较小不动菜单编码稳定区间。存在性为已知定理的另一证明；偏好模型已有区间约化，这里给出合同菜单推导。不主张首解，不涵盖任意互补性或所有核心概念。
+
+**Reported checks** · Lean 4.36.0, Mathlib v4.36.0: one portable module, 19 standard-axiom checks. Generated-menu existence and preservation, greatest fixed point, set-blocking characterization, split witnesses, finite cycles and interval cuts. Agent aggregation, ordinal scheduling, quota specialization, translation of opposite comparisons and examples on paper. Independent Python checks on 1,225 ordered three-contract markets and finite examples.
+
+[Source · Gutin, Neary and Yeo, Games and Economic Behavior 141 (2023), 529–547, §5 p. 541, unnumbered many-to-many question](https://findresearcher.sdu.dk/ws/portalfiles/portal/238569725/1_s2.0_S0899825623001033_main.pdf#page=14)
+
+[Source · Unique stable matchings, Theorem 1, p. 536](https://doi.org/10.1016/j.geb.2023.07.010)
+
+[Source · Hatfield and Kominers, Games and Economic Behavior 101 (2017), 78–97, Definition 2](https://doi.org/10.1016/j.geb.2016.01.002)
+
+[Source · Danilov and Koshevoy, Stable sets of contracts in two-sided markets](https://arxiv.org/abs/2108.06786)
+
+[Source · Bonifacio et al., Cycles to compute the full set of many-to-many stable matchings](https://doi.org/10.1016/j.mathsocsci.2022.03.001)
+
+[Source · Bonifacio et al., RedNIE 99, §3, Theorem 1 (interval reduction)](https://rednie.eco.unc.edu.ar/files/DT/99.pdf#page=9)
+
+[Source · Danilov and Shamkanov, A short way to stability, Lemmas 1–2](https://arxiv.org/abs/2511.16104v2)
+
+[Source · Lehmann, Revealed Preferences for Matching with Contracts, §7.1 (2)](https://arxiv.org/pdf/1908.08823#page=12)
+
+[Source · Gutin, Neary and Yeo, Finding all stable matchings with assignment constraints](https://doi.org/10.1016/j.geb.2024.09.004)
 
 ## A midpoint test for random stable lattices without aggregate demand
 
@@ -285,6 +317,32 @@ ExRM+ and SPRM+ in fixed two-player zero-sum matrix games. Lean checks eight sca
 **Reported checks** · Lean 4 checks eight scalar lemmas, not the full convergence theorem. Exact Python checks cover finite examples. The vector estimates, equilibrium error bound, limiting argument and worst-case lower bound are proved in the manuscript.
 
 [Source · ICLR 2025 · Cai et al., Section 7, p. 10: rates for non-restarted ExRM+ and SPRM+](https://proceedings.iclr.cc/paper_files/paper/2025/file/7c20cba1f6aeeb219f9f9cbdde5c7382-Paper-Conference.pdf#page=10)
+
+## Odd rings and the empty core in many-to-many matching
+
+奇环与多对多匹配的空核
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/mss-odd-ring-empty-core) · [Record](../data/records/mss-odd-ring-empty-core.json) · [PDF](https://github.com/zianyan233/mss-odd-ring-empty-core/blob/c8ef38002fcde6d50af4aa4cdd2e512ce225917f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/mss-odd-ring-empty-core/tree/c8ef38002fcde6d50af4aa4cdd2e512ce225917f)
+
+Yuanhongde Wang
+
+[Sotomayor, Mathematical Social Sciences 38 (1999), pp. 56, 58–59](https://doi.org/10.1016/S0165-4896%2898%2900048-1): an independent counterexample under additive utilities and mutual acceptability of each link. [Konishi and Ünver, Example 2](https://econwpa.ub.uni-muenchen.de/econ-wp/game/papers/0309/0309005.pdf#page=11) establish empty cores under the broader responsive, bundle-rationality convention, not directly under this edge test. No priority claim. For each odd n ≥ 5 and even L ≥ 4 the constructed market has n hubs, quota two, positive values on every cross pair and strict bundle rankings. Every matching has an all-strict internal block of size three or L; at one pairwise stable matching the minimum is exactly L.
+
+对 [Sotomayor，Mathematical Social Sciences 38 (1999)，第56、58–59页](https://doi.org/10.1016/S0165-4896%2898%2900048-1) 的核心存在性问题，在逐边互相可接受的可加模型中独立构造反例。[Konishi 与 Ünver 例2](https://econwpa.ub.uni-muenchen.de/econ-wp/game/papers/0309/0309005.pdf#page=11) 确立的是较宽的响应偏好、按整束对独处检验理性时的空核现象，不能直接用作逐边模型的反例。不主张优先权。对任意奇数 n≥5 和偶数 L≥4，构造有 n 个枢纽、限额全二、全跨侧配对双向正值、搭档集严格排序的市场。每个匹配都有三人或 L 人全员严格改善的内部阻挡；某个两两稳定匹配的最小此类阻挡恰为 L 人。
+
+**Reported checks** · Lean 4.37.0, Std only, 11 standard-axiom checks. For every n = 2k+5, odd_certificate proves the binary occupancy alternative (interior rise, deficient hub or winning tile) from capacity, residual score and two direct-path conditions. Includes the double-step orbit. Bipartite realization, projection, perturbations, coalition interpretation and exact minimum are paper proofs. Independent Python regression on four finite markets.
+
+[Source · Marilda Sotomayor · Mathematical Social Sciences 38 (1999), 55–70, p. 58](https://www.sciencedirect.com/science/article/pii/S0165489698000481)
+
+[Source · Original text · introduction item (2) and pp. 58–59](https://www.academia.edu/104467613/Three_remarks_on_the_many_to_many_stable_matching_problem)
+
+[Source · Hideo Konishi and M. Utku Ünver · Journal of Economic Theory 129 (2006), 57–80](https://doi.org/10.1016/j.jet.2005.02.001)
+
+[Source · Konishi and Ünver · author version, pp. 6, 8, 11–12 (Example 2)](https://econwpa.ub.uni-muenchen.de/econ-wp/game/papers/0309/0309005.pdf#page=11)
+
+[Source · Echenique and Oviedo · Theoretical Economics 1 (2006), 233–273, p. 241](https://eml.berkeley.edu/~fechenique/published/echen-oviedo-TE.pdf#page=9)
+
+[Source · Biró and Csáji · Games and Economic Behavior 145 (2024), §§2, 5](https://doi.org/10.1016/j.geb.2024.03.010)
 
 ## Pairwise Shared Randomness in Matching Pennies
 

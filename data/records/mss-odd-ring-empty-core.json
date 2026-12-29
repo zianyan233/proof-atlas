@@ -1,0 +1,45 @@
+{
+  "id": "mss-odd-ring-empty-core",
+  "topic": "markets",
+  "title": "Odd rings and the empty core in many-to-many matching",
+  "zh": "奇环与多对多匹配的空核",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Sotomayor, Mathematical Social Sciences 38 (1999), pp. 56, 58–59](https://doi.org/10.1016/S0165-4896%2898%2900048-1): an independent counterexample under additive utilities and mutual acceptability of each link. [Konishi and Ünver, Example 2](https://econwpa.ub.uni-muenchen.de/econ-wp/game/papers/0309/0309005.pdf#page=11) establish empty cores under the broader responsive, bundle-rationality convention, not directly under this edge test. No priority claim. For each odd n ≥ 5 and even L ≥ 4 the constructed market has n hubs, quota two, positive values on every cross pair and strict bundle rankings. Every matching has an all-strict internal block of size three or L; at one pairwise stable matching the minimum is exactly L.",
+  "scope_zh": "对 [Sotomayor，Mathematical Social Sciences 38 (1999)，第56、58–59页](https://doi.org/10.1016/S0165-4896%2898%2900048-1) 的核心存在性问题，在逐边互相可接受的可加模型中独立构造反例。[Konishi 与 Ünver 例2](https://econwpa.ub.uni-muenchen.de/econ-wp/game/papers/0309/0309005.pdf#page=11) 确立的是较宽的响应偏好、按整束对独处检验理性时的空核现象，不能直接用作逐边模型的反例。不主张优先权。对任意奇数 n≥5 和偶数 L≥4，构造有 n 个枢纽、限额全二、全跨侧配对双向正值、搭档集严格排序的市场。每个匹配都有三人或 L 人全员严格改善的内部阻挡；某个两两稳定匹配的最小此类阻挡恰为 L 人。",
+  "verification": "Lean 4.37.0, Std only, 11 standard-axiom checks. For every n = 2k+5, odd_certificate proves the binary occupancy alternative (interior rise, deficient hub or winning tile) from capacity, residual score and two direct-path conditions. Includes the double-step orbit. Bipartite realization, projection, perturbations, coalition interpretation and exact minimum are paper proofs. Independent Python regression on four finite markets.",
+  "sources": [
+    {
+      "label": "Marilda Sotomayor · Mathematical Social Sciences 38 (1999), 55–70, p. 58",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0165489698000481"
+    },
+    {
+      "label": "Original text · introduction item (2) and pp. 58–59",
+      "url": "https://www.academia.edu/104467613/Three_remarks_on_the_many_to_many_stable_matching_problem"
+    },
+    {
+      "label": "Hideo Konishi and M. Utku Ünver · Journal of Economic Theory 129 (2006), 57–80",
+      "url": "https://doi.org/10.1016/j.jet.2005.02.001"
+    },
+    {
+      "label": "Konishi and Ünver · author version, pp. 6, 8, 11–12 (Example 2)",
+      "url": "https://econwpa.ub.uni-muenchen.de/econ-wp/game/papers/0309/0309005.pdf#page=11"
+    },
+    {
+      "label": "Echenique and Oviedo · Theoretical Economics 1 (2006), 233–273, p. 241",
+      "url": "https://eml.berkeley.edu/~fechenique/published/echen-oviedo-TE.pdf#page=9"
+    },
+    {
+      "label": "Biró and Csáji · Games and Economic Behavior 145 (2024), §§2, 5",
+      "url": "https://doi.org/10.1016/j.geb.2024.03.010"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/mss-odd-ring-empty-core",
+  "doi": [],
+  "claims": [],
+  "revision": "c8ef38002fcde6d50af4aa4cdd2e512ce225917f"
+}

@@ -44,6 +44,7 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 
 - [ec-asymptotic-menu-cuts](../data/records/ec-asymptotic-menu-cuts.json)
 - [ec-parabolic-no-regret-menu](../data/records/ec-parabolic-no-regret-menu.json)
+- [ec-unbounded-mean-based-fingerprints](../data/records/ec-unbounded-mean-based-fingerprints.json)
 
 [Source](https://arxiv.org/pdf/2408.07616v2)
 
@@ -97,6 +98,7 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [ec-asymptotic-menu-cuts](../data/records/ec-asymptotic-menu-cuts.json)
 - [ec-ftrl-signal-filter](../data/records/ec-ftrl-signal-filter.json)
 - [ec-parabolic-no-regret-menu](../data/records/ec-parabolic-no-regret-menu.json)
+- [ec-unbounded-mean-based-fingerprints](../data/records/ec-unbounded-mean-based-fingerprints.json)
 
 [Source](https://doi.org/10.1145/3736252.3742511)
 
@@ -119,6 +121,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [amenable-infinite-ordered-products](../data/records/amenable-infinite-ordered-products.json)
 - [dihedral-two-order-sumset-counterexample](../data/records/dihedral-two-order-sumset-counterexample.json)
 - [one-sided-folner-product-sets](../data/records/one-sided-folner-product-sets.json)
+
+[Source](https://proceedings.neurips.cc/paper_files/paper/2019/file/8b6dd7db9af49e67306feb59a8bdc52c-Paper.pdf)
+
+- [ec-unbounded-mean-based-fingerprints](../data/records/ec-unbounded-mean-based-fingerprints.json)
+- [neurips-mean-based-region-revisit](../data/records/neurips-mean-based-region-revisit.json)
 
 [Source](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf)
 

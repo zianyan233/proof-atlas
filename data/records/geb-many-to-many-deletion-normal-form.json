@@ -1,0 +1,57 @@
+{
+  "id": "geb-many-to-many-deletion-normal-form",
+  "topic": "markets",
+  "title": "A deletion normal form for many-to-many matching",
+  "zh": "多对多匹配的删除正规形",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Gutin, Neary and Yeo, §5, p. 541](https://findresearcher.sdu.dk/ws/portalfiles/portal/238569725/1_s2.0_S0899825623001033_main.pdf#page=14). For arbitrary bilateral contract sets, substitutes, set IRC and blocking by sets of new contracts, every exhaustive batch order preserves the entire stable family and computes the greatest fixed menu. Uniqueness is equivalent to full acceptance and to a sink in every nonempty induced rejection subgraph (acyclicity for finite menus). Smaller fixed menus encode stable intervals. This gives another proof of known stable existence and a contract-menu derivation of an interval reduction known in preference models. No priority claim; not unrestricted complementarities or every core notion.",
+  "scope_zh": "[Gutin、Neary 与 Yeo 第 5 节第 541 页](https://findresearcher.sdu.dk/ws/portalfiles/portal/238569725/1_s2.0_S0899825623001033_main.pdf#page=14)。对任意双边合同集、可替代性、集合式 IRC 与新合同集阻挡，任意穷尽的分批删除均保持全部稳定结果，得到最大不动菜单。稳定结果唯一、双方全收、正规形拒绝图每个非空诱导子图有汇点等价；有限时图条件即无环。较小不动菜单编码稳定区间。存在性为已知定理的另一证明；偏好模型已有区间约化，这里给出合同菜单推导。不主张首解，不涵盖任意互补性或所有核心概念。",
+  "verification": "Lean 4.36.0, Mathlib v4.36.0: one portable module, 19 standard-axiom checks. Generated-menu existence and preservation, greatest fixed point, set-blocking characterization, split witnesses, finite cycles and interval cuts. Agent aggregation, ordinal scheduling, quota specialization, translation of opposite comparisons and examples on paper. Independent Python checks on 1,225 ordered three-contract markets and finite examples.",
+  "sources": [
+    {
+      "label": "Gutin, Neary and Yeo, Games and Economic Behavior 141 (2023), 529–547, §5 p. 541, unnumbered many-to-many question",
+      "url": "https://findresearcher.sdu.dk/ws/portalfiles/portal/238569725/1_s2.0_S0899825623001033_main.pdf#page=14"
+    },
+    {
+      "label": "Unique stable matchings, Theorem 1, p. 536",
+      "url": "https://doi.org/10.1016/j.geb.2023.07.010"
+    },
+    {
+      "label": "Hatfield and Kominers, Games and Economic Behavior 101 (2017), 78–97, Definition 2",
+      "url": "https://doi.org/10.1016/j.geb.2016.01.002"
+    },
+    {
+      "label": "Danilov and Koshevoy, Stable sets of contracts in two-sided markets",
+      "url": "https://arxiv.org/abs/2108.06786"
+    },
+    {
+      "label": "Bonifacio et al., Cycles to compute the full set of many-to-many stable matchings",
+      "url": "https://doi.org/10.1016/j.mathsocsci.2022.03.001"
+    },
+    {
+      "label": "Bonifacio et al., RedNIE 99, §3, Theorem 1 (interval reduction)",
+      "url": "https://rednie.eco.unc.edu.ar/files/DT/99.pdf#page=9"
+    },
+    {
+      "label": "Danilov and Shamkanov, A short way to stability, Lemmas 1–2",
+      "url": "https://arxiv.org/abs/2511.16104v2"
+    },
+    {
+      "label": "Lehmann, Revealed Preferences for Matching with Contracts, §7.1 (2)",
+      "url": "https://arxiv.org/pdf/1908.08823#page=12"
+    },
+    {
+      "label": "Gutin, Neary and Yeo, Finding all stable matchings with assignment constraints",
+      "url": "https://doi.org/10.1016/j.geb.2024.09.004"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/geb-many-to-many-deletion-normal-form",
+  "doi": [],
+  "claims": [],
+  "revision": "9deeb786192e96c3ae15eedd847e0973991faf38"
+}
