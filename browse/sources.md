@@ -4,6 +4,11 @@
 
 Same source URL ignoring page fragments. This is not a proof dependency. 同一来源不代表互相证明。
 
+[Source](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf)
+
+- [annals-lorentzian-triangle-cover](../data/records/annals-lorentzian-triangle-cover.json)
+- [lorentzian-ball-shared-row-transport](../data/records/lorentzian-ball-shared-row-transport.json)
+
 [Source](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf)
 
 - [acta-complete-monotonicity-double-zero](../data/records/acta-complete-monotonicity-double-zero.json)
