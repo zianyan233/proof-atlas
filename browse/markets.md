@@ -8,7 +8,7 @@
 
 多对多匹配的删除正规形
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/geb-many-to-many-deletion-normal-form) · [Record](../data/records/geb-many-to-many-deletion-normal-form.json) · [PDF](https://github.com/zianyan233/geb-many-to-many-deletion-normal-form/blob/0313116ee7e17f155fe8ae10d35be05ea47cb112/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/geb-many-to-many-deletion-normal-form/tree/0313116ee7e17f155fe8ae10d35be05ea47cb112)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/geb-many-to-many-deletion-normal-form) · [Record](../data/records/geb-many-to-many-deletion-normal-form.json) · [PDF](https://github.com/zianyan233/geb-many-to-many-deletion-normal-form/blob/0313116ee7e17f155fe8ae10d35be05ea47cb112/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/geb-many-to-many-deletion-normal-form/tree/0313116ee7e17f155fe8ae10d35be05ea47cb112) · [10.5281/zenodo.25753289](https://doi.org/10.5281/zenodo.25753289)
 
 Yuanhongde Wang
 

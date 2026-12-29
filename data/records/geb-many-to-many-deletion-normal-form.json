@@ -55,7 +55,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/geb-many-to-many-deletion-normal-form",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25753289"
+  ],
   "claims": [],
   "revision": "0313116ee7e17f155fe8ae10d35be05ea47cb112"
 }
