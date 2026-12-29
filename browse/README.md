@@ -13,7 +13,7 @@ Counts refer to records, not solved problems. One primary topic per record.
 | [Learning theory & statistics](learning.md) | [学习理论与统计](learning.md) | 35 |
 | [Graph theory & networks](graphs.md) | [图论与网络](graphs.md) | 32 |
 | [Logic, languages & computability](logic.md) | [逻辑、形式语言与可计算性](logic.md) | 30 |
-| [Algebra, geometry & combinatorics](structure.md) | [代数、几何与组合数学](structure.md) | 54 |
+| [Algebra, geometry & combinatorics](structure.md) | [代数、几何与组合数学](structure.md) | 55 |
 | [Analysis, dynamics & probability](analysis.md) | [分析、动力系统与概率](analysis.md) | 16 |
 | [Number theory & discrete structures](arithmetic.md) | [数论与离散结构](arithmetic.md) | 4 |
 | [Open problem collections](notes.md) | [开放问题合集](notes.md) | 1 |

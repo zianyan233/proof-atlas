@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-54 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+55 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -487,6 +487,34 @@ Another proof of the known polynomial-time answer to [István Miklós, Dagstuhl 
 [Source · Cooper–Liming–Whitlatch · prescribed sequences and colorings](https://arxiv.org/abs/2612.12450)
 
 [Source · Ziegler · connectivity, not enumeration](https://hexagonmath.org/2612.09924v1)
+
+## Counting line-stabbable triples of circles by cyclic interval graphs
+
+用循环区间图计数有公共截线的圆三元组
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-23221-cyclic-interval-triples) · [Record](../data/records/dagstuhl-23221-cyclic-interval-triples.json) · [PDF](https://github.com/zianyan233/dagstuhl-23221-cyclic-interval-triples/blob/43ee5406e19ba3cd773eb5ce9f72ce6a34e34d05/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-23221-cyclic-interval-triples/tree/43ee5406e19ba3cd773eb5ce9f72ce6a34e34d05)
+
+Yuanhongde Wang
+
+[P. Afshani, Dagstuhl 23221, §4.1, p. 176, Open questions 1 and 2](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume13/issue05/23221/DagRep.13.5.165/DagRep.13.5.165.pdf#page=12). Another proof of the known fractional-Helly order bound and selection improvement. At line depth at most k=min(n,ℓ)≥3 one can keep at least (1/2)√(n/(k−2)) circles with no three on a line. For question 2 use k=min(n,ℓ−1): the exact maximum of unordered stabbable triples for arbitrary planar circles is the integer logarithm of an explicit matrix trace (Theorem 1; n^O(n) rational operations, not a simple general closed form). For k=3 it is min(C(n,3),C(n,2)); for k≥3⌊n/5⌋+min(3,n mod 5) it is C(n,3). Below depth three all feasible counts are zero. No priority, optimal selection or question 3 claim.
+
+[Afshani，Dagstuhl 23221，§4.1，p.176，第 1–2 问](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume13/issue05/23221/DagRep.13.5.165/DagRep.13.5.165.pdf#page=12)。已知分数 Helly 量级上界和选取改进的另一证明。第 1 问 k=min(n,ℓ)≥3 时可保留至少 (1/2)√(n/(k−2)) 个圆使每线至多截两个。第 2 问 k=min(n,ℓ−1)，对任意平面圆族，可截无序三元组数的有限最大值由显式矩阵迹的整数对数给出（定理 1，n^O(n) 次有理运算，并非一般简短闭式）。k=3 时为 min(C(n,3),C(n,2))；k≥3⌊n/5⌋+min(3,n mod 5) 时为 C(n,3)。深度不足三的可行实例计数为零。不主张首创、最优选取或回答第 3 问。
+
+**Reported checks** · Lean 4.36.0 and prebuilt compatible Mathlib, Key.lean, 17 checks using only standard axioms. Run sh verify.sh in a prepared Lean/Mathlib environment with Python 3. Build the PDF separately with tectonic --only-cached --untrusted paper/main.tex. Formal: cyclic interval bound; parabola construction; support witness, normal identities, radical test, compact peak, diagonal-sum readout under sample hypotheses, semicircle equality. Paper: passage to cyclic data, regular polygon and copies, sampling, existence of a complete algebraic sample, trace forms, Gram compression, matrix evaluation and complexity. Independent integer checks include six disks and a tilted quintic. No full formalization or general matrix implementation.
+
+[Source · Peyman Afshani · Dagstuhl Reports 13(5), §4.1, p. 176, Open questions 1 and 2](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume13/issue05/23221/DagRep.13.5.165/DagRep.13.5.165.pdf#page=12)
+
+[Source · Alon and Kalai · Proposition 4.1 and Lemmas 4.2–4.3](https://www.tau.ac.il/~nogaa/PDFS/pierce4.pdf#page=10)
+
+[Source · Suk · Theorem 2 and Lemma 5, author version](https://mathweb.ucsd.edu/~asuk/segments121009.pdf#page=3)
+
+[Source · Payne and Wood · point comparison, Lemma 1](https://arxiv.org/pdf/1208.5289)
+
+[Source · Suk · Order 27 (2010), 63–68](https://doi.org/10.1007/s11083-010-9138-4)
+
+[Source · S. Basu · critical points and sign determination](https://arxiv.org/pdf/1409.1534)
+
+[Source · H. P. Le and M. Safey El Din · parametric Hermite matrices, Proposition 10 and Corollary 11](https://arxiv.org/pdf/2011.14136#page=12)
 
 ## Counting strict small cuts by capped mass refinement
 
