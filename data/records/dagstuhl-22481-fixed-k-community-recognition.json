@@ -19,7 +19,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/dagstuhl-22481-fixed-k-community-recognition",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25751793"
+  ],
   "claims": [],
   "revision": "5be37957569e9679886190d75b48c7cc730d53a3"
 }

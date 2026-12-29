@@ -328,7 +328,7 @@ Addresses the complete-graph indexing target in SICOMP 2024 §9: a cyclic pivot 
 
 对每个固定 k ≥ 2，无平衡约束的社区划分判定均为 NP 完全
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-22481-fixed-k-community-recognition) · [Record](../data/records/dagstuhl-22481-fixed-k-community-recognition.json) · [PDF](https://github.com/zianyan233/dagstuhl-22481-fixed-k-community-recognition/blob/5be37957569e9679886190d75b48c7cc730d53a3/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-22481-fixed-k-community-recognition/tree/5be37957569e9679886190d75b48c7cc730d53a3)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-22481-fixed-k-community-recognition) · [Record](../data/records/dagstuhl-22481-fixed-k-community-recognition.json) · [PDF](https://github.com/zianyan233/dagstuhl-22481-fixed-k-community-recognition/blob/5be37957569e9679886190d75b48c7cc730d53a3/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-22481-fixed-k-community-recognition/tree/5be37957569e9679886190d75b48c7cc730d53a3) · [10.5281/zenodo.25751793](https://doi.org/10.5281/zenodo.25751793)
 
 Yuanhongde Wang
 
