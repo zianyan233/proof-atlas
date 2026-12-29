@@ -24,14 +24,16 @@
     },
     {
       "label": "Christian Basteck and Lars Ehlers · Strategy-Proof and Minimally Wasteful Random Assignment · §6, p. 15, note 27",
-      "url": "https://arxiv.org/pdf/2608.27261#page=15"
+      "url": "https://arxiv.org/pdf/2608.27261v1#page=15"
     }
   ],
   "authors": [
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/jet-short-list-assignment-balance",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25747949"
+  ],
   "claims": [],
   "revision": "7250fe88c1ea9ffd1e99685191928b6fea506bbb"
 }

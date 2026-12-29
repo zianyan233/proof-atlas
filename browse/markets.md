@@ -350,7 +350,7 @@ The price of β-nondiscrimination in monotone submodular single-project contract
 
 两组申请人与一件公共物品：短名单下的公平随机匹配
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/jet-short-list-assignment-balance) · [Record](../data/records/jet-short-list-assignment-balance.json) · [PDF](https://github.com/zianyan233/jet-short-list-assignment-balance/blob/7250fe88c1ea9ffd1e99685191928b6fea506bbb/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jet-short-list-assignment-balance/tree/7250fe88c1ea9ffd1e99685191928b6fea506bbb)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/jet-short-list-assignment-balance) · [Record](../data/records/jet-short-list-assignment-balance.json) · [PDF](https://github.com/zianyan233/jet-short-list-assignment-balance/blob/7250fe88c1ea9ffd1e99685191928b6fea506bbb/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jet-short-list-assignment-balance/tree/7250fe88c1ea9ffd1e99685191928b6fea506bbb) · [10.5281/zenodo.25747949](https://doi.org/10.5281/zenodo.25747949)
 
 Yuanhongde Wang
 
@@ -366,7 +366,7 @@ Another proof of Martini’s negative answer to [Erdil’s question](https://api
 
 [Source · Giorgio Martini · Games and Economic Behavior 98 (2016), 172–179 · theorem and §§3–4](https://doi.org/10.1016/j.geb.2016.06.007)
 
-[Source · Christian Basteck and Lars Ehlers · Strategy-Proof and Minimally Wasteful Random Assignment · §6, p. 15, note 27](https://arxiv.org/pdf/2608.27261#page=15)
+[Source · Christian Basteck and Lars Ehlers · Strategy-Proof and Minimally Wasteful Random Assignment · §6, p. 15, note 27](https://arxiv.org/pdf/2608.27261v1#page=15)
 
 ## Verifying Nash equilibrium in multi-sender persuasion
 
