@@ -282,7 +282,7 @@ Yuanhongde Wang
 
 重排数据词中的回返路径：带后继的二变量逻辑的着色证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-data-words-excursion-palette) · [Record](../data/records/tocl-data-words-excursion-palette.json) · [PDF](https://github.com/zianyan233/tocl-data-words-excursion-palette/blob/9081d27a089c5ed277c5defe8573d85df63e90d0/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-data-words-excursion-palette/tree/9081d27a089c5ed277c5defe8573d85df63e90d0)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-data-words-excursion-palette) · [Record](../data/records/tocl-data-words-excursion-palette.json) · [PDF](https://github.com/zianyan233/tocl-data-words-excursion-palette/blob/9081d27a089c5ed277c5defe8573d85df63e90d0/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-data-words-excursion-palette/tree/9081d27a089c5ed277c5defe8573d85df63e90d0) · [10.5281/zenodo.25754196](https://doi.org/10.5281/zenodo.25754196)
 
 Yuanhongde Wang
 

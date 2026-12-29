@@ -39,7 +39,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-data-words-excursion-palette",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25754196"
+  ],
   "claims": [],
   "revision": "9081d27a089c5ed277c5defe8573d85df63e90d0"
 }
