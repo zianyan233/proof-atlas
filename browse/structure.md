@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-39 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+40 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -725,6 +725,28 @@ Resolves [Blasiak–Morse–Pun, Inventiones mathematicae 236 (2024), Conjecture
 **Reported checks** · Lean 4.33.1 proves the original tableau-set equality directly. Fresh import confirms exactly the three standard axioms. The preprint's separate affine-rank argument is not certified by this Lean development.
 
 [Source · Inventiones mathematicae 236 (2024) · Conjecture 2.22, p. 494](https://link.springer.com/content/pdf/10.1007/s00222-024-01237-5.pdf#page=12)
+
+## Testing Minkowski sums by endpoint interpolation
+
+用端点插值判定闵可夫斯基和相等
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-19181-minkowski-endpoint-interpolation) · [Record](../data/records/dagstuhl-19181-minkowski-endpoint-interpolation.json) · [PDF](https://github.com/zianyan233/dagstuhl-19181-minkowski-endpoint-interpolation/blob/5e461ce51e0e0aeac25b872bb068b82bdd6fbfb2/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-19181-minkowski-endpoint-interpolation/tree/5e461ce51e0e0aeac25b872bb068b82bdd6fbfb2)
+
+Yuanhongde Wang
+
+[Tiwary, Dagstuhl 19181, Problem 9](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume09/issue04/19181/DagRep.9.4.107/DagRep.9.4.107.pdf#page=14). Another proof of a known consequence of Higashitani–Padrol–Sanyal: equality of the Minkowski sum with the given target is decidable in polynomial time from rational inequalities. Only the target needs binary vertices. Separate extensions treat fixed exceptional coordinates and sharp explicit projection size. Lean verifies the row criterion and the residual containment equivalence, not running times or the facet bound.
+
+[Tiwary，Dagstuhl 19181 第 9 题](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume09/issue04/19181/DagRep.9.4.107/DagRep.9.4.107.pdf#page=14)。Higashitani–Padrol–Sanyal 结构定理已知推论的另一证明：从有理不等式可在多项式时间判定闵可夫斯基和与所给目标相等，只需目标顶点二元。固定例外坐标与显式投影规模紧界为另行扩展。Lean 验证逐行判据与残余投影包含等价，不含运行时间或面数界。
+
+**Reported checks** · Lean 4.36.0 with Mathlib, one module, six standard-axiom reports. Endpoint.problem9 proves the equivalence for arbitrary finite real linear row systems given a binary convex-hull target. Endpoint.partial_test proves the common-coordinate reduction. Rational LP complexity, the product proof, hidden affine coordinates, elimination counts and facet family are proved on paper. Independent exact planar and facet-rank regressions.
+
+[Source · Hans Raj Tiwary · Dagstuhl Reports 9(4), Seminar 19181, §4.9, Problem 9, p. 120](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume09/issue04/19181/DagRep.9.4.107/DagRep.9.4.107.pdf#page=14)
+
+[Source · Tiwary · Discrete &amp; Computational Geometry 40, 469–479 (2008), Theorem 1](https://doi.org/10.1007/s00454-008-9097-3)
+
+[Source · Higashitani, Padrol and Sanyal · Indecomposability of 0/1-polytopes, Theorems 1.1 and 3.2](https://arxiv.org/pdf/2605.22594v2)
+
+[Source · Sadraddini and Tedrake · Linear Encodings for Polytope Containment Problems, Theorem 1](https://arxiv.org/pdf/1903.05214#page=4)
 
 ## The cost of remembering a point in a subset: Büchi to co-Büchi in Θ(n2ⁿ) states
 

@@ -1,0 +1,37 @@
+{
+  "id": "dagstuhl-19181-minkowski-endpoint-interpolation",
+  "topic": "structure",
+  "title": "Testing Minkowski sums by endpoint interpolation",
+  "zh": "用端点插值判定闵可夫斯基和相等",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Tiwary, Dagstuhl 19181, Problem 9](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume09/issue04/19181/DagRep.9.4.107/DagRep.9.4.107.pdf#page=14). Another proof of a known consequence of Higashitani–Padrol–Sanyal: equality of the Minkowski sum with the given target is decidable in polynomial time from rational inequalities. Only the target needs binary vertices. Separate extensions treat fixed exceptional coordinates and sharp explicit projection size. Lean verifies the row criterion and the residual containment equivalence, not running times or the facet bound.",
+  "scope_zh": "[Tiwary，Dagstuhl 19181 第 9 题](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume09/issue04/19181/DagRep.9.4.107/DagRep.9.4.107.pdf#page=14)。Higashitani–Padrol–Sanyal 结构定理已知推论的另一证明：从有理不等式可在多项式时间判定闵可夫斯基和与所给目标相等，只需目标顶点二元。固定例外坐标与显式投影规模紧界为另行扩展。Lean 验证逐行判据与残余投影包含等价，不含运行时间或面数界。",
+  "verification": "Lean 4.36.0 with Mathlib, one module, six standard-axiom reports. Endpoint.problem9 proves the equivalence for arbitrary finite real linear row systems given a binary convex-hull target. Endpoint.partial_test proves the common-coordinate reduction. Rational LP complexity, the product proof, hidden affine coordinates, elimination counts and facet family are proved on paper. Independent exact planar and facet-rank regressions.",
+  "sources": [
+    {
+      "label": "Hans Raj Tiwary · Dagstuhl Reports 9(4), Seminar 19181, §4.9, Problem 9, p. 120",
+      "url": "https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume09/issue04/19181/DagRep.9.4.107/DagRep.9.4.107.pdf#page=14"
+    },
+    {
+      "label": "Tiwary · Discrete & Computational Geometry 40, 469–479 (2008), Theorem 1",
+      "url": "https://doi.org/10.1007/s00454-008-9097-3"
+    },
+    {
+      "label": "Higashitani, Padrol and Sanyal · Indecomposability of 0/1-polytopes, Theorems 1.1 and 3.2",
+      "url": "https://arxiv.org/pdf/2605.22594v2"
+    },
+    {
+      "label": "Sadraddini and Tedrake · Linear Encodings for Polytope Containment Problems, Theorem 1",
+      "url": "https://arxiv.org/pdf/1903.05214#page=4"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/dagstuhl-19181-minkowski-endpoint-interpolation",
+  "doi": [],
+  "claims": [],
+  "revision": "5e461ce51e0e0aeac25b872bb068b82bdd6fbfb2"
+}
