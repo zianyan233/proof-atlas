@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-43 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+44 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -339,6 +339,34 @@ Another proof of the known polynomial-time answer to [István Miklós, Dagstuhl 
 [Source · Cooper–Liming–Whitlatch · prescribed sequences and colorings](https://arxiv.org/abs/2612.12450)
 
 [Source · Ziegler · connectivity, not enumeration](https://hexagonmath.org/2612.09924v1)
+
+## Counting strict small cuts by capped mass refinement
+
+用截断质量细分计数严格小割
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stoc-strict-cuts-capped-mass) · [Record](../data/records/stoc-strict-cuts-capped-mass.json) · [PDF](https://github.com/zianyan233/stoc-strict-cuts-capped-mass/blob/94eecda21bbc46efc610a0274caeb19b1a502f8f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/stoc-strict-cuts-capped-mass/tree/94eecda21bbc46efc610a0274caeb19b1a502f8f)
+
+Yuanhongde Wang
+
+Another proof of the known two-way strict cut bound, addressing [Karger, §3.2, last paragraph](https://arxiv.org/pdf/cs/9812007#page=7). In every undirected multigraph on n≥2 vertices with nonnegative real costs and minimum cut λ, for every real α>1 put s=ceil(2α). At most 2^(50s) binom(n,s−1) nonempty proper shores have cost < αλ when n≥s−1; otherwise use 2^n. Thus the sharp fixed-α exponent is s−1, including integral 2α. We retain the projection reduction of Xu–Yang and Cong–Xu, but replace the endpoint sampling or packed-tree arguments by a common partition with capped terminal mass and a separate joint contraction count. Deterministic counting, not a running-time bound or a proof for general k. No priority claim.
+
+已知严格小割二分割定理的另一证明，对应 [Karger 作者稿 §3.2 末段](https://arxiv.org/pdf/cs/9812007#page=7)。对任意 n≥2 的非负实权无向多重图，设全局最小割值为 λ。任取实数 α>1，令 s=ceil(2α)。若 n≥s−1，割值严格小于 αλ 的非空真子集至多 2^(50s) binom(n,s−1) 个；否则用 2^n。固定 α 的最优指数为 s−1，含 2α 为整数的端点。沿用 Xu–Yang 与 Cong–Xu 的投影归约，以全族共用的截断质量分区及分块联合收缩计数替代终端抽样或树打包论证。确定性数量界，非枚举时间保证，不推广到一般 k，不主张首次解决。
+
+**Reported checks** · Lean 4.37.0 + Std, one file, 11 standard-axiom reports. Integer-scaled split gains, stopping and potential bounds, pair separation, injection, contraction and Pascal recurrences, and conditional strictCount given projection and terminal certificates. Graph reduction and certificate construction, rationalization, analytic estimates and sharpness are on paper.
+
+[Source · David R. Karger · STOC 1996, 56–63](https://doi.org/10.1145/237814.237829)
+
+[Source · Karger · long version, §3.2, p. 7, final unnumbered question](https://arxiv.org/pdf/cs/9812007#page=7)
+
+[Source · Karger · JACM 47 (2000), 46–76, §3.2](https://doi.org/10.1145/331605.331608)
+
+[Source · Henzinger and Williamson · Information Processing Letters 59 (1996), 41–44](https://doi.org/10.1016/0020-0190%2896%2900079-8)
+
+[Source · Chao Xu and Mingdong Yang · v1, Theorem 2 and pp. 3–4](https://arxiv.org/pdf/2609.10255v1)
+
+[Source · Yu Cong and Chao Xu · v2, Theorems 1 and 3, §3 and Corollary 1](https://arxiv.org/pdf/2609.10255v2)
+
+[Source · Chao Xu · Conjecture 4 and update](https://chaoxu.prof/posts/2019-11-27-bounds-on-cuts.html)
 
 ## Covering by Double Disks: Approximation and Parameterized Complexity
 
