@@ -20,7 +20,7 @@ Valiant–Valiant 拟范数与 Blais–Canonne–Gur 逆 $K$-泛函的双向直�
 
 帕累托最优渐近菜单的有限切割刻画
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-asymptotic-menu-cuts) · [Record](../data/records/ec-asymptotic-menu-cuts.json) · [PDF](https://github.com/zianyan233/ec-asymptotic-menu-cuts/blob/45f8861b495dac8d2ed1d9456e49e47b05fa6fc8/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-asymptotic-menu-cuts/tree/45f8861b495dac8d2ed1d9456e49e47b05fa6fc8)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-asymptotic-menu-cuts) · [Record](../data/records/ec-asymptotic-menu-cuts.json) · [PDF](https://github.com/zianyan233/ec-asymptotic-menu-cuts/blob/45f8861b495dac8d2ed1d9456e49e47b05fa6fc8/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-asymptotic-menu-cuts/tree/45f8861b495dac8d2ed1d9456e49e47b05fa6fc8) · [10.5281/zenodo.25746651](https://doi.org/10.5281/zenodo.25746651)
 
 Yuanhongde Wang
 

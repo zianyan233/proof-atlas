@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/ec-asymptotic-menu-cuts",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25746651"
+  ],
   "claims": [],
   "revision": "45f8861b495dac8d2ed1d9456e49e47b05fa6fc8"
 }
