@@ -410,7 +410,7 @@ Yuanhongde Wang
 
 最近邻度量的有序舍入：Sheehy 猜想的另一证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-15111-ordered-nearest-neighbor-rounding) · [Record](../data/records/dagstuhl-15111-ordered-nearest-neighbor-rounding.json) · [PDF](https://github.com/zianyan233/dagstuhl-15111-ordered-nearest-neighbor-rounding/blob/f77cc227d73bfa677c52a27e4e73e473dc58661c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-15111-ordered-nearest-neighbor-rounding/tree/f77cc227d73bfa677c52a27e4e73e473dc58661c)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-15111-ordered-nearest-neighbor-rounding) · [Record](../data/records/dagstuhl-15111-ordered-nearest-neighbor-rounding.json) · [PDF](https://github.com/zianyan233/dagstuhl-15111-ordered-nearest-neighbor-rounding/blob/f77cc227d73bfa677c52a27e4e73e473dc58661c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-15111-ordered-nearest-neighbor-rounding/tree/f77cc227d73bfa677c52a27e4e73e473dc58661c) · [10.5281/zenodo.25741795](https://doi.org/10.5281/zenodo.25741795)
 
 Yuanhongde Wang
 
