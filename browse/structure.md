@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-45 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+46 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -203,6 +203,40 @@ Yuanhongde Wang
 [Source · Author version · Corollary 5.5, p. 21](https://arxiv.org/pdf/2507.16031#page=21)
 
 [Source · Subsequent preprint · Hebbar et al., Corollary 1.3 and §3](https://arxiv.org/pdf/2609.21889#page=3)
+
+## Abelian squares shared by Sturmian factors
+
+Sturmian 词的不同因子共有的阿贝尔平方
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-14111-sturmian-common-squares) · [Record](../data/records/dagstuhl-14111-sturmian-common-squares.json) · [PDF](https://github.com/zianyan233/dagstuhl-14111-sturmian-common-squares/blob/9af8c089da925caaec51d2fe43fd9425cc9cb728/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-14111-sturmian-common-squares/tree/9af8c089da925caaec51d2fe43fd9425cc9cb728)
+
+Yuanhongde Wang
+
+[Fici, Dagstuhl Seminar 14111, §3.5, Question 4, p. 35](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume04/Issue03/DagRep.4.3/DagRep.4.3.pdf#page=37). Another proof of the known negative answer and uniform criterion [Fici–Mignosi–Shallit, Corollary 26](https://arxiv.org/pdf/1701.00948#page=17). Additional results: for every Sturmian word, at least floor(n/5) distinct length-n factors share a quadratic-size set of distinct abelian squares for all sufficiently large n. Thus the equal-weight mean is asymptotically quadratic, including the unbounded case asked about in §6 of that later paper. This does not assert a positive bound at n = 1. The frequency-weighted mean, like the minimum, is quadratic exactly for bounded partial quotients. Counts are of strings, not Parikh classes. No priority claim. For 1 ≤ q ≤ n the frequency of length-n windows with more than nq distinct nonempty substrings is at most (n−q+1) times the distance from qα to the nearest integer.
+
+[Fici，Dagstuhl Seminar 14111，§3.5，问题 4，第 35 页](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume04/Issue03/DagRep.4.3/DagRep.4.3.pdf#page=37)。已知否定答案及一致判据的另一证明，参见 [Fici–Mignosi–Shallit 推论 26](https://arxiv.org/pdf/1701.00948#page=17)。附加结论：每个 Sturmian 词对所有充分大的 n，至少 ⌊n/5⌋ 个不同长 n 因子共有二次量级的不同阿贝尔平方。按不同因子等权平均渐近为二次量级（不要求 n = 1 时有正下界），包括后续论文 §6 询问的部分商无界情形；按出现频率加权则与最小值一样，当且仅当部分商有界时为二次量级。按字串而非 Parikh 类计数，不主张首创。 对 1≤q≤n，含多于 nq 个不同非空子串的长 n 窗口，其频率至多为 (n−q+1) 乘以 qα 到最近整数的距离。
+
+**Reported checks** · With trusted preinstalled native Lean 4.36.0 (bundled Std) and Python 3 first on PATH, from the source root: unset LEAN_PATH LEAN_SRC_PATH; lean --version; lean -j1 Key.lean; python3 -IB check.py. Confirm the version first. No Lake or Mathlib is required by these commands. Do not assume a repackaged wrapper works offline; a lake env fallback may resolve external dependencies. The 27 axiom reports use only propext, Classical.choice and Quot.sound. Lean covers block equality, periods, the explicit counterexample, Question 4, shared families, both directions of the bounded-exponent criterion and the deterministic substring bound and defect implication. Paper only: the cumulative-count interpretation, asymptotics, classical Sturmian characterizations, means, probabilities, rotation and continued fractions. Separate PDF build: tectonic --only-cached --untrusted paper/main.tex (0.17.0).
+
+[Source · G. Fici · Dagstuhl Reports 4(3), 28–46 (2014), §3.5, Question 4, p. 35](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume04/Issue03/DagRep.4.3/DagRep.4.3.pdf#page=37)
+
+[Source · Dagstuhl Seminar 14111 · report record](https://doi.org/10.4230/DagRep.4.3.28)
+
+[Source · G. Fici and F. Mignosi · WORDS 2015, pp. 122–134 · author version, Corollary 3 and conclusion](https://arxiv.org/pdf/1506.03562#page=11)
+
+[Source · WORDS 2015 · conference chapter](https://doi.org/10.1007/978-3-319-23660-5_11)
+
+[Source · G. Fici, F. Mignosi and J. Shallit · Theoretical Computer Science 684 (2017), 29–42](https://doi.org/10.1016/j.tcs.2017.02.012)
+
+[Source · Author version · Corollary 26 and §6, p. 17](https://arxiv.org/pdf/1701.00948#page=17)
+
+[Source · G. Fici and S. Puzynina · survey, Definitions 4–5](https://arxiv.org/pdf/2207.09937#page=11)
+
+[Source · Š. Starosta · Isabelle/HOL background](https://arxiv.org/abs/2303.11445)
+
+[Source · Fici, Mignosi and Shallit · Propositions 6–7, p. 5 (periodic compression and shared patterns)](https://arxiv.org/pdf/1701.00948#page=5)
+
+[Source · Fici et al. · Abelian powers and repetitions in Sturmian words, Proposition 3.3](https://arxiv.org/pdf/1506.02797#page=8)
 
 ## Algebraic, Elliptic, and Lean 4 Obstructions for Five Boyer Magic-Square Enigmas
 
