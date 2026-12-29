@@ -5,6 +5,7 @@
   "zh": "一列无限集同时实现所有初段和集",
   "evidence": "conditional",
   "doi": [
+    "10.5281/zenodo.25738402",
     "10.5281/zenodo.25736614"
   ],
   "repository": "https://github.com/zianyan233/jams-infinite-initial-sumsets",
