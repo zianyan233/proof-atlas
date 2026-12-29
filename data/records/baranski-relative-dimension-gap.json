@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/baranski-relative-dimension-gap",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25738277"
+  ],
   "claims": [],
   "revision": "28e37e0a21e4b53fce77ee763827ff6f7006d645"
 }

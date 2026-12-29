@@ -36,7 +36,7 @@ python3 atlas.py check --views
 
 ## 最新预印本
 
-[欧氏树覆盖](https://github.com/zianyan233/soda-euclidean-tree-cover-d/releases/tag/v1.0.0) · [无限初段和集](https://github.com/zianyan233/jams-infinite-initial-sumsets/releases/tag/v1.0.0) · [前缀平均值](https://github.com/zianyan233/tocl-one-variable-prefix-averages/releases/tag/v1.0.0) · [历史条目](ARCHIVE.zh-CN.md#最新预印本)
+[欧氏树覆盖](https://github.com/zianyan233/soda-euclidean-tree-cover-d/releases/tag/v1.0.0) · [无限初段和集（引用修订）](https://github.com/zianyan233/jams-infinite-initial-sumsets/releases/tag/v1.0.1) · [前缀平均值](https://github.com/zianyan233/tocl-one-variable-prefix-averages/releases/tag/v1.0.0) · [历史条目](ARCHIVE.zh-CN.md#最新预印本)
 
 ## 许可
 

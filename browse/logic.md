@@ -296,7 +296,7 @@ Matching nondeterministic workspace scales and shortest-witness exponents for a 
 
 两个方向，同一见证：非对称距离空间上的二变量逻辑
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-two-directions-one-witness) · [Record](../data/records/tocl-two-directions-one-witness.json) · [PDF](https://github.com/zianyan233/tocl-two-directions-one-witness/blob/b9ba98d511640d141c8193727c0f75f445d7fb89/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-two-directions-one-witness/tree/b9ba98d511640d141c8193727c0f75f445d7fb89)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-two-directions-one-witness) · [Record](../data/records/tocl-two-directions-one-witness.json) · [PDF](https://github.com/zianyan233/tocl-two-directions-one-witness/blob/b9ba98d511640d141c8193727c0f75f445d7fb89/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-two-directions-one-witness/tree/b9ba98d511640d141c8193727c0f75f445d7fb89) · [10.5281/zenodo.25738256](https://doi.org/10.5281/zenodo.25738256)
 
 Yuanhongde Wang
 

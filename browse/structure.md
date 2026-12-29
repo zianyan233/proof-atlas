@@ -276,21 +276,23 @@ Yuanhongde Wang
 
 一列无限集同时实现所有初段和集
 
-**Conditional Lean · 有前提** · [Repository](https://github.com/zianyan233/jams-infinite-initial-sumsets) · [Record](../data/records/jams-infinite-initial-sumsets.json) · [PDF](https://github.com/zianyan233/jams-infinite-initial-sumsets/blob/9d50a77e34ab61b20de62158ff3fa6689e78300f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jams-infinite-initial-sumsets/tree/9d50a77e34ab61b20de62158ff3fa6689e78300f) · [10.5281/zenodo.25736614](https://doi.org/10.5281/zenodo.25736614)
+**Conditional Lean · 有前提** · [Repository](https://github.com/zianyan233/jams-infinite-initial-sumsets) · [Record](../data/records/jams-infinite-initial-sumsets.json) · [PDF](https://github.com/zianyan233/jams-infinite-initial-sumsets/blob/00eb81efc05460835156b3bfd64b6cd98fd9fa10/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jams-infinite-initial-sumsets/tree/00eb81efc05460835156b3bfd64b6cd98fd9fa10) · [10.5281/zenodo.25736614](https://doi.org/10.5281/zenodo.25736614)
 
 Yuanhongde Wang
 
-[Kra–Moreira–Richter–Robertson, Question 8.1](https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46). Affirmative paper proof, including countably infinite abelian groups and positive density of common translates of finite initial rectangles. Lean proves the positive-integer conclusion from explicit local dynamical inputs.
+[Kra–Moreira–Richter–Robertson, Question 8.1](https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46), already answered by [Hernández–Kousek–Radić, Corollary C](https://arxiv.org/abs/2510.18788). Alternative finite-cube paper proof, including countably infinite abelian groups and positive density of common translates of finite initial rectangles. Lean proves the positive-integer conclusion from explicit local dynamical inputs. No priority claim. [Citation-corrected v1.0.1](https://github.com/zianyan233/jams-infinite-initial-sumsets/releases/tag/v1.0.1); DOI 10.5281/zenodo.25736614 is the earlier v1.0.0 record.
 
-[Kra 等，问题 8.1](https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46)。纸面肯定证明，兼及可数无限交换群和有限初段矩形的公共平移正密度。Lean 从显式动力系统输入推出正整数原题结论。
+[Kra 等，问题 8.1](https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46) 已由 [Hernández–Kousek–Radić，Corollary C](https://arxiv.org/abs/2510.18788) 肯定解决。本文为另一种有限维立方体证明，兼及可数无限交换群与有限矩形公共平移正密度；Lean 仅从显式动力系统输入推出正整数结论。不主张优先权。[v1.0.1 引用修订版](https://github.com/zianyan233/jams-infinite-initial-sumsets/releases/tag/v1.0.1)，DOI 10.5281/zenodo.25736614 属于原 v1.0.0。
 
-**Reported checks** · Lean 4.36.0, one module, 18 standard-axiom checks. InitialSums.question81 takes AnalyticInput explicitly. The shift construction, ergodic lifting and simultaneous return, general groups and common-translate density are paper-only. Cached untrusted Tectonic build passed.
+**Reported checks** · Lean 4.36.0, one module, 18 standard-axiom checks. InitialSums.question81 takes AnalyticInput explicitly. The shift construction, ergodic lifting and simultaneous return, general groups and common-translate density are paper-only. Original cached untrusted Tectonic build passed. Citation correction rebuilt with pdfLaTeX; Lean source and pinned dependencies unchanged.
 
 [Source · JAMS 37 (2024), 637–682 · §8.1, Question 8.1, accepted manuscript p. 45](https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46)
 
 [Source · Journal of the American Mathematical Society · Source article](https://doi.org/10.1090/jams/1030)
 
 [Source · Kra et al., survey · Conjecture 2.10](https://arxiv.org/pdf/2311.06197#page=6)
+
+[Source · Hernández–Kousek–Radić · prior affirmative solution, Corollary C and proof in §3.2 (arXiv:2510.18788v1)](https://arxiv.org/abs/2510.18788)
 
 [Source · Li–Su · local cube operations, proofs of Propositions 2.22–2.23](https://arxiv.org/pdf/2610.39637#page=17)
 

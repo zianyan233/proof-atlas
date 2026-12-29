@@ -212,7 +212,7 @@ Yuanhongde Wang
 
 Barański 海绵的最大相对维数差渐近于环境维数的一半
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/baranski-relative-dimension-gap) · [Record](../data/records/baranski-relative-dimension-gap.json) · [PDF](https://github.com/zianyan233/baranski-relative-dimension-gap/blob/28e37e0a21e4b53fce77ee763827ff6f7006d645/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/baranski-relative-dimension-gap/tree/28e37e0a21e4b53fce77ee763827ff6f7006d645)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/baranski-relative-dimension-gap) · [Record](../data/records/baranski-relative-dimension-gap.json) · [PDF](https://github.com/zianyan233/baranski-relative-dimension-gap/blob/28e37e0a21e4b53fce77ee763827ff6f7006d645/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/baranski-relative-dimension-gap/tree/28e37e0a21e4b53fce77ee763827ff6f7006d645) · [10.5281/zenodo.25738277](https://doi.org/10.5281/zenodo.25738277)
 
 Yuanhongde Wang
 

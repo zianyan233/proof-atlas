@@ -23,7 +23,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-two-directions-one-witness",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25738256"
+  ],
   "claims": [],
   "revision": "b9ba98d511640d141c8193727c0f75f445d7fb89"
 }

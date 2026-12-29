@@ -38,7 +38,7 @@ python3 atlas.py check --views
 
 ## Latest preprints
 
-[Euclidean tree covers](https://github.com/zianyan233/soda-euclidean-tree-cover-d/releases/tag/v1.0.0) · [Infinite initial sums](https://github.com/zianyan233/jams-infinite-initial-sumsets/releases/tag/v1.0.0) · [Prefix averages](https://github.com/zianyan233/tocl-one-variable-prefix-averages/releases/tag/v1.0.0) · [Earlier entries](ARCHIVE.md#latest-preprints)
+[Euclidean tree covers](https://github.com/zianyan233/soda-euclidean-tree-cover-d/releases/tag/v1.0.0) · [Infinite initial sums (citation correction)](https://github.com/zianyan233/jams-infinite-initial-sumsets/releases/tag/v1.0.1) · [Prefix averages](https://github.com/zianyan233/tocl-one-variable-prefix-averages/releases/tag/v1.0.0) · [Earlier entries](ARCHIVE.md#latest-preprints)
 
 ## License
 
