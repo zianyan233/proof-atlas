@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-49 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+50 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -721,6 +721,36 @@ Yuanhongde Wang
 [Source · Snir · ICALP 1980, 621–631](https://doi.org/10.1007/3-540-10003-2_103)
 
 [Source · Dörfler and Rogovskyy · §7, monotone formula framework](https://arxiv.org/pdf/2611.06608)
+
+## Johnson packings and the 8/7-Rayleigh conjecture
+
+约翰逊图装填与 8/7-Rayleigh 猜想
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-rayleigh-johnson-packings) · [Record](../data/records/annals-rayleigh-johnson-packings.json) · [PDF](https://github.com/zianyan233/annals-rayleigh-johnson-packings/blob/d34bc549f88ea6cfa0fa26735266140e4fc8e0d4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-rayleigh-johnson-packings/tree/d34bc549f88ea6cfa0fa26735266140e4fc8e0d4)
+
+Yuanhongde Wang
+
+An alternative construction for the known negative answer to [Brändén–Huh, Conjecture 3.12](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=37). A rank-seven matroid on fourteen elements gives 100/87 > 8/7. Lean checks basis exchange, four counts, failure of the quantified condition and the ratio via Mathlib formal partial derivatives. The converse is cited. Nonrepresentability, exclusion of free extensions and coextensions, reweighting, the general deletion criterion and counting are paper results.
+
+[Brändén–Huh 猜想 3.12](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=37) 已知否定答案的另一构造。14 元秩 7 拟阵给出 100/87 > 8/7。Lean 验证基交换、四格计数、全称条件失败，并用 Mathlib 形式偏导直接验证比值。逆向引用原定理。不可表示性、排除自由扩张和余扩张、改权上界、一般删基判据及计数为纸面证明。
+
+**Reported checks** · Lean 4.36.0 with Mathlib, one file, 17 standard-axiom checks. Packing.counterexample uses the basis exchange definition; Packing.polynomial_ratio uses MvPolynomial.pderiv and eval. No bundled Matroid or analytic calculus bridge. Independent Python regression checks all 2695 ridges against 2383 bases, contraction ranks, circuit covers and negative controls. TeX built separately.
+
+[Source · Brändén–Huh, Annals of Mathematics 192 (2020), 821–891, Conjecture 3.12, p. 857](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=37)
+
+[Source · Definition 2.18, p. 840](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=20)
+
+[Source · Brändén–Huh, Theorem 3.10 (6) ⇒ (8), p. 856](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=36)
+
+[Source · ICARM · ternary witness, Divoux–Wang Family 1 and Eur Family 4](https://raw.githubusercontent.com/icarm/matroid-correlation-constants/main/src/mathematics.ts)
+
+[Source · McBee, Exchange inequalities and the correlation constants of fields, §§5–7, including Divoux–Wang's free construction](https://hexagonmath.org/pdf/2612.01434v1#page=6)
+
+[Source · Graham–Sloane · Lower bounds for constant weight codes](https://doi.org/10.1109/TIT.1980.1056141)
+
+[Source · Bansal–Pendavingh–van der Pol · Theorem 7](https://arxiv.org/pdf/1206.6270v5#page=4)
+
+[Source · Nelson–van der Pol · Doubly exponentially many Ingleton matroids, Lemma 4.2](https://arxiv.org/pdf/1710.01924#page=10)
 
 ## Left and right turns in path compression: a top-down proof of the inverse-Ackermann bound
 

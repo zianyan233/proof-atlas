@@ -7,6 +7,7 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 [Source](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf)
 
 - [annals-lorentzian-triangle-cover](../data/records/annals-lorentzian-triangle-cover.json)
+- [annals-rayleigh-johnson-packings](../data/records/annals-rayleigh-johnson-packings.json)
 - [lorentzian-ball-shared-row-transport](../data/records/lorentzian-ball-shared-row-transport.json)
 
 [Source](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf)
