@@ -35,7 +35,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/te-dynamic-matching-block-repair",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25744790"
+  ],
   "claims": [],
   "revision": "55aca396b63256fbe24e111cb3a42851f42fcd2d"
 }

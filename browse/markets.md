@@ -84,7 +84,7 @@ Yuanhongde Wang
 
 用阻挡对修复动态匹配
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/te-dynamic-matching-block-repair) · [Record](../data/records/te-dynamic-matching-block-repair.json) · [PDF](https://github.com/zianyan233/te-dynamic-matching-block-repair/blob/55aca396b63256fbe24e111cb3a42851f42fcd2d/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/te-dynamic-matching-block-repair/tree/55aca396b63256fbe24e111cb3a42851f42fcd2d)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/te-dynamic-matching-block-repair) · [Record](../data/records/te-dynamic-matching-block-repair.json) · [PDF](https://github.com/zianyan233/te-dynamic-matching-block-repair/blob/55aca396b63256fbe24e111cb3a42851f42fcd2d/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/te-dynamic-matching-block-repair/tree/55aca396b63256fbe24e111cb3a42851f42fcd2d) · [10.5281/zenodo.25744790](https://doi.org/10.5281/zenodo.25744790)
 
 Yuanhongde Wang
 
