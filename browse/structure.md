@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-28 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+29 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -21,6 +21,28 @@ Answers [Karp–Purbhoo, Problem 5.24](https://arxiv.org/pdf/2309.04645v2#page=6
 [Source · Karp–Purbhoo, Problem 5.24 (arXiv v2, p. 67)](https://arxiv.org/pdf/2309.04645v2#page=67)
 
 [Source · Source article: Journal of the American Mathematical Society, in press](https://doi.org/10.1090/jams/1087)
+
+## A cubic saddle at the 77-point M22 code
+
+77 点 M22 球面码的三阶鞍点
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/m22-cubic-saddle) · [Record](../data/records/m22-cubic-saddle.json) · [PDF](https://github.com/zianyan233/m22-cubic-saddle/blob/017868b02aaef207d1da72dc6c76e632288d2b98/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/m22-cubic-saddle/tree/017868b02aaef207d1da72dc6c76e632288d2b98)
+
+Yuanhongde Wang
+
+[Cohn–Kumar, JAMS 20 (2007), p. 107](https://arxiv.org/pdf/math/0607446#page=9). Another proof of the known negative answer for the 77-point Higman–Sims kissing configuration. For the cubic potential (4−r)³ in squared distance, the Hessian is positive semidefinite with nullity 385 modulo rotations, yet each negative-inner-product edge yields third-order descent. A separate rational code gives a global witness. Unlike the logarithmic comparison in [Cohn–de Laat–Leijenhorst, §1.4](https://arxiv.org/pdf/2403.16874v2#page=9), the local proof uses an extremal projection in edge space. No claim about the 105- or 336-point cases.
+
+[Cohn–Kumar，JAMS 20 (2007)，第107页](https://arxiv.org/pdf/math/0607446#page=9)。Higman–Sims 码的 77 点接触层不具普适最优性，本文为已知否定结论的另一证明。平方弦距势 (4−r)³ 的 Hessian 半正定，除去旋转后核维数为 385，但每条负内积边都给出三阶下降。与 [Cohn–de Laat–Leijenhorst §1.4](https://arxiv.org/pdf/2403.16874v2#page=9) 的对数能比较不同，局部证明用边空间极值投影。另有有理坐标全局反例。不涉及 105 或 336 点情形。
+
+**Reported checks** · Lean 4.36.0 and Mathlib, 13 axiom reports. M22.answer proves the rational energy counterexample for every unit configuration with the given two-shell profile, including complete monotonicity and distinctness. The profile identification uses published data. Only scalar steps of the local saddle proof are formalized. Run sh verify.sh with compiled dependencies on LEAN_PATH.
+
+[Source · Cohn and Kumar · JAMS 20 (2007), 99–148, §1 p. 107, unnumbered 77-point question](https://arxiv.org/pdf/math/0607446#page=9)
+
+[Source · Cohn and Kumar · original publication](https://doi.org/10.1090/S0894-0347-06-00546-7)
+
+[Source · Cohn, de Laat and Leijenhorst · known negative answer, §1.4 p. 9](https://arxiv.org/pdf/2403.16874v2#page=9)
+
+[Source · Bajnok · Constructions of spherical 3-designs](https://arxiv.org/abs/2404.15544)
 
 ## A cubic tiling that is not weakly periodic
 
