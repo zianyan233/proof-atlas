@@ -140,7 +140,7 @@ Yuanhongde Wang
 
 由多面体交换遗憾显式构造收益表
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-swap-regret-explicit-tables) · [Record](../data/records/ec-swap-regret-explicit-tables.json) · [PDF](https://github.com/zianyan233/ec-swap-regret-explicit-tables/blob/baa603575772de5534c6beb8bb8c3f152106fd8b/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-swap-regret-explicit-tables/tree/baa603575772de5534c6beb8bb8c3f152106fd8b)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-swap-regret-explicit-tables) · [Record](../data/records/ec-swap-regret-explicit-tables.json) · [PDF](https://github.com/zianyan233/ec-swap-regret-explicit-tables/blob/baa603575772de5534c6beb8bb8c3f152106fd8b/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-swap-regret-explicit-tables/tree/baa603575772de5534c6beb8bb8c3f152106fd8b) · [10.5281/zenodo.25749775](https://doi.org/10.5281/zenodo.25749775)
 
 Yuanhongde Wang
 

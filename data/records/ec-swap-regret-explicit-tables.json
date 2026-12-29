@@ -39,7 +39,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/ec-swap-regret-explicit-tables",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25749775"
+  ],
   "claims": [],
   "revision": "baa603575772de5534c6beb8bb8c3f152106fd8b"
 }
