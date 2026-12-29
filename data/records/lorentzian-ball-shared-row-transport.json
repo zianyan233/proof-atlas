@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/lorentzian-ball-shared-row-transport",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25741808"
+  ],
   "claims": [],
   "revision": "a6df060e9a175b72476b393b5e21cf50d3edc11d"
 }

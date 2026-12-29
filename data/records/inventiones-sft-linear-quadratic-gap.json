@@ -23,7 +23,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/inventiones-sft-linear-quadratic-gap",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25742086"
+  ],
   "claims": [],
   "revision": "2f7d557f670a8a699f6907203929927477c65f00"
 }
