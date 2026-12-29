@@ -1,0 +1,41 @@
+{
+  "id": "dagstuhl-biclique-isolates-exact-cut",
+  "topic": "structure",
+  "title": "Editing to a biclique and isolates: another proof via an exact cut identity",
+  "zh": "编辑为完全二部图与孤点：用精确割恒等式给出的另一证明",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Fernau, Dagstuhl 14071 §4.2, p. 54, second problem](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume04/Issue02/14071/DagRep.4.2.38/DagRep.4.2.38.pdf#page=17). Another proof of the [known NP-completeness theorem](https://www.uni-marburg.de/de/fb12/arbeitsgruppen/algorith/paper/clique-edit-wads15.pdf#page=7) for editing to one biclique plus isolates, with both shores free. On connected bipartite inputs of diameter four the reduction gives an affine edit formula and two optimal target edge sets per maximum labelled cut.",
+  "scope_zh": "[Fernau，Dagstuhl 14071 §4.2 第54页第二问](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume04/Issue02/14071/DagRep.4.2.38/DagRep.4.2.38.pdf#page=17)。[已知 NP 完全性定理](https://www.uni-marburg.de/de/fb12/arbeitsgruppen/algorith/paper/clique-edit-wads15.pdf#page=7)的另一证明：增删边得到一个完全二部图和若干孤点，两部均不预先指定。归约产生直径四的连通二分图，最优编辑数是最大割值的仿射函数，每个最大带标号割对应两个最优目标边集。",
+  "verification": "Lean 4.36.0 and pinned Mathlib, one module, 18 standard-axiom checks. Islands.reduction constructs the design and proves the integer threshold equivalence including disjoint nonempty shores and edit costs. The bit complexity, NP classification, diameter and full optimizer bijection are proved on paper. Separate finite regression passed.",
+  "sources": [
+    {
+      "label": "Henning Fernau · Edit into Biclique & Isolates · Dagstuhl Reports 4(2), §4.2, p. 54 (2014)",
+      "url": "https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume04/Issue02/14071/DagRep.4.2.38/DagRep.4.2.38.pdf#page=17"
+    },
+    {
+      "label": "Hüffner, Komusiewicz & Nichterlein · WADS 2015, Theorem 5 (complementary problem)",
+      "url": "https://www.uni-marburg.de/de/fb12/arbeitsgruppen/algorith/paper/clique-edit-wads15.pdf#page=7"
+    },
+    {
+      "label": "Damaschke & Mogren · Editing the Simplest Graphs · WALCOM 2014",
+      "url": "https://www.cse.chalmers.se/~ptr/esg.pdf"
+    },
+    {
+      "label": "Gillis & Vavasis · Mathematics of Operations Research 43(4), Theorem 1",
+      "url": "https://doi.org/10.1287/moor.2017.0895"
+    },
+    {
+      "label": "Dan et al. · MFCS 2018, Theorem 7",
+      "url": "https://doi.org/10.4230/LIPIcs.MFCS.2018.41"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/dagstuhl-biclique-isolates-exact-cut",
+  "doi": [],
+  "claims": [],
+  "revision": "4e3b9c12147275fb4928e7504d6cb268801234c2"
+}

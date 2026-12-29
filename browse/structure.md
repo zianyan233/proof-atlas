@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-27 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+28 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -281,6 +281,30 @@ Yuanhongde Wang
 **Reported checks** · Lean 4.33.1 and pinned Mathlib: six source modules, the literal q = 2 finite-infimum endpoint on the original four-generator word metric, and 17 checks using only standard axioms. The general-q estimates, exact block constants and fixed-target refinement are proved in the manuscript rather than formalized. An independent exact Python regression passed.
 
 [Source · Acta Mathematica 229 (2022) · Naor–Young, Appendix A, Question A.5, p. 195](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141)
+
+## Editing to a biclique and isolates: another proof via an exact cut identity
+
+编辑为完全二部图与孤点：用精确割恒等式给出的另一证明
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-biclique-isolates-exact-cut) · [Record](../data/records/dagstuhl-biclique-isolates-exact-cut.json) · [PDF](https://github.com/zianyan233/dagstuhl-biclique-isolates-exact-cut/blob/4e3b9c12147275fb4928e7504d6cb268801234c2/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-biclique-isolates-exact-cut/tree/4e3b9c12147275fb4928e7504d6cb268801234c2)
+
+Yuanhongde Wang
+
+[Fernau, Dagstuhl 14071 §4.2, p. 54, second problem](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume04/Issue02/14071/DagRep.4.2.38/DagRep.4.2.38.pdf#page=17). Another proof of the [known NP-completeness theorem](https://www.uni-marburg.de/de/fb12/arbeitsgruppen/algorith/paper/clique-edit-wads15.pdf#page=7) for editing to one biclique plus isolates, with both shores free. On connected bipartite inputs of diameter four the reduction gives an affine edit formula and two optimal target edge sets per maximum labelled cut.
+
+[Fernau，Dagstuhl 14071 §4.2 第54页第二问](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume04/Issue02/14071/DagRep.4.2.38/DagRep.4.2.38.pdf#page=17)。[已知 NP 完全性定理](https://www.uni-marburg.de/de/fb12/arbeitsgruppen/algorith/paper/clique-edit-wads15.pdf#page=7)的另一证明：增删边得到一个完全二部图和若干孤点，两部均不预先指定。归约产生直径四的连通二分图，最优编辑数是最大割值的仿射函数，每个最大带标号割对应两个最优目标边集。
+
+**Reported checks** · Lean 4.36.0 and pinned Mathlib, one module, 18 standard-axiom checks. Islands.reduction constructs the design and proves the integer threshold equivalence including disjoint nonempty shores and edit costs. The bit complexity, NP classification, diameter and full optimizer bijection are proved on paper. Separate finite regression passed.
+
+[Source · Henning Fernau · Edit into Biclique &amp; Isolates · Dagstuhl Reports 4(2), §4.2, p. 54 (2014)](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume04/Issue02/14071/DagRep.4.2.38/DagRep.4.2.38.pdf#page=17)
+
+[Source · Hüffner, Komusiewicz &amp; Nichterlein · WADS 2015, Theorem 5 (complementary problem)](https://www.uni-marburg.de/de/fb12/arbeitsgruppen/algorith/paper/clique-edit-wads15.pdf#page=7)
+
+[Source · Damaschke &amp; Mogren · Editing the Simplest Graphs · WALCOM 2014](https://www.cse.chalmers.se/~ptr/esg.pdf)
+
+[Source · Gillis &amp; Vavasis · Mathematics of Operations Research 43(4), Theorem 1](https://doi.org/10.1287/moor.2017.0895)
+
+[Source · Dan et al. · MFCS 2018, Theorem 7](https://doi.org/10.4230/LIPIcs.MFCS.2018.41)
 
 ## Exactly d trees for constant stretch in Euclidean d-space
 
