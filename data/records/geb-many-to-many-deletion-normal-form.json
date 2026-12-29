@@ -6,17 +6,21 @@
   "evidence": "scoped",
   "pdf": "paper/main.pdf",
   "lean_files": 1,
-  "scope": "[Gutin, Neary and Yeo, §5, p. 541](https://findresearcher.sdu.dk/ws/portalfiles/portal/238569725/1_s2.0_S0899825623001033_main.pdf#page=14). For arbitrary bilateral contract sets, substitutes, set IRC and blocking by sets of new contracts, every exhaustive batch order preserves the entire stable family and computes the greatest fixed menu. Uniqueness is equivalent to full acceptance and to a sink in every nonempty induced rejection subgraph (acyclicity for finite menus). Smaller fixed menus encode stable intervals. This gives another proof of known stable existence and a contract-menu derivation of an interval reduction known in preference models. No priority claim; not unrestricted complementarities or every core notion.",
-  "scope_zh": "[Gutin、Neary 与 Yeo 第 5 节第 541 页](https://findresearcher.sdu.dk/ws/portalfiles/portal/238569725/1_s2.0_S0899825623001033_main.pdf#page=14)。对任意双边合同集、可替代性、集合式 IRC 与新合同集阻挡，任意穷尽的分批删除均保持全部稳定结果，得到最大不动菜单。稳定结果唯一、双方全收、正规形拒绝图每个非空诱导子图有汇点等价；有限时图条件即无环。较小不动菜单编码稳定区间。存在性为已知定理的另一证明；偏好模型已有区间约化，这里给出合同菜单推导。不主张首解，不涵盖任意互补性或所有核心概念。",
+  "scope": "Motivated by [Gutin, Neary and Yeo, §5, p. 541](https://arxiv.org/pdf/2106.12977v4#page=26); [Sadler (JET 2026), §4 Proposition 2](https://doi.org/10.1016/j.jet.2026.106208) already gives a many-to-many normal-form uniqueness characterization in a finite network-formation model. This independent contract-choice formulation assumes substitutes, set IRC and blocking by sets of new contracts, allowing arbitrary bilateral contract sets and multiple contracts per pair. Every exhaustive batch order preserves the stable family and computes the greatest fixed menu; uniqueness is full acceptance or a sink in every nonempty induced rejection subgraph (acyclicity for finite menus). The two-witness description and fixed-menu interval correspondence are established for this formulation. Stable existence and interval reduction have known proofs. We do not identify the two models, claim a strict generalization or priority, or cover one-sided networks, unrestricted complementarities or every core notion.",
+  "scope_zh": "[Gutin、Neary 与 Yeo 第5节第541页历史问题](https://arxiv.org/pdf/2106.12977v4#page=26)；[Sadler（JET 2026）第4节命题2](https://doi.org/10.1016/j.jet.2026.106208) 已在有限网络形成模型中给出多对多正规形唯一性判据。本文独立采用双边合同选择函数、可替代性、集合式 IRC、新合同集阻挡，允许任意合同集合和每对主体多个合同。任意穷尽分批删除保持全部稳定结果并得到最大不动菜单；唯一性等价于共同接受全部菜单、每个非空诱导拒绝子图有汇点（有限时即无环）。在这一模型中证明双见证描述与不动菜单/稳定区间对应。稳定存在性与区间约化已有证明。不主张两个模型等价、严格推广或首解，也不涵盖单侧网络、任意互补性或所有核心概念。",
   "verification": "Lean 4.36.0, Mathlib v4.36.0: one portable module, 19 standard-axiom checks. Generated-menu existence and preservation, greatest fixed point, set-blocking characterization, split witnesses, finite cycles and interval cuts. Agent aggregation, ordinal scheduling, quota specialization, translation of opposite comparisons and examples on paper. Independent Python checks on 1,225 ordered three-contract markets and finite examples.",
   "sources": [
     {
-      "label": "Gutin, Neary and Yeo, Games and Economic Behavior 141 (2023), 529–547, §5 p. 541, unnumbered many-to-many question",
-      "url": "https://findresearcher.sdu.dk/ws/portalfiles/portal/238569725/1_s2.0_S0899825623001033_main.pdf#page=14"
+      "label": "Gutin, Neary and Yeo, Games and Economic Behavior 141 (2023), 529–547, §5 p. 541, historical many-to-many question (author manuscript §5 p. 26)",
+      "url": "https://arxiv.org/pdf/2106.12977v4#page=26"
     },
     {
       "label": "Unique stable matchings, Theorem 1, p. 536",
       "url": "https://doi.org/10.1016/j.geb.2023.07.010"
+    },
+    {
+      "label": "Sadler, Classical matching via network formation, Journal of Economic Theory 236 (2026), 106208, §4 Proposition 2 (prior many-to-many normal-form uniqueness characterization)",
+      "url": "https://doi.org/10.1016/j.jet.2026.106208"
     },
     {
       "label": "Hatfield and Kominers, Games and Economic Behavior 101 (2017), 78–97, Definition 2",
@@ -53,5 +57,5 @@
   "repository": "https://github.com/zianyan233/geb-many-to-many-deletion-normal-form",
   "doi": [],
   "claims": [],
-  "revision": "9deeb786192e96c3ae15eedd847e0973991faf38"
+  "revision": "0313116ee7e17f155fe8ae10d35be05ea47cb112"
 }
