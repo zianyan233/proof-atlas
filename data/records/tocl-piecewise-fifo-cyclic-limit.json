@@ -1,0 +1,29 @@
+{
+  "id": "tocl-piecewise-fifo-cyclic-limit",
+  "topic": "logic",
+  "title": "Computing piecewise FIFO limit languages with cyclic message routes",
+  "zh": "含环消息路由下分段 FIFO 极限语言的有效构造",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Ghafari et al., after Theorem 5.13](https://www.cs.utexas.edu/~tocl/a/465ghafari.pdf#page=21). The manuscript gives a construction of the full joint limit language for arbitrary communication cycles, including conditional transfers. Four supporting results are checked in Lean; the algorithm and completeness proof are on paper.",
+  "scope_zh": "[Ghafari 等，定理 5.13 后](https://www.cs.utexas.edu/~tocl/a/465ghafari.pdf#page=21)。论文给出允许任意通信环及条件转发的联合极限语言构造。Lean 核验四项支撑结果，主算法与完备性为纸面证明。",
+  "verification": "Lean 4.37.0 with Std: Excursion.overtake, Lift.threeRows, Routing.projectRun and Routing.sweep use only standard axioms. Seven finite cyclic routing regressions passed. Component classification, Ramsey extraction, certificate completeness and reduction to languages are not formalized.",
+  "sources": [
+    {
+      "label": "Ghafari, Gurfinkel, Klarlund and Trefler, ACM Trans. Comput. Logic 13(1), 7:1–7:33 (2012), §5, public manuscript p. 21",
+      "url": "https://www.cs.utexas.edu/~tocl/a/465ghafari.pdf#page=21"
+    },
+    {
+      "label": "Reachability Problems in Piecewise FIFO Systems",
+      "url": "https://doi.org/10.1145/2071368.2071375"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit",
+  "doi": [],
+  "claims": [],
+  "revision": "67934dbff1d9743754f5ad95bc10e648a631252d"
+}

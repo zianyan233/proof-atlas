@@ -2,7 +2,7 @@
 
 # Logic, languages & computability · 逻辑、形式语言与可计算性
 
-26 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+27 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Doubly Exponential Cut-off for Random Population Control
 
@@ -127,6 +127,24 @@ Yuanhongde Wang
 **Reported checks** · Lean checks the short-kernel argument, length stabilization, invariance of finite-list zero tests and conditional chain implications. The limit, oligomorphy and realization of the witnesses are paper arguments. Python checks finite amalgams and Hamming examples.
 
 [Source · LICS 2026 · Yang, Bojańczyk and Klin, §9, first question (p. 82:25)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25)
+
+## Computing piecewise FIFO limit languages with cyclic message routes
+
+含环消息路由下分段 FIFO 极限语言的有效构造
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit) · [Record](../data/records/tocl-piecewise-fifo-cyclic-limit.json) · [PDF](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit/blob/67934dbff1d9743754f5ad95bc10e648a631252d/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit/tree/67934dbff1d9743754f5ad95bc10e648a631252d)
+
+Yuanhongde Wang
+
+[Ghafari et al., after Theorem 5.13](https://www.cs.utexas.edu/~tocl/a/465ghafari.pdf#page=21). The manuscript gives a construction of the full joint limit language for arbitrary communication cycles, including conditional transfers. Four supporting results are checked in Lean; the algorithm and completeness proof are on paper.
+
+[Ghafari 等，定理 5.13 后](https://www.cs.utexas.edu/~tocl/a/465ghafari.pdf#page=21)。论文给出允许任意通信环及条件转发的联合极限语言构造。Lean 核验四项支撑结果，主算法与完备性为纸面证明。
+
+**Reported checks** · Lean 4.37.0 with Std: Excursion.overtake, Lift.threeRows, Routing.projectRun and Routing.sweep use only standard axioms. Seven finite cyclic routing regressions passed. Component classification, Ramsey extraction, certificate completeness and reduction to languages are not formalized.
+
+[Source · Ghafari, Gurfinkel, Klarlund and Trefler, ACM Trans. Comput. Logic 13(1), 7:1–7:33 (2012), §5, public manuscript p. 21](https://www.cs.utexas.edu/~tocl/a/465ghafari.pdf#page=21)
+
+[Source · Reachability Problems in Piecewise FIFO Systems](https://doi.org/10.1145/2071368.2071375)
 
 ## Counting grandchildren in branching time: an exponential gap between GCTL* and Counting-CTL*
 

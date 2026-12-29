@@ -1,0 +1,33 @@
+{
+  "id": "ec-quota-reserve-cutoffs",
+  "topic": "choice",
+  "title": "Which utilities implement quotas and reserves? Indispensable comparisons and sharp marginal rewards",
+  "zh": "哪些效用实现配额与预留规则？不可删的比较与精确边际奖励",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Yokote et al., EC 2025, full version §5, p. 23](https://arxiv.org/pdf/2303.00892v2#page=23). For the cited deterministic type ceilings and reserves-first rules, including their combination, the paper characterizes all real-valued rationalizers on all menus, gives an irredundant comparison system, recovers compatible priorities and provides sharp cutoffs for signed protected-seat rewards. Existence was known. Strict common priority and disjoint types; not a characterization of multivalued choice.",
+  "scope_zh": "[Yokote 等，EC 2025 作者稿 §5 第23页](https://arxiv.org/pdf/2303.00892v2#page=23) 点名的确定性按类上限和预留优先规则及其组合。全菜单上刻画所有实值理性化效用，给出不可删比较、相容优先序识别及可正可负的保护席位奖励阈值。存在性已有结果。共同严格优先序、类型分割；不主张刻画多值对应。",
+  "verification": "Lean 4.36.0, one module, nine standard-axiom checks. The path-independent comparison equivalence, single-test tie witnesses, insertion-table reduction and outside-count lemma are formalized. The policy specialization, order-statistic proof, comparison count and priority graph argument are on paper. Exact small-instance regressions and cached Tectonic build passed.",
+  "sources": [
+    {
+      "label": "ACM EC 2025, p. 1019 · Yokote, Hafalir, Kojima and Yenmez",
+      "url": "https://doi.org/10.1145/3736252.3742661"
+    },
+    {
+      "label": "Full version, §5, p. 23 (unnumbered question); rationalization on p. 10",
+      "url": "https://arxiv.org/pdf/2303.00892v2#page=23"
+    },
+    {
+      "label": "Bando, Imamura and Kawase, ACM EC 2025, p. 4 · full version pp. 24–25",
+      "url": "https://arxiv.org/pdf/2502.09265#page=24"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/ec-quota-reserve-cutoffs",
+  "doi": [],
+  "claims": [],
+  "revision": "b0de9691b87e803bc09d916502e25e550625c212"
+}

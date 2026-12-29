@@ -2,7 +2,7 @@
 
 # Social choice & matching · 社会选择与匹配
 
-16 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+17 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## An 11/8-Approximation and Exact Certificates for Strategyproof Facility Location on a Circle
 
@@ -219,3 +219,23 @@ Yuanhongde Wang
 **Reported checks** · Lean 4.33.1 checks the 6/3/9 witness, all eligible panels and a separating uniform ceiling of 1919/960. The sharper 126/65 and general thresholds are proved on paper.
 
 [Source · ICML 2024 · Ioannis Caragiannis, Evi Micha and Jannik Peters, §8, p. 9, ex-ante comparison](https://raw.githubusercontent.com/mlresearch/v235/main/assets/caragiannis24a/caragiannis24a.pdf#page=9)
+
+## Which utilities implement quotas and reserves? Indispensable comparisons and sharp marginal rewards
+
+哪些效用实现配额与预留规则？不可删的比较与精确边际奖励
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-quota-reserve-cutoffs) · [Record](../data/records/ec-quota-reserve-cutoffs.json) · [PDF](https://github.com/zianyan233/ec-quota-reserve-cutoffs/blob/b0de9691b87e803bc09d916502e25e550625c212/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-quota-reserve-cutoffs/tree/b0de9691b87e803bc09d916502e25e550625c212)
+
+Yuanhongde Wang
+
+[Yokote et al., EC 2025, full version §5, p. 23](https://arxiv.org/pdf/2303.00892v2#page=23). For the cited deterministic type ceilings and reserves-first rules, including their combination, the paper characterizes all real-valued rationalizers on all menus, gives an irredundant comparison system, recovers compatible priorities and provides sharp cutoffs for signed protected-seat rewards. Existence was known. Strict common priority and disjoint types; not a characterization of multivalued choice.
+
+[Yokote 等，EC 2025 作者稿 §5 第23页](https://arxiv.org/pdf/2303.00892v2#page=23) 点名的确定性按类上限和预留优先规则及其组合。全菜单上刻画所有实值理性化效用，给出不可删比较、相容优先序识别及可正可负的保护席位奖励阈值。存在性已有结果。共同严格优先序、类型分割；不主张刻画多值对应。
+
+**Reported checks** · Lean 4.36.0, one module, nine standard-axiom checks. The path-independent comparison equivalence, single-test tie witnesses, insertion-table reduction and outside-count lemma are formalized. The policy specialization, order-statistic proof, comparison count and priority graph argument are on paper. Exact small-instance regressions and cached Tectonic build passed.
+
+[Source · ACM EC 2025, p. 1019 · Yokote, Hafalir, Kojima and Yenmez](https://doi.org/10.1145/3736252.3742661)
+
+[Source · Full version, §5, p. 23 (unnumbered question); rationalization on p. 10](https://arxiv.org/pdf/2303.00892v2#page=23)
+
+[Source · Bando, Imamura and Kawase, ACM EC 2025, p. 4 · full version pp. 24–25](https://arxiv.org/pdf/2502.09265#page=24)
