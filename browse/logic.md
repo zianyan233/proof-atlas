@@ -132,7 +132,7 @@ Yuanhongde Wang
 
 含环消息路由下分段 FIFO 极限语言的有效构造
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit) · [Record](../data/records/tocl-piecewise-fifo-cyclic-limit.json) · [PDF](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit/blob/5c03fb8f5e23958b31e3773262b1743ffcf54bef/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit/tree/5c03fb8f5e23958b31e3773262b1743ffcf54bef)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit) · [Record](../data/records/tocl-piecewise-fifo-cyclic-limit.json) · [PDF](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit/blob/5c03fb8f5e23958b31e3773262b1743ffcf54bef/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit/tree/5c03fb8f5e23958b31e3773262b1743ffcf54bef) · [10.5281/zenodo.25741725](https://doi.org/10.5281/zenodo.25741725)
 
 Yuanhongde Wang
 
@@ -350,7 +350,7 @@ Yuanhongde Wang
 
 二进制有理阈值下近远模态的双层模型与判定
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-near-far-binary-thresholds) · [Record](../data/records/tocl-near-far-binary-thresholds.json) · [PDF](https://github.com/zianyan233/tocl-near-far-binary-thresholds/blob/0347a73756bb5560ee3e7173efd60a86bd3869df/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-near-far-binary-thresholds/tree/0347a73756bb5560ee3e7173efd60a86bd3869df)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-near-far-binary-thresholds) · [Record](../data/records/tocl-near-far-binary-thresholds.json) · [PDF](https://github.com/zianyan233/tocl-near-far-binary-thresholds/blob/0347a73756bb5560ee3e7173efd60a86bd3869df/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-near-far-binary-thresholds/tree/0347a73756bb5560ee3e7173efd60a86bd3869df) · [10.5281/zenodo.25741629](https://doi.org/10.5281/zenodo.25741629)
 
 Yuanhongde Wang
 

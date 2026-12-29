@@ -8,7 +8,7 @@
 
 首价拍卖中的私有价格：超出贝叶斯纳什混合的相关结果
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/wine-private-price-beyond-bayes-nash) · [Record](../data/records/wine-private-price-beyond-bayes-nash.json) · [PDF](https://github.com/zianyan233/wine-private-price-beyond-bayes-nash/blob/4769e5e9e1d1267798216de5eac9acab6aa344a4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/wine-private-price-beyond-bayes-nash/tree/4769e5e9e1d1267798216de5eac9acab6aa344a4)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/wine-private-price-beyond-bayes-nash) · [Record](../data/records/wine-private-price-beyond-bayes-nash.json) · [PDF](https://github.com/zianyan233/wine-private-price-beyond-bayes-nash/blob/4769e5e9e1d1267798216de5eac9acab6aa344a4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/wine-private-price-beyond-bayes-nash/tree/4769e5e9e1d1267798216de5eac9acab6aa344a4) · [10.5281/zenodo.25741963](https://doi.org/10.5281/zenodo.25741963)
 
 Yuanhongde Wang
 
@@ -210,7 +210,7 @@ Yuanhongde Wang
 
 价格带与阈值计数：共同基值拍卖常数近似的另一证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/focs-common-base-price-bands) · [Record](../data/records/focs-common-base-price-bands.json) · [PDF](https://github.com/zianyan233/focs-common-base-price-bands/blob/9f950acec124a64a24f09c6f71c6d0356d31c47a/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/focs-common-base-price-bands/tree/9f950acec124a64a24f09c6f71c6d0356d31c47a)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/focs-common-base-price-bands) · [Record](../data/records/focs-common-base-price-bands.json) · [PDF](https://github.com/zianyan233/focs-common-base-price-bands/blob/9f950acec124a64a24f09c6f71c6d0356d31c47a/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/focs-common-base-price-bands/tree/9f950acec124a64a24f09c6f71c6d0356d31c47a) · [10.5281/zenodo.25741941](https://doi.org/10.5281/zenodo.25741941)
 
 Yuanhongde Wang
 

@@ -26,7 +26,7 @@ Answers [Karp–Purbhoo, Problem 5.24](https://arxiv.org/pdf/2309.04645v2#page=6
 
 77 点 M22 球面码的三阶鞍点
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/m22-cubic-saddle) · [Record](../data/records/m22-cubic-saddle.json) · [PDF](https://github.com/zianyan233/m22-cubic-saddle/blob/017868b02aaef207d1da72dc6c76e632288d2b98/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/m22-cubic-saddle/tree/017868b02aaef207d1da72dc6c76e632288d2b98)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/m22-cubic-saddle) · [Record](../data/records/m22-cubic-saddle.json) · [PDF](https://github.com/zianyan233/m22-cubic-saddle/blob/017868b02aaef207d1da72dc6c76e632288d2b98/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/m22-cubic-saddle/tree/017868b02aaef207d1da72dc6c76e632288d2b98) · [10.5281/zenodo.25741925](https://doi.org/10.5281/zenodo.25741925)
 
 Yuanhongde Wang
 
@@ -64,7 +64,7 @@ Yuanhongde Wang
 
 任意维有限型子移位在线性与二次块增长之间的空档
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/inventiones-sft-linear-quadratic-gap) · [Record](../data/records/inventiones-sft-linear-quadratic-gap.json) · [PDF](https://github.com/zianyan233/inventiones-sft-linear-quadratic-gap/blob/2f7d557f670a8a699f6907203929927477c65f00/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/inventiones-sft-linear-quadratic-gap/tree/2f7d557f670a8a699f6907203929927477c65f00)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/inventiones-sft-linear-quadratic-gap) · [Record](../data/records/inventiones-sft-linear-quadratic-gap.json) · [PDF](https://github.com/zianyan233/inventiones-sft-linear-quadratic-gap/blob/2f7d557f670a8a699f6907203929927477c65f00/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/inventiones-sft-linear-quadratic-gap/tree/2f7d557f670a8a699f6907203929927477c65f00) · [10.5281/zenodo.25742086](https://doi.org/10.5281/zenodo.25742086)
 
 Yuanhongde Wang
 
@@ -100,7 +100,7 @@ Answers [Annals of Mathematics Question 10.9, §10.6](https://arxiv.org/pdf/2211
 
 洛伦兹多项式球定理的共享行证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/lorentzian-ball-shared-row-transport) · [Record](../data/records/lorentzian-ball-shared-row-transport.json) · [PDF](https://github.com/zianyan233/lorentzian-ball-shared-row-transport/blob/a6df060e9a175b72476b393b5e21cf50d3edc11d/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/lorentzian-ball-shared-row-transport/tree/a6df060e9a175b72476b393b5e21cf50d3edc11d)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/lorentzian-ball-shared-row-transport) · [Record](../data/records/lorentzian-ball-shared-row-transport.json) · [PDF](https://github.com/zianyan233/lorentzian-ball-shared-row-transport/blob/a6df060e9a175b72476b393b5e21cf50d3edc11d/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/lorentzian-ball-shared-row-transport/tree/a6df060e9a175b72476b393b5e21cf50d3edc11d) · [10.5281/zenodo.25741808](https://doi.org/10.5281/zenodo.25741808)
 
 Yuanhongde Wang
 
@@ -190,7 +190,7 @@ Yuanhongde Wang
 
 已知独立同分布先验的在线设施选址：竞争比严格超过二
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-iid-facility-location-beyond-two) · [Record](../data/records/soda-iid-facility-location-beyond-two.json) · [PDF](https://github.com/zianyan233/soda-iid-facility-location-beyond-two/blob/f5b5f4dcb673d4f2d497bbc9fdaf11bb50da01c9/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-iid-facility-location-beyond-two/tree/f5b5f4dcb673d4f2d497bbc9fdaf11bb50da01c9)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-iid-facility-location-beyond-two) · [Record](../data/records/soda-iid-facility-location-beyond-two.json) · [PDF](https://github.com/zianyan233/soda-iid-facility-location-beyond-two/blob/f5b5f4dcb673d4f2d497bbc9fdaf11bb50da01c9/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-iid-facility-location-beyond-two/tree/f5b5f4dcb673d4f2d497bbc9fdaf11bb50da01c9) · [10.5281/zenodo.25741780](https://doi.org/10.5281/zenodo.25741780)
 
 Yuanhongde Wang
 
@@ -308,7 +308,7 @@ Yuanhongde Wang
 
 编辑为完全二部图与孤点：用精确割恒等式给出的另一证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-biclique-isolates-exact-cut) · [Record](../data/records/dagstuhl-biclique-isolates-exact-cut.json) · [PDF](https://github.com/zianyan233/dagstuhl-biclique-isolates-exact-cut/blob/4e3b9c12147275fb4928e7504d6cb268801234c2/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-biclique-isolates-exact-cut/tree/4e3b9c12147275fb4928e7504d6cb268801234c2)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-biclique-isolates-exact-cut) · [Record](../data/records/dagstuhl-biclique-isolates-exact-cut.json) · [PDF](https://github.com/zianyan233/dagstuhl-biclique-isolates-exact-cut/blob/4e3b9c12147275fb4928e7504d6cb268801234c2/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-biclique-isolates-exact-cut/tree/4e3b9c12147275fb4928e7504d6cb268801234c2) · [10.5281/zenodo.25741685](https://doi.org/10.5281/zenodo.25741685)
 
 Yuanhongde Wang
 

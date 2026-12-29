@@ -2,7 +2,7 @@
 
 # Learning theory & statistics · 学习理论与统计
 
-26 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+27 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A direct comparison for instance-optimal identity testing
 
@@ -114,7 +114,7 @@ Yuanhongde Wang
 
 带稠密附加行的虚拟博弈：用优先序控制并列损失
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-dense-row-fictitious-play) · [Record](../data/records/soda-dense-row-fictitious-play.json) · [PDF](https://github.com/zianyan233/soda-dense-row-fictitious-play/blob/6986ef311bee7ddca87f75d95a8091d2968c0f73/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-dense-row-fictitious-play/tree/6986ef311bee7ddca87f75d95a8091d2968c0f73)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-dense-row-fictitious-play) · [Record](../data/records/soda-dense-row-fictitious-play.json) · [PDF](https://github.com/zianyan233/soda-dense-row-fictitious-play/blob/6986ef311bee7ddca87f75d95a8091d2968c0f73/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-dense-row-fictitious-play/tree/6986ef311bee7ddca87f75d95a8091d2968c0f73) · [10.5281/zenodo.25742210](https://doi.org/10.5281/zenodo.25742210)
 
 Yuanhongde Wang
 
@@ -407,3 +407,25 @@ Answers Hanneke–Xu, NeurIPS 2024, p. 4: a Cantor obstruction for Polish inputs
 **Reported checks** · Lean 4.33.1 + Mathlib, six proof modules and 188 standard-only axiom probes; independent exact and cold kernel checks. See AUDIT.md for definitions and assumptions.
 
 [Source · NeurIPS 2024 · qualitative ERM question, p. 4](https://proceedings.neurips.cc/paper_files/paper/2024/file/d2e48b68e0b91f8b1c2ac8acb929c5e5-Paper-Conference.pdf#page=4)
+
+## When can two one-sided mediators agree? Circuit tests for correlation in polytope games
+
+两个单边中介何时能达成一致？多面体博弈中相关均衡的回路判据
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-profile-correlation-circuits) · [Record](../data/records/ec-profile-correlation-circuits.json) · [PDF](https://github.com/zianyan233/ec-profile-correlation-circuits/blob/425ba9a2f6613aaab93dc28ee11c45772d44ec87/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-profile-correlation-circuits/tree/425ba9a2f6613aaab93dc28ee11c45772d44ec87)
+
+Yuanhongde Wang
+
+[EC 2025, author PDF, Appendix B, p. 23](https://cs.nyu.edu/~mohri/pub/pswap.pdf#page=24). A finite necessary and sufficient test for every two-player polytope game, both for a missing profile and for a missing payoff pair. The existence of gaps is known; the square example reuses the source's two tables with different utilities to obtain strict, full-support and robust separation. The classification uses the utilities and is not a polynomial-time claim or a priority claim.
+
+[EC 2025 作者会议稿附录 B 第 23 页](https://cs.nyu.edu/~mohri/pub/pswap.pdf#page=24)。对任意给定的两人多面体博弈，分别判别是否有无法共同实现的相关张量、是否有无法共同实现的收益对。差距存在性已知；方形例沿用原文两张表，改变效用并证明严格、满支撑及扰动稳定的分离。分类依赖效用，不宣称多项式算法或首解。
+
+**Reported checks** · Lean 4.36.0 and Mathlib v4.36.0, one standalone module, ten axiom checks. Proves abstract moment separation, signed gluing and fiber, finite-record classification and the square witness calculations. The game-to-record reduction, sparsity, complexity, perturbations and extension are paper proofs.
+
+[Source · Arunachaleswaran, Collina, Mansour, Mohri, Schneider and Sivan, EC 2025, 130–157](https://doi.org/10.1145/3736252.3742511)
+
+[Source · Author PDF, Appendix B, p. 23, unnumbered question between Theorems 24 and 25](https://cs.nyu.edu/~mohri/pub/pswap.pdf#page=24)
+
+[Source · Preprint numbering: between Theorems 27 and 28, PDF p. 25](https://arxiv.org/pdf/2502.20229#page=25)
+
+[Source · Anagnostides et al., COLT 2026, PMLR 336:195–223](https://proceedings.mlr.press/v336/anagnostides26a.html)

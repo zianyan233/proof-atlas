@@ -1,0 +1,37 @@
+{
+  "id": "ec-profile-correlation-circuits",
+  "topic": "learning",
+  "title": "When can two one-sided mediators agree? Circuit tests for correlation in polytope games",
+  "zh": "两个单边中介何时能达成一致？多面体博弈中相关均衡的回路判据",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[EC 2025, author PDF, Appendix B, p. 23](https://cs.nyu.edu/~mohri/pub/pswap.pdf#page=24). A finite necessary and sufficient test for every two-player polytope game, both for a missing profile and for a missing payoff pair. The existence of gaps is known; the square example reuses the source's two tables with different utilities to obtain strict, full-support and robust separation. The classification uses the utilities and is not a polynomial-time claim or a priority claim.",
+  "scope_zh": "[EC 2025 作者会议稿附录 B 第 23 页](https://cs.nyu.edu/~mohri/pub/pswap.pdf#page=24)。对任意给定的两人多面体博弈，分别判别是否有无法共同实现的相关张量、是否有无法共同实现的收益对。差距存在性已知；方形例沿用原文两张表，改变效用并证明严格、满支撑及扰动稳定的分离。分类依赖效用，不宣称多项式算法或首解。",
+  "verification": "Lean 4.36.0 and Mathlib v4.36.0, one standalone module, ten axiom checks. Proves abstract moment separation, signed gluing and fiber, finite-record classification and the square witness calculations. The game-to-record reduction, sparsity, complexity, perturbations and extension are paper proofs.",
+  "sources": [
+    {
+      "label": "Arunachaleswaran, Collina, Mansour, Mohri, Schneider and Sivan, EC 2025, 130–157",
+      "url": "https://doi.org/10.1145/3736252.3742511"
+    },
+    {
+      "label": "Author PDF, Appendix B, p. 23, unnumbered question between Theorems 24 and 25",
+      "url": "https://cs.nyu.edu/~mohri/pub/pswap.pdf#page=24"
+    },
+    {
+      "label": "Preprint numbering: between Theorems 27 and 28, PDF p. 25",
+      "url": "https://arxiv.org/pdf/2502.20229#page=25"
+    },
+    {
+      "label": "Anagnostides et al., COLT 2026, PMLR 336:195–223",
+      "url": "https://proceedings.mlr.press/v336/anagnostides26a.html"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/ec-profile-correlation-circuits",
+  "doi": [],
+  "claims": [],
+  "revision": "425ba9a2f6613aaab93dc28ee11c45772d44ec87"
+}

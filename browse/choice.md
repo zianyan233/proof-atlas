@@ -126,7 +126,7 @@ Addresses the bottom-of-list branch of Dagstuhl 25342 §4.6. A verified reductio
 
 不可比菜单中的私有束：传递理性化的另一证明与反证规模
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/jet-private-bundles-crown-width) · [Record](../data/records/jet-private-bundles-crown-width.json) · [PDF](https://github.com/zianyan233/jet-private-bundles-crown-width/blob/0d65a6e8c9d45296789fd21665551e29e5be3e3e/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jet-private-bundles-crown-width/tree/0d65a6e8c9d45296789fd21665551e29e5be3e3e)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/jet-private-bundles-crown-width) · [Record](../data/records/jet-private-bundles-crown-width.json) · [PDF](https://github.com/zianyan233/jet-private-bundles-crown-width/blob/0d65a6e8c9d45296789fd21665551e29e5be3e3e/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jet-private-bundles-crown-width/tree/0d65a6e8c9d45296789fd21665551e29e5be3e3e) · [10.5281/zenodo.25742192](https://doi.org/10.5281/zenodo.25742192)
 
 Yuanhongde Wang
 
@@ -246,7 +246,7 @@ Yuanhongde Wang
 
 哪些效用实现配额与预留规则？不可删的比较与精确边际奖励
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-quota-reserve-cutoffs) · [Record](../data/records/ec-quota-reserve-cutoffs.json) · [PDF](https://github.com/zianyan233/ec-quota-reserve-cutoffs/blob/b0de9691b87e803bc09d916502e25e550625c212/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-quota-reserve-cutoffs/tree/b0de9691b87e803bc09d916502e25e550625c212)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-quota-reserve-cutoffs) · [Record](../data/records/ec-quota-reserve-cutoffs.json) · [PDF](https://github.com/zianyan233/ec-quota-reserve-cutoffs/blob/b0de9691b87e803bc09d916502e25e550625c212/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-quota-reserve-cutoffs/tree/b0de9691b87e803bc09d916502e25e550625c212) · [10.5281/zenodo.25741911](https://doi.org/10.5281/zenodo.25741911)
 
 Yuanhongde Wang
 
