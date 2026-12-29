@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-34 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+35 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -95,6 +95,28 @@ Answers [Annals of Mathematics Question 10.9, §10.6](https://arxiv.org/pdf/2211
 [Source · Annals of Mathematics 200 (2024) · §10.6, Question 10.9, author PDF p. 48](https://arxiv.org/pdf/2211.15847v3#page=48)
 
 [Source · Annals of Mathematics · Source paper](https://doi.org/10.4007/annals.2024.200.1.5)
+
+## A safety separator for positive and qualitative acceptance on infinite trees
+
+无限树上正概率接受与定性接受之间的安全自动机
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-single-cone-safety-separator) · [Record](../data/records/tocl-single-cone-safety-separator.json) · [PDF](https://github.com/zianyan233/tocl-single-cone-safety-separator/blob/3cfd680b6d3bcc2f61d145c5004a117ce2345864/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-single-cone-safety-separator/tree/3cfd680b6d3bcc2f61d145c5004a117ce2345864)
+
+Yuanhongde Wang
+
+[Carayol–Haddad–Serre, Remark 28](https://monge.univ-eiffel.fr/~carayol/Papers/x67d93a85f7051da9.pdf#page=20). Yes, for arbitrary nondeterministic parity tree automata, including partial ones. The common languages are exactly nondeterministic safety languages. Under inclusion a safety separator uses twice the positive state count. Lean proves these statements with fair dyadic cylinder nullity. The Borel dictionary and prefix-closure identity are proved on paper. No priority claim.
+
+[Carayol–Haddad–Serre，Remark 28](https://monge.univ-eiffel.fr/~carayol/Papers/x67d93a85f7051da9.pdf#page=20)。肯定回答，允许两台不同且不完整的非确定奇偶树自动机。两类的交恰为非确定安全树语言；单向包含时有状态数为正概率自动机两倍的安全分离器。Lean 以公平二进柱集零测定义证明这些结论。与 Borel 概率的对应及前缀拓扑闭包等式见纸面。不主张首次解决。
+
+**Reported checks** · Lean 4.37.0, Std only. Ten axiom checks, including Spine.remark28, Spine.sandwich and Spine.classification. The finite marked state type is a product with Bool. No formalized Borel measure comparison, topological closure theorem or live-state decision procedure.
+
+[Source · ACM TOCL 15(3), 24:1–24:33 (2014) · Carayol, Haddad and Serre](https://doi.org/10.1145/2629336)
+
+[Source · Author manuscript §3.8, Remark 28, p. 20](https://monge.univ-eiffel.fr/~carayol/Papers/x67d93a85f7051da9.pdf#page=20)
+
+[Source · LICS 2011, 13–22, §V · Qualitative Tree Languages](https://doi.org/10.1109/LICS.2011.28)
+
+[Source · TOCL erratum 16(4), article 36 (2015)](https://doi.org/10.1145/2824254)
 
 ## A shared-row proof of the Lorentzian ball theorem
 
