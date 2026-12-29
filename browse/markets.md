@@ -350,7 +350,7 @@ ExRM+ and SPRM+ in fixed two-player zero-sum matrix games. Lean checks eight sca
 
 奇环与多对多匹配的空核
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/mss-odd-ring-empty-core) · [Record](../data/records/mss-odd-ring-empty-core.json) · [PDF](https://github.com/zianyan233/mss-odd-ring-empty-core/blob/c8ef38002fcde6d50af4aa4cdd2e512ce225917f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/mss-odd-ring-empty-core/tree/c8ef38002fcde6d50af4aa4cdd2e512ce225917f)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/mss-odd-ring-empty-core) · [Record](../data/records/mss-odd-ring-empty-core.json) · [PDF](https://github.com/zianyan233/mss-odd-ring-empty-core/blob/c8ef38002fcde6d50af4aa4cdd2e512ce225917f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/mss-odd-ring-empty-core/tree/c8ef38002fcde6d50af4aa4cdd2e512ce225917f) · [10.5281/zenodo.25752680](https://doi.org/10.5281/zenodo.25752680)
 
 Yuanhongde Wang
 

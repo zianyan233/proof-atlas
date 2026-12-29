@@ -39,7 +39,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/mss-odd-ring-empty-core",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25752680"
+  ],
   "claims": [],
   "revision": "c8ef38002fcde6d50af4aa4cdd2e512ce225917f"
 }
