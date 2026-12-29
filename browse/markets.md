@@ -8,7 +8,7 @@
 
 无总需求律时随机稳定匹配格的中点检验
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/geb-random-stable-midpoints) · [Record](../data/records/geb-random-stable-midpoints.json) · [PDF](https://github.com/zianyan233/geb-random-stable-midpoints/blob/f5c42a86212453fe919126f7cdf6168e39df6b97/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/geb-random-stable-midpoints/tree/f5c42a86212453fe919126f7cdf6168e39df6b97)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/geb-random-stable-midpoints) · [Record](../data/records/geb-random-stable-midpoints.json) · [PDF](https://github.com/zianyan233/geb-random-stable-midpoints/blob/f5c42a86212453fe919126f7cdf6168e39df6b97/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/geb-random-stable-midpoints/tree/f5c42a86212453fe919126f7cdf6168e39df6b97) · [10.5281/zenodo.25749338](https://doi.org/10.5281/zenodo.25749338)
 
 Yuanhongde Wang
 

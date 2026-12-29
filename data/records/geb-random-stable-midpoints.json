@@ -39,7 +39,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/geb-random-stable-midpoints",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25749338"
+  ],
   "claims": [],
   "revision": "f5c42a86212453fe919126f7cdf6168e39df6b97"
 }
