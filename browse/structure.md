@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-18 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+19 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -71,6 +71,28 @@ Yuanhongde Wang
 [Source · FOCS 2026 · Joseph Dorfer, §2, p. 5](https://arxiv.org/pdf/2602.22874v2#page=5)
 
 [Source · FOCS 2026 · Accepted-papers list](https://focs.computer.org/2026/accepted-papers/)
+
+## A tight one-sample bound for online metric facility location with graphical dependencies
+
+图依赖下在线度量设施选址的单样本紧界
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stoc-mrf-metric-facility-location) · [Record](../data/records/stoc-mrf-metric-facility-location.json) · [PDF](https://github.com/zianyan233/stoc-mrf-metric-facility-location/blob/a2b68f17457636cbfadec3ff5ec34a8abb8a6bc6/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/stoc-mrf-metric-facility-location/tree/a2b68f17457636cbfadec3ff5ec34a8abb8a6bc6)
+
+Yuanhongde Wang
+
+[Gao et al., STOC 2026, abstract and Corollaries 1.2, 5.5](https://arxiv.org/pdf/2507.16031#page=3). For u=min(log(2n),Δ), the paper proves a tight Θ(1+u/log(2+u)) ratio for online metric facility location under a degree-bounded MRF. One independent vector suffices. Lean checks finite accounting and split bounds, not the entire model.
+
+[Gao 等，STOC 2026，摘要及推论 1.2、5.5](https://arxiv.org/pdf/2507.16031#page=3)。令 u=min(log(2n),Δ)，论文给出在线度量设施选址单样本紧竞争比 Θ(1+u/log(2+u))。Lean 核验有限加权取向与成本合并，非全模型机证。
+
+**Reported checks** · Lean 4.36.0 with local Mathlib, 20 standard-axiom checks. Ledger.sample_bound proves the upper constant from explicit local inputs. Metric and MRF realizations, lower construction, bit complexity and asymptotics remain on paper. Exact Python checks passed; cached Tectonic PDF built.
+
+[Source · STOC 2026 · Gao, Gergatsouli, Patton and Singla, 1200–1211](https://doi.org/10.1145/3798129.3800831)
+
+[Source · Author version · Corollary 1.2, p. 3](https://arxiv.org/pdf/2507.16031#page=3)
+
+[Source · Author version · Corollary 5.5, p. 21](https://arxiv.org/pdf/2507.16031#page=21)
+
+[Source · Subsequent preprint · Hebbar et al., Corollary 1.3 and §3](https://arxiv.org/pdf/2609.21889#page=3)
 
 ## Algebraic, Elliptic, and Lean 4 Obstructions for Five Boyer Magic-Square Enigmas
 

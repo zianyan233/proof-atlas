@@ -1,0 +1,37 @@
+{
+  "id": "stoc-mrf-metric-facility-location",
+  "topic": "structure",
+  "title": "A tight one-sample bound for online metric facility location with graphical dependencies",
+  "zh": "图依赖下在线度量设施选址的单样本紧界",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Gao et al., STOC 2026, abstract and Corollaries 1.2, 5.5](https://arxiv.org/pdf/2507.16031#page=3). For u=min(log(2n),Δ), the paper proves a tight Θ(1+u/log(2+u)) ratio for online metric facility location under a degree-bounded MRF. One independent vector suffices. Lean checks finite accounting and split bounds, not the entire model.",
+  "scope_zh": "[Gao 等，STOC 2026，摘要及推论 1.2、5.5](https://arxiv.org/pdf/2507.16031#page=3)。令 u=min(log(2n),Δ)，论文给出在线度量设施选址单样本紧竞争比 Θ(1+u/log(2+u))。Lean 核验有限加权取向与成本合并，非全模型机证。",
+  "verification": "Lean 4.36.0 with local Mathlib, 20 standard-axiom checks. Ledger.sample_bound proves the upper constant from explicit local inputs. Metric and MRF realizations, lower construction, bit complexity and asymptotics remain on paper. Exact Python checks passed; cached Tectonic PDF built.",
+  "sources": [
+    {
+      "label": "STOC 2026 · Gao, Gergatsouli, Patton and Singla, 1200–1211",
+      "url": "https://doi.org/10.1145/3798129.3800831"
+    },
+    {
+      "label": "Author version · Corollary 1.2, p. 3",
+      "url": "https://arxiv.org/pdf/2507.16031#page=3"
+    },
+    {
+      "label": "Author version · Corollary 5.5, p. 21",
+      "url": "https://arxiv.org/pdf/2507.16031#page=21"
+    },
+    {
+      "label": "Subsequent preprint · Hebbar et al., Corollary 1.3 and §3",
+      "url": "https://arxiv.org/pdf/2609.21889#page=3"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/stoc-mrf-metric-facility-location",
+  "doi": [],
+  "claims": [],
+  "revision": "a2b68f17457636cbfadec3ff5ec34a8abb8a6bc6"
+}
