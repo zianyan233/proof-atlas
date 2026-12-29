@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-42 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+43 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -871,3 +871,27 @@ Yuanhongde Wang
 [Source · Annals of Mathematics 162 (2005), 643–709 · §1.1, p. 648, unnumbered question after Theorem 1.8](https://annals.math.princeton.edu/wp-content/uploads/annals-v162-n2-p02.pdf#page=6)
 
 [Source · Publication record · On metric Ramsey-type phenomena](https://doi.org/10.4007/annals.2005.162.643)
+
+## Visibility by chord moments: another proof of the linear Beer bound
+
+从弦长矩估计可见性：Beer 线性界的另一证明
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-13101-beer-chord-moments) · [Record](../data/records/dagstuhl-13101-beer-chord-moments.json) · [PDF](https://github.com/zianyan233/dagstuhl-13101-beer-chord-moments/blob/1b43732394ebd3638e1d20c0977727c9cbff28a9/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-13101-beer-chord-moments/tree/1b43732394ebd3638e1d20c0977727c9cbff28a9)
+
+Yuanhongde Wang
+
+[Cabello–Saumell, presented by Rote, Problem 6](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume03/issue03/13101/DagRep.3.3.1/DagRep.3.3.1.pdf#page=22). Another proof of the known linear bound of Balko–Jelínek–Valtr–Walczak for every simple polygon. We use their geometric partition, not their pair-assignment lemma. Chord integration and horizontal sections give b(P) ≤ 36 log(27/4) T(P)/area(P), with T the maximum triangle area. A directional distance comparison is separate from the original question. Polygon geometry and the finite-hole counterexample are on paper.
+
+[Cabello–Saumell 原题，Rote 提出，第 6 题](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume03/issue03/13101/DagRep.3.3.1/DagRep.3.3.1.pdf#page=22)。Balko–Jelínek–Valtr–Walczak 已知线性定理在全部简单多边形上的另一证明。沿用几何分割而不依赖其点对指派引理，用弦积分和水平截面得到 b(P) ≤ 36 log(27/4) T(P)/面积(P)，T 为最大内接三角形面积。带方向及距离阈值的比较是另行推导，非原题要求。多边形几何和有限孔反例为纸面证明。
+
+**Reported checks** · Lean 4.36.0 with local Mathlib, one file, eight standard-axiom checks. The chord kernel, three-piece transfer inequality, section-width and crossing estimates, logarithmic integration and conditional unit-area integral bound are checked. The partition, geometric hypotheses, change of variables and identification of the integrals with visibility are not formalized.
+
+[Source · Rote for Cabello–Saumell · Dagstuhl Reports 3(3) (2013), §4 Problem 6, p. 22](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume03/issue03/13101/DagRep.3.3.1/DagRep.3.3.1.pdf#page=22)
+
+[Source · Cheong, Mehlhorn, Teillaud · Computational Geometry, Seminar 13101](https://doi.org/10.4230/DagRep.3.3.1)
+
+[Source · Cabello et al. · SIAM J. Comput. 46 (2017), 1574–1602, §3](https://doi.org/10.1137/16M1079695)
+
+[Source · Balko et al. · Discrete Comput. Geom. 57 (2017), 179–214, Corollary 1.4, Lemmas 2.5–2.7](https://doi.org/10.1007/s00454-016-9821-3)
+
+[Source · Nakano · Sibley's terminology, §6](https://arxiv.org/pdf/2606.05052v2#page=8)
