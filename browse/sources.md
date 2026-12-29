@@ -103,6 +103,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [dihedral-two-order-sumset-counterexample](../data/records/dihedral-two-order-sumset-counterexample.json)
 - [jams-infinite-initial-sumsets](../data/records/jams-infinite-initial-sumsets.json)
 
+[Source](https://doi.org/10.1145/2071368.2071372)
+
+- [tocl-block-width-regex-intersection](../data/records/tocl-block-width-regex-intersection.json)
+- [tocl-fixed-gap-complement](../data/records/tocl-fixed-gap-complement.json)
+
 [Source](https://doi.org/10.1145/2422085.2422091)
 
 - [tocl-eill-rank-two](../data/records/tocl-eill-rank-two.json)
@@ -151,6 +156,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 
 - [jet-bundle-counts-interaction-degree](../data/records/jet-bundle-counts-interaction-degree.json)
 - [jet-private-bundles-crown-width](../data/records/jet-private-bundles-crown-width.json)
+
+[Source](https://www.cs.utexas.edu/~tocl/a/401neven.pdf)
+
+- [tocl-block-width-regex-intersection](../data/records/tocl-block-width-regex-intersection.json)
+- [tocl-fixed-gap-complement](../data/records/tocl-fixed-gap-complement.json)
 
 [Source](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf)
 

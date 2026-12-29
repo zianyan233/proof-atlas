@@ -1,0 +1,41 @@
+{
+  "id": "tocl-fixed-gap-complement",
+  "topic": "structure",
+  "title": "Complementing a single fixed-gap pattern: a direct proof of the double-exponential lower bound",
+  "zh": "单个固定间距模式的补集：双指数下界的直接证明",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "An alternative proof of the known [Gelade–Neven Theorem 12(2)](https://www.cs.utexas.edu/~tocl/a/401neven.pdf#page=12). For every positive n, a four-letter expression of size 96n+591 testing for two ones exactly 12n+72 positions apart has no ordinary complement expression of size at most 2^(2^n). The proof also gives a separation theorem for a family of test prefixes. No priority claim. The same paper's §6 is a different question, indexed as tocl-block-width-regex-intersection.",
+  "scope_zh": "已知定理 [Gelade–Neven 第 12(2) 定理](https://www.cs.utexas.edu/~tocl/a/401neven.pdf#page=12) 的另一证明。任意正整数 n，四字母表上大小 96n+591 的表达式检测恰相距 12n+72 位的两个 1；任何等价于其补集的普通正则式大小严格大于 2^(2^n)。另证测试前缀族的分离下界。不主张首创。库内 tocl-block-width-regex-intersection 是同文 §6 的另一问题。",
+  "verification": "Lean 4.37.0, Std only, Key.lean. Thirteen axiom reports use only propext, Classical.choice and Quot.sound. Gap.separation, Gap.fixedGap, Gap.inputSize and Gap.tocl12_2 cover the separation argument, exact input size and full lower bound on Fin 4. Bijective renaming and literature comparisons are on paper. Tectonic 0.17.0 produced five pages.",
+  "sources": [
+    {
+      "label": "Gelade and Neven · ACM TOCL 13(1), 4:1–4:19 (2012)",
+      "url": "https://doi.org/10.1145/2071368.2071372"
+    },
+    {
+      "label": "Public journal manuscript · §4 Theorem 12(2), p. 12",
+      "url": "https://www.cs.utexas.edu/~tocl/a/401neven.pdf#page=12"
+    },
+    {
+      "label": "STACS 2008 · Theorem 4.1(2), p. 332",
+      "url": "https://arxiv.org/pdf/0802.2869#page=8"
+    },
+    {
+      "label": "Gruber and Holzer · IFIG Report 0901, Theorem 8",
+      "url": "https://www.informatik.uni-giessen.de/reports/Report0901.pdf#page=8"
+    },
+    {
+      "label": "Gruber and Holzer · DLT 2009, 276–287",
+      "url": "https://doi.org/10.1007/978-3-642-02737-6_22"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/tocl-fixed-gap-complement",
+  "doi": [],
+  "claims": [],
+  "revision": "cd3c950ebde87d1697f69c6e25e36af50fe1a799"
+}

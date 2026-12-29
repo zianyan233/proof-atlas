@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-40 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+42 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -140,6 +140,32 @@ Yuanhongde Wang
 
 [Source · Tracy Chin and Daniel Qin, Symmetric Lorentzian polynomials, §3.2](https://arxiv.org/pdf/2510.07819#page=10)
 
+## A short mismatch separates long reflections: another proof of the linear bound for long-armed palindromes
+
+短臂错配分离长反射：长臂回文线性界的另一证明
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-11081-long-armed-reflections) · [Record](../data/records/dagstuhl-11081-long-armed-reflections.json) · [PDF](https://github.com/zianyan233/dagstuhl-11081-long-armed-reflections/blob/f0caa2d43c48cfe551ca65d73ceda87052dfb029/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-11081-long-armed-reflections/tree/f0caa2d43c48cfe551ca65d73ceda87052dfb029)
+
+Yuanhongde Wang
+
+Another proof of the known affirmative answer to [Gregory Kucherov, Dagstuhl 11081 §5.3, p. 62](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume01/issue02/11081/DagRep.1.2.47/DagRep.1.2.47.pdf#page=16). For every word of length n over any alphabet we count all maximal occurrences with arm length m, gap 2 ≤ g ≤ m and both mismatch tests of [Kolpakov–Kucherov §2](https://doi.org/10.1016/j.tcs.2009.09.013). See [Gawrychowski et al. §2.4](https://d-nb.info/114270663X/34#page=11) and the stronger global bound of [I–Köppl, journal manuscript Theorem 4.9](https://koeppl.github.io/bin/paper/tcs19gapped.m.pdf#page=17) at α = 2. Instead of separating periodic arms and counting runs and planar points, we use a short inner mismatch to separate two longer reflections at one front position. Doubling the spacing yields a local reciprocal sum at most 146 and a count at most 292n. Ordinary centres are a separate extension. No priority or improved constant claimed.
+
+[Gregory Kucherov，Dagstuhl 11081 §5.3，第 62 页](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume01/issue02/11081/DagRep.1.2.47/DagRep.1.2.47.pdf#page=16)已知肯定答案的另一证明。任意字母表上每个长 n 的字，按[Kolpakov–Kucherov §2](https://doi.org/10.1016/j.tcs.2009.09.013)计臂长 m、间隙 2≤g≤m、内外均不可延长的全部出现。参见[Gawrychowski 等 §2.4](https://d-nb.info/114270663X/34#page=11)和[I–Köppl 期刊作者稿定理 4.9](https://koeppl.github.io/bin/paper/tcs19gapped.m.pdf#page=17)，后者取 α=2 已有更强总界。旧证区分周期类型并计极大周期段与平面点；本稿在共享的左臂前半位置，用短臂内错配分离另两条长反射，经间距倍增得逐点臂长倒数和至多 146，总数至多 292n。普通中心另计。不主张首创或改进常数。
+
+**Reported checks** · Lean 4.36.0 with compatible precompiled Mathlib. Prepare a trusted native compiler and a nonempty LEAN_PATH of trusted absolute library directories separately. Check lean --version before lean -j1 Key.lean; run the independent regression with python3 -I -B check.py. Distribution wrappers may use Lake for an empty path; no offline isolation assumed. Fourteen standard-axiom reports cover exact output membership, separation, packing, rational prices, Hall's neighbourhood inequality, the full 292n bound and the 294n extension. Real prices, the general density corollary, Hall's matching step, examples and comparisons are paper arguments. Two exact enumerations agree on 8191 binary words and structured examples. PDF built separately with cached Tectonic.
+
+[Source · Gregory Kucherov · Dagstuhl Reports 1(2) (2011), 47–66, Open Problems §5.3, p. 62](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume01/issue02/11081/DagRep.1.2.47/DagRep.1.2.47.pdf#page=16)
+
+[Source · Kolpakov–Kucherov · Theoretical Computer Science 410 (2009), 5365–5373, §§2–3](https://doi.org/10.1016/j.tcs.2009.09.013)
+
+[Source · Kolpakov–Kucherov · definitions and maximal output, journal text](https://users.csc.calpoly.edu/~dekhtyar/570-Fall2011/papers/GappedPalindromes.pdf#page=2)
+
+[Source · Gawrychowski–I–Inenaga–Köppl–Manea · Theory of Computing Systems 62 (2018), 162–191, §2.4](https://doi.org/10.1007/s00224-017-9794-5)
+
+[Source · I–Köppl · Theoretical Computer Science 753 (2019), 1–15](https://doi.org/10.1016/j.tcs.2018.06.033)
+
+[Source · I–Köppl · journal manuscript, Lemmas 4.1, 4.7, Theorem 4.9 and acknowledgements](https://koeppl.github.io/bin/paper/tcs19gapped.m.pdf#page=17)
+
 ## A Strictly Better-Than-Two Approximation for Convex Triangulation Flip Distance
 
 **Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/convex-flip-distance-subtwo) · [Record](../data/records/convex-flip-distance-subtwo.json) · [PDF](https://github.com/zianyan233/convex-flip-distance-subtwo/blob/248ddeb4609485ed2e0f8a9d70b587f91d84423c/paper/main.pdf) · [Tree · 4 Lean](https://github.com/zianyan233/convex-flip-distance-subtwo/tree/248ddeb4609485ed2e0f8a9d70b587f91d84423c) · [10.5281/zenodo.25215990](https://doi.org/10.5281/zenodo.25215990)
@@ -241,6 +267,30 @@ Yuanhongde Wang
 2,511 lines of zero-`sorry` Lean 4 (38 standard-axiom checks): exact mod-2 Laurent continued fraction, scale-invariant adjacent odd Hankel pairs, 2-Mahler order 3, transcendence over $\mathbb{Q}(x)$ & odd $\mathbb{F}_p(x)$, modular verification through 131,072.
 
 2,511 行零 `sorry` Lean 4（38 条标准公理）：精确模 2 Laurent 连分数、尺度不变相邻奇 Hankel 对、3 阶 2-Mahler 与超越性定理、模算术验算至 131,072。
+
+## Complementing a single fixed-gap pattern: a direct proof of the double-exponential lower bound
+
+单个固定间距模式的补集：双指数下界的直接证明
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-fixed-gap-complement) · [Record](../data/records/tocl-fixed-gap-complement.json) · [PDF](https://github.com/zianyan233/tocl-fixed-gap-complement/blob/cd3c950ebde87d1697f69c6e25e36af50fe1a799/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-fixed-gap-complement/tree/cd3c950ebde87d1697f69c6e25e36af50fe1a799)
+
+Yuanhongde Wang
+
+An alternative proof of the known [Gelade–Neven Theorem 12(2)](https://www.cs.utexas.edu/~tocl/a/401neven.pdf#page=12). For every positive n, a four-letter expression of size 96n+591 testing for two ones exactly 12n+72 positions apart has no ordinary complement expression of size at most 2^(2^n). The proof also gives a separation theorem for a family of test prefixes. No priority claim. The same paper's §6 is a different question, indexed as tocl-block-width-regex-intersection.
+
+已知定理 [Gelade–Neven 第 12(2) 定理](https://www.cs.utexas.edu/~tocl/a/401neven.pdf#page=12) 的另一证明。任意正整数 n，四字母表上大小 96n+591 的表达式检测恰相距 12n+72 位的两个 1；任何等价于其补集的普通正则式大小严格大于 2^(2^n)。另证测试前缀族的分离下界。不主张首创。库内 tocl-block-width-regex-intersection 是同文 §6 的另一问题。
+
+**Reported checks** · Lean 4.37.0, Std only, Key.lean. Thirteen axiom reports use only propext, Classical.choice and Quot.sound. Gap.separation, Gap.fixedGap, Gap.inputSize and Gap.tocl12_2 cover the separation argument, exact input size and full lower bound on Fin 4. Bijective renaming and literature comparisons are on paper. Tectonic 0.17.0 produced five pages.
+
+[Source · Gelade and Neven · ACM TOCL 13(1), 4:1–4:19 (2012)](https://doi.org/10.1145/2071368.2071372)
+
+[Source · Public journal manuscript · §4 Theorem 12(2), p. 12](https://www.cs.utexas.edu/~tocl/a/401neven.pdf#page=12)
+
+[Source · STACS 2008 · Theorem 4.1(2), p. 332](https://arxiv.org/pdf/0802.2869#page=8)
+
+[Source · Gruber and Holzer · IFIG Report 0901, Theorem 8](https://www.informatik.uni-giessen.de/reports/Report0901.pdf#page=8)
+
+[Source · Gruber and Holzer · DLT 2009, 276–287](https://doi.org/10.1007/978-3-642-02737-6_22)
 
 ## Counting complete mappings between perturbed random subsets of a group
 
