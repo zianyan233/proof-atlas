@@ -432,7 +432,7 @@ Answers Hanneke–Xu, NeurIPS 2024, p. 4: a Cantor obstruction for Polish inputs
 
 两个单边中介何时能达成一致？多面体博弈中相关均衡的回路判据
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-profile-correlation-circuits) · [Record](../data/records/ec-profile-correlation-circuits.json) · [PDF](https://github.com/zianyan233/ec-profile-correlation-circuits/blob/425ba9a2f6613aaab93dc28ee11c45772d44ec87/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-profile-correlation-circuits/tree/425ba9a2f6613aaab93dc28ee11c45772d44ec87)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-profile-correlation-circuits) · [Record](../data/records/ec-profile-correlation-circuits.json) · [PDF](https://github.com/zianyan233/ec-profile-correlation-circuits/blob/425ba9a2f6613aaab93dc28ee11c45772d44ec87/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-profile-correlation-circuits/tree/425ba9a2f6613aaab93dc28ee11c45772d44ec87) · [10.5281/zenodo.25744472](https://doi.org/10.5281/zenodo.25744472)
 
 Yuanhongde Wang
 

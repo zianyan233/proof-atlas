@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/ec-profile-correlation-circuits",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25744472"
+  ],
   "claims": [],
   "revision": "425ba9a2f6613aaab93dc28ee11c45772d44ec87"
 }
