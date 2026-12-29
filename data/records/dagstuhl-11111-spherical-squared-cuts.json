@@ -1,0 +1,49 @@
+{
+  "id": "dagstuhl-11111-spherical-squared-cuts",
+  "topic": "structure",
+  "title": "Planar squared-distance cuts: another counterexample and bounds from the sphere",
+  "zh": "平面平方距离割：另一个反例与球面方法给出的界",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Another proof of [Peter Shor’s known negative answer](https://cstheory.stackexchange.com/questions/5468/euclidean-squared-max-cut-in-low-dimensions/5501) to [S. Venkatasubramanian, Dagstuhl 11111, Problem 5](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume01/issue03/11111/DagRep.1.3.19/DagRep.1.3.19.pdf#page=21). Eight distinct planar points with squared Euclidean edge weights admit no cut taking two thirds of the total. A weighted spherical lift and a strict squared-residual certificate replace perturbation of concentric triangles. For the infimum ρ of the best cut fractions, the paper also proves 1/2 + 17/(54π) ≤ ρ < 5/8 via a variational formula. It does not determine ρ exactly.",
+  "scope_zh": "[Venkatasubramanian，Dagstuhl 11111 第 5 题](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume01/issue03/11111/DagRep.1.3.19/DagRep.1.3.19.pdf#page=21)的[已知否定答案（Peter Shor）](https://cstheory.stackexchange.com/questions/5468/euclidean-squared-max-cut-in-low-dimensions/5501)的另一证明。构造八个互异平面点，欧氏距离平方加权的完全图没有任何割达到总权的三分之二。用球面提升和严格平方残差替代同心三角形扰动。另在纸面上以变分式证明最大割比例的全局下确界 ρ 满足 1/2 + 17/(54π) ≤ ρ < 5/8，未定出精确值。",
+  "verification": "Lean 4.36.0 with Mathlib. One file, thirteen standard-axiom checks. PlaneCut.counterexample proves the full negative answer with an injective real planar configuration, positive total and every Boolean cut. Three scalar steps for the additional bounds are formalized; the spherical variational formula, approximation by ordinary finite sets, integration and the universal bounds as a whole are paper proofs.",
+  "sources": [
+    {
+      "label": "Suresh Venkatasubramanian · Computational Geometry, Dagstuhl Seminar 11111, §4, Problem 5, p. 39",
+      "url": "https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume01/issue03/11111/DagRep.1.3.19/DagRep.1.3.19.pdf#page=21"
+    },
+    {
+      "label": "Dagstuhl Reports 1(3) (2011), 19–41",
+      "url": "https://doi.org/10.4230/DagRep.1.3.19"
+    },
+    {
+      "label": "Milos Hasan · TCS Stack Exchange, question 5468 (14 March 2011)",
+      "url": "https://cstheory.stackexchange.com/questions/5468/euclidean-squared-max-cut-in-low-dimensions"
+    },
+    {
+      "label": "Peter Shor · counterexample (19 March 2011, edited 20 March)",
+      "url": "https://cstheory.stackexchange.com/questions/5468/euclidean-squared-max-cut-in-low-dimensions/5501"
+    },
+    {
+      "label": "Etscheid–Röglin · ESA 2015, 509–520",
+      "url": "https://www.roeglin.org/publications/ESA15a.pdf"
+    },
+    {
+      "label": "Manthey–Morawietz–van Rhijn–Sommer · ISAAC 2024, 48:1–48:16",
+      "url": "https://doi.org/10.4230/LIPIcs.ISAAC.2024.48"
+    },
+    {
+      "label": "Goemans–Williamson · J. ACM 42(6) (1995), 1115–1145",
+      "url": "https://math.mit.edu/~goemans/PAPERS/maxcut-jacm.pdf"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/dagstuhl-11111-spherical-squared-cuts",
+  "doi": [],
+  "claims": [],
+  "revision": "240f5611de225b7b20eb558fb14f9b845879558d"
+}

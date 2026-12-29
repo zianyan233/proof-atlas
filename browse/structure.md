@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-29 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+30 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -429,6 +429,34 @@ Another proof of the known [Chu–Miller–Sheehy theorem](https://donsheehy.net
 [Source · SODA proceedings](https://doi.org/10.1137/1.9781611975994.25)
 
 [Source · M. B. Cohen et al. · WADS 2015, §3](https://donsheehy.net/research/cohen15approximating.pdf#page=5)
+
+## Planar squared-distance cuts: another counterexample and bounds from the sphere
+
+平面平方距离割：另一个反例与球面方法给出的界
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-11111-spherical-squared-cuts) · [Record](../data/records/dagstuhl-11111-spherical-squared-cuts.json) · [PDF](https://github.com/zianyan233/dagstuhl-11111-spherical-squared-cuts/blob/240f5611de225b7b20eb558fb14f9b845879558d/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-11111-spherical-squared-cuts/tree/240f5611de225b7b20eb558fb14f9b845879558d)
+
+Yuanhongde Wang
+
+Another proof of [Peter Shor’s known negative answer](https://cstheory.stackexchange.com/questions/5468/euclidean-squared-max-cut-in-low-dimensions/5501) to [S. Venkatasubramanian, Dagstuhl 11111, Problem 5](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume01/issue03/11111/DagRep.1.3.19/DagRep.1.3.19.pdf#page=21). Eight distinct planar points with squared Euclidean edge weights admit no cut taking two thirds of the total. A weighted spherical lift and a strict squared-residual certificate replace perturbation of concentric triangles. For the infimum ρ of the best cut fractions, the paper also proves 1/2 + 17/(54π) ≤ ρ < 5/8 via a variational formula. It does not determine ρ exactly.
+
+[Venkatasubramanian，Dagstuhl 11111 第 5 题](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume01/issue03/11111/DagRep.1.3.19/DagRep.1.3.19.pdf#page=21)的[已知否定答案（Peter Shor）](https://cstheory.stackexchange.com/questions/5468/euclidean-squared-max-cut-in-low-dimensions/5501)的另一证明。构造八个互异平面点，欧氏距离平方加权的完全图没有任何割达到总权的三分之二。用球面提升和严格平方残差替代同心三角形扰动。另在纸面上以变分式证明最大割比例的全局下确界 ρ 满足 1/2 + 17/(54π) ≤ ρ < 5/8，未定出精确值。
+
+**Reported checks** · Lean 4.36.0 with Mathlib. One file, thirteen standard-axiom checks. PlaneCut.counterexample proves the full negative answer with an injective real planar configuration, positive total and every Boolean cut. Three scalar steps for the additional bounds are formalized; the spherical variational formula, approximation by ordinary finite sets, integration and the universal bounds as a whole are paper proofs.
+
+[Source · Suresh Venkatasubramanian · Computational Geometry, Dagstuhl Seminar 11111, §4, Problem 5, p. 39](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume01/issue03/11111/DagRep.1.3.19/DagRep.1.3.19.pdf#page=21)
+
+[Source · Dagstuhl Reports 1(3) (2011), 19–41](https://doi.org/10.4230/DagRep.1.3.19)
+
+[Source · Milos Hasan · TCS Stack Exchange, question 5468 (14 March 2011)](https://cstheory.stackexchange.com/questions/5468/euclidean-squared-max-cut-in-low-dimensions)
+
+[Source · Peter Shor · counterexample (19 March 2011, edited 20 March)](https://cstheory.stackexchange.com/questions/5468/euclidean-squared-max-cut-in-low-dimensions/5501)
+
+[Source · Etscheid–Röglin · ESA 2015, 509–520](https://www.roeglin.org/publications/ESA15a.pdf)
+
+[Source · Manthey–Morawietz–van Rhijn–Sommer · ISAAC 2024, 48:1–48:16](https://doi.org/10.4230/LIPIcs.ISAAC.2024.48)
+
+[Source · Goemans–Williamson · J. ACM 42(6) (1995), 1115–1145](https://math.mit.edu/~goemans/PAPERS/maxcut-jacm.pdf)
 
 ## Quadratic Plücker inequalities for the Wronski map
 
