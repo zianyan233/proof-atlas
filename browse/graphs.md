@@ -358,7 +358,7 @@ A deterministic path-producing PTAS for MaxMin Independent Set Reconfiguration o
 
 期望近似保证下最大团算法的敏感性
 
-**Conditional Lean · 有前提** · [Repository](https://github.com/zianyan233/soda-expected-clique-sensitivity) · [Record](../data/records/soda-expected-clique-sensitivity.json) · [PDF](https://github.com/zianyan233/soda-expected-clique-sensitivity/blob/99b791c1119de85a309ae64ecb3df6c88180354a/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-expected-clique-sensitivity/tree/99b791c1119de85a309ae64ecb3df6c88180354a)
+**Conditional Lean · 有前提** · [Repository](https://github.com/zianyan233/soda-expected-clique-sensitivity) · [Record](../data/records/soda-expected-clique-sensitivity.json) · [PDF](https://github.com/zianyan233/soda-expected-clique-sensitivity/blob/99b791c1119de85a309ae64ecb3df6c88180354a/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-expected-clique-sensitivity/tree/99b791c1119de85a309ae64ecb3df6c88180354a) · [10.5281/zenodo.25740544](https://doi.org/10.5281/zenodo.25740544)
 
 Yuanhongde Wang
 

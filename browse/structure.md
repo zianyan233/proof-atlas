@@ -508,7 +508,7 @@ Selected algebraic or finite checks only. The general argument is on paper.
 
 ℓ₁ 等距 Ramsey 保证无界
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-isometric-ramsey-l1) · [Record](../data/records/annals-isometric-ramsey-l1.json) · [PDF](https://github.com/zianyan233/annals-isometric-ramsey-l1/blob/5579400960d49d59591a32e656d7e99ea0caf07b/paper/main.pdf) · [Tree · 5 Lean](https://github.com/zianyan233/annals-isometric-ramsey-l1/tree/5579400960d49d59591a32e656d7e99ea0caf07b)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-isometric-ramsey-l1) · [Record](../data/records/annals-isometric-ramsey-l1.json) · [PDF](https://github.com/zianyan233/annals-isometric-ramsey-l1/blob/5579400960d49d59591a32e656d7e99ea0caf07b/paper/main.pdf) · [Tree · 5 Lean](https://github.com/zianyan233/annals-isometric-ramsey-l1/tree/5579400960d49d59591a32e656d7e99ea0caf07b) · [10.5281/zenodo.25740629](https://doi.org/10.5281/zenodo.25740629)
 
 Yuanhongde Wang
 

@@ -208,7 +208,7 @@ Independent preprint with partial Lean checks.
 
 随机在线排序中额外格数与最优成本的精确量级
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-stochastic-online-sorting-slack) · [Record](../data/records/soda-stochastic-online-sorting-slack.json) · [PDF](https://github.com/zianyan233/soda-stochastic-online-sorting-slack/blob/732f9ee579309248edf961096fa83b1fb7dafd20/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-stochastic-online-sorting-slack/tree/732f9ee579309248edf961096fa83b1fb7dafd20)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-stochastic-online-sorting-slack) · [Record](../data/records/soda-stochastic-online-sorting-slack.json) · [PDF](https://github.com/zianyan233/soda-stochastic-online-sorting-slack/blob/732f9ee579309248edf961096fa83b1fb7dafd20/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-stochastic-online-sorting-slack/tree/732f9ee579309248edf961096fa83b1fb7dafd20) · [10.5281/zenodo.25740675](https://doi.org/10.5281/zenodo.25740675)
 
 Yuanhongde Wang
 

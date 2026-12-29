@@ -27,7 +27,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/soda-stochastic-online-sorting-slack",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25740675"
+  ],
   "claims": [],
   "revision": "732f9ee579309248edf961096fa83b1fb7dafd20"
 }

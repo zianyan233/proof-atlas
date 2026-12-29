@@ -23,7 +23,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/annals-isometric-ramsey-l1",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25740629"
+  ],
   "claims": [],
   "revision": "5579400960d49d59591a32e656d7e99ea0caf07b"
 }

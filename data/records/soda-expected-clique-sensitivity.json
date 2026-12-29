@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/soda-expected-clique-sensitivity",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25740544"
+  ],
   "claims": [],
   "revision": "99b791c1119de85a309ae64ecb3df6c88180354a"
 }
