@@ -150,7 +150,7 @@ Yuanhongde Wang
 
 分支时间逻辑中的孙辈计数：GCTL* 与 Counting-CTL* 的指数简洁性差距
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-graded-path-threshold-spectrum) · [Record](../data/records/tocl-graded-path-threshold-spectrum.json) · [PDF](https://github.com/zianyan233/tocl-graded-path-threshold-spectrum/blob/50fe55d6032816c69a48222216fb69d60dfb11a4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-graded-path-threshold-spectrum/tree/50fe55d6032816c69a48222216fb69d60dfb11a4)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-graded-path-threshold-spectrum) · [Record](../data/records/tocl-graded-path-threshold-spectrum.json) · [PDF](https://github.com/zianyan233/tocl-graded-path-threshold-spectrum/blob/50fe55d6032816c69a48222216fb69d60dfb11a4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-graded-path-threshold-spectrum/tree/50fe55d6032816c69a48222216fb69d60dfb11a4) · [10.5281/zenodo.25738224](https://doi.org/10.5281/zenodo.25738224)
 
 Yuanhongde Wang
 
@@ -332,7 +332,7 @@ Yuanhongde Wang
 
 eILL 平凡相语义完备所需的最小生成元数是二
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-eill-rank-two) · [Record](../data/records/tocl-eill-rank-two.json) · [PDF](https://github.com/zianyan233/tocl-eill-rank-two/blob/d2e6a2a52d910d5c8772346086e1655644f37fc5/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-eill-rank-two/tree/d2e6a2a52d910d5c8772346086e1655644f37fc5)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-eill-rank-two) · [Record](../data/records/tocl-eill-rank-two.json) · [PDF](https://github.com/zianyan233/tocl-eill-rank-two/blob/d2e6a2a52d910d5c8772346086e1655644f37fc5/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-eill-rank-two/tree/d2e6a2a52d910d5c8772346086e1655644f37fc5) · [10.5281/zenodo.25738594](https://doi.org/10.5281/zenodo.25738594)
 
 Yuanhongde Wang
 

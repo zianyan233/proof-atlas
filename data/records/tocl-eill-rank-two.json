@@ -23,7 +23,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-eill-rank-two",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25738594"
+  ],
   "claims": [],
   "revision": "d2e6a2a52d910d5c8772346086e1655644f37fc5"
 }

@@ -56,7 +56,7 @@ Answers the fixed-gap question in [Kiefer–de Mel, SODA 2026, §8](https://arxi
 
 相关聚类标准 SDP 的积分间隙严格小于二
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/standard-sdp-correlation-clustering-below-two) · [Record](../data/records/standard-sdp-correlation-clustering-below-two.json) · [PDF](https://github.com/zianyan233/standard-sdp-correlation-clustering-below-two/blob/ff8dc7569ac0b5fec913072c98608cd2d05a602a/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/standard-sdp-correlation-clustering-below-two/tree/ff8dc7569ac0b5fec913072c98608cd2d05a602a)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/standard-sdp-correlation-clustering-below-two) · [Record](../data/records/standard-sdp-correlation-clustering-below-two.json) · [PDF](https://github.com/zianyan233/standard-sdp-correlation-clustering-below-two/blob/ff8dc7569ac0b5fec913072c98608cd2d05a602a/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/standard-sdp-correlation-clustering-below-two/tree/ff8dc7569ac0b5fec913072c98608cd2d05a602a) · [10.5281/zenodo.25738265](https://doi.org/10.5281/zenodo.25738265)
 
 Yuanhongde Wang
 

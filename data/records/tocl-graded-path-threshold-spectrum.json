@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-graded-path-threshold-spectrum",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25738224"
+  ],
   "claims": [],
   "revision": "50fe55d6032816c69a48222216fb69d60dfb11a4"
 }

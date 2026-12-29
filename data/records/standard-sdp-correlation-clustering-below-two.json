@@ -23,7 +23,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/standard-sdp-correlation-clustering-below-two",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25738265"
+  ],
   "claims": [],
   "revision": "ff8dc7569ac0b5fec913072c98608cd2d05a602a"
 }
