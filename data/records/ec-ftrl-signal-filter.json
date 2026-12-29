@@ -1,0 +1,49 @@
+{
+  "id": "ec-ftrl-signal-filter",
+  "topic": "learning",
+  "title": "Pareto domination of regularized leaders from payoff feedback alone",
+  "zh": "仅凭反事实收益帕累托支配正则化领导者算法",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Affirmative answer to [Arunachaleswaran, Collina and Schneider, EC 2024, Appendix H.2 of the full version, p. 48](https://arxiv.org/pdf/2402.09549#page=48). The comparator to game-agnostic FTRL sees only past counterfactual payoff vectors. Weak improvement holds for every admissible game, with strict improvement on open two-row families for each learner size at least three. The definition uses optimistic approximate responses, not strict gains at every size. Includes the nonvanishing-rate case of Definition 2.3. Not the fixed-game domination theorem or the separate consistency question. No priority claim.",
+  "scope_zh": "肯定回答 [Arunachaleswaran、Collina、Schneider，EC 2024 全文附录 H.2 第 48 页](https://arxiv.org/pdf/2402.09549#page=48)。对仅依赖反馈的 FTRL，比较算法也只见历史反事实收益向量。所有合格游戏弱改进；每个至少三行动的学习者都有两行游戏的开集严格改进。采用有利于学习者的近最佳回应，不称每种规模都有严格改进。含定义 2.3 的非消失步长情形。不是已知的固定游戏支配定理，也不解附录 D 的一般一致性问题。不主张首解。",
+  "verification": "Lean 4.36.0 and pinned Mathlib. One portable module, seven standard-axiom checks. Convex payoff comparison, moment splitting, conditional block bounds and adjacent drop are formalized. Feedback, limits, moment identities, same-horizon replay and open witnesses are paper proofs.",
+  "sources": [
+    {
+      "label": "ACM EC 2024, 490–510 · Pareto-Optimal Algorithms for Learning in Games",
+      "url": "https://doi.org/10.1145/3670865.3673517"
+    },
+    {
+      "label": "Author full version · H.2 after Corollary H.12, p. 48",
+      "url": "https://arxiv.org/pdf/2402.09549#page=48"
+    },
+    {
+      "label": "Global comparison · H.5, p. 47",
+      "url": "https://arxiv.org/pdf/2402.09549#page=47"
+    },
+    {
+      "label": "Fixed-game witness · Theorem 5.3, p. 18",
+      "url": "https://arxiv.org/pdf/2402.09549#page=18"
+    },
+    {
+      "label": "Blum and Mansour · From External to Internal Regret",
+      "url": "https://www.jmlr.org/papers/v8/blum07a.html"
+    },
+    {
+      "label": "EC 2025 · Learning to Play Against Unknown Opponents",
+      "url": "https://doi.org/10.1145/3736252.3742575"
+    },
+    {
+      "label": "EC 2025 · Swap Regret and Correlated Equilibria Beyond Normal-Form Games",
+      "url": "https://doi.org/10.1145/3736252.3742511"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/ec-ftrl-signal-filter",
+  "doi": [],
+  "claims": [],
+  "revision": "27d81c024d074794565aebf8d24ea76a19c18364"
+}

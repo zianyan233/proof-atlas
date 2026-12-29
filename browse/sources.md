@@ -35,6 +35,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [supported-permutation-bijection](../data/records/supported-permutation-bijection.json)
 - [wronski-plucker-inequalities](../data/records/wronski-plucker-inequalities.json)
 
+[Source](https://arxiv.org/pdf/2402.09549)
+
+- [ec-ftrl-signal-filter](../data/records/ec-ftrl-signal-filter.json)
+- [neurips-mean-based-region-revisit](../data/records/neurips-mean-based-region-revisit.json)
+
 [Source](https://arxiv.org/pdf/2402.09549v1)
 
 - [ec-asymptotic-menu-cuts](../data/records/ec-asymptotic-menu-cuts.json)
@@ -85,7 +90,13 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 [Source](https://doi.org/10.1145/3670865.3673517)
 
 - [ec-asymptotic-menu-cuts](../data/records/ec-asymptotic-menu-cuts.json)
+- [ec-ftrl-signal-filter](../data/records/ec-ftrl-signal-filter.json)
 - [ec-parabolic-no-regret-menu](../data/records/ec-parabolic-no-regret-menu.json)
+
+[Source](https://doi.org/10.1145/3736252.3742511)
+
+- [ec-ftrl-signal-filter](../data/records/ec-ftrl-signal-filter.json)
+- [ec-profile-correlation-circuits](../data/records/ec-profile-correlation-circuits.json)
 
 [Source](https://doi.org/10.1145/635499.635504)
 
