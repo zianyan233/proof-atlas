@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-32 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+33 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -235,6 +235,38 @@ Yuanhongde Wang
 **Reported checks** · Lean 4.33.1 checks the finite implications under explicit hypotheses, not the independent-centre construction, probability estimates or asymptotic count. All 10 axiom reports use standard axioms only; Python verifies finite examples and scales.
 
 [Source · Inventiones mathematicae 240 (2025) · Müyesser–Pokrovskiy, §7.2, Counting aspect, p. 862 (first sentence)](https://discovery.ucl.ac.uk/id/eprint/10205648/1/Pokrovskiy_s00222-025-01328-x.pdf#page=84)
+
+## Counting full pressing sequences on paths by forbidden visibility
+
+用禁可见对计数路径上的全长按压序列
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-23121-pressing-visibility-clocks) · [Record](../data/records/dagstuhl-23121-pressing-visibility-clocks.json) · [PDF](https://github.com/zianyan233/dagstuhl-23121-pressing-visibility-clocks/blob/9046a2020e6812e4c99aa980eb37de4087571cec/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-23121-pressing-visibility-clocks/tree/9046a2020e6812e4c99aa980eb37de4087571cec)
+
+Yuanhongde Wang
+
+Another proof of the known polynomial-time answer to [István Miklós, Dagstuhl Seminar 23121, §4.8, p. 71, first question](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume13/issue03/23121/DagRep.13.3.49/DagRep.13.3.49.pdf#page=23). Count all permutations that legally press every site of an arbitrary black-and-white path, including the final singleton. [Ferudun, Proposition 4](https://eulersolve.org/papers/amr-030-0046/paper.pdf?v=dc3ebc75fe08#page=3) uses a determinant test, a last vertex and shuffles. Here tied heights, subtraction at the first forbidden visible pair and global cancellation give O(n^5) arithmetic operations also for arbitrary forbidden pairs. The three-color endpoint test alone is equivalent to the old determinant gate. No speedup, priority, shorter-sequence, cycle or mixing claim.
+
+[István Miklós，Dagstuhl 23121 §4.8 第71页第一问](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume13/issue03/23121/DagRep.13.3.49/DagRep.13.3.49.pdf#page=23)已知多项式时间答案的另一证明。对任意黑白路径精确计数每个顶点都能合法按压的排列，包括最后的单点。[Ferudun 命题4](https://eulersolve.org/papers/amr-030-0046/paper.pdf?v=dc3ebc75fe08#page=3)用行列式、末点和交织计数。三色端点判据本身与行列式等价；这里改为允许同刻、按首条违规可见边扣除失败、全局消去未用时刻。任意禁对的扩展也只需 O(n^5) 次整数运算。不主张加速或首创，不包括非全长、环或混合时间。
+
+**Reported checks** · Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. 24 axiom checks. Clocks.play, fullCount, recurrence, gate, consistent, correct and algorithm verify the full input-to-count identity and finite table specification. Loop implementation, complexity and determinant comparison are on paper. Independent direct-deletion and tied-clock regressions; separate cached TeX build.
+
+[Source · I. Miklós · Dagstuhl Reports 13(3) (2023), 49–73 · §4.8, p. 71](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume13/issue03/23121/DagRep.13.3.49/DagRep.13.3.49.pdf#page=23)
+
+[Source · Seminar 23121 · report record](https://doi.org/10.4230/DagRep.13.3.49)
+
+[Source · A. Ferudun · known solution, preprint, §§2–3](https://eulersolve.org/papers/amr-030-0046/)
+
+[Source · Bixby–Flint–Miklós · earlier stopping convention](https://doi.org/10.2140/involve.2016.9.41)
+
+[Source · Gutin–Mansour–Severini · horizontal visibility, Corollary 5](https://arxiv.org/pdf/1010.1850#page=2)
+
+[Source · Holroyd–Liggett · proper buildings before Lemma 9](https://arxiv.org/pdf/1403.2448#page=11)
+
+[Source · Cooper–Davis · binary matrix characterizations](https://arxiv.org/abs/1502.07450)
+
+[Source · Cooper–Liming–Whitlatch · prescribed sequences and colorings](https://arxiv.org/abs/2612.12450)
+
+[Source · Ziegler · connectivity, not enumeration](https://hexagonmath.org/2612.09924v1)
 
 ## Covering by Double Disks: Approximation and Parameterized Complexity
 
