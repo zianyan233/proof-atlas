@@ -27,7 +27,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/ec-parabolic-no-regret-menu",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25745755"
+  ],
   "claims": [],
   "revision": "3733e8cc929c9e2fb279b720170265f802b5f156"
 }

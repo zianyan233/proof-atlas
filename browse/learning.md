@@ -38,7 +38,7 @@ Solution to COLT 2024 Open Problem 2, with Lean 4 verification of the triangle-c
 
 具有更大最低收益面的帕累托最优无遗憾菜单
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-parabolic-no-regret-menu) · [Record](../data/records/ec-parabolic-no-regret-menu.json) · [PDF](https://github.com/zianyan233/ec-parabolic-no-regret-menu/blob/3733e8cc929c9e2fb279b720170265f802b5f156/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-parabolic-no-regret-menu/tree/3733e8cc929c9e2fb279b720170265f802b5f156)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-parabolic-no-regret-menu) · [Record](../data/records/ec-parabolic-no-regret-menu.json) · [PDF](https://github.com/zianyan233/ec-parabolic-no-regret-menu/blob/3733e8cc929c9e2fb279b720170265f802b5f156/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-parabolic-no-regret-menu/tree/3733e8cc929c9e2fb279b720170265f802b5f156) · [10.5281/zenodo.25745755](https://doi.org/10.5281/zenodo.25745755)
 
 Yuanhongde Wang
 
