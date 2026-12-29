@@ -1,0 +1,29 @@
+{
+  "id": "tocl-eill-rank-two",
+  "topic": "logic",
+  "title": "Two generators are necessary and sufficient for trivial phase completeness of eILL",
+  "zh": "eILL 平凡相语义完备所需的最小生成元数是二",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Larchey-Wendling and Galmiche, remark after Theorem 5.8](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=21). Equality for all elementary sequents between S-ILL provability and trivial phase validity over the fixed free commutative monoid of rank two. A three-atom sequent separates rank one.",
+  "scope_zh": "[TOCL 公开稿 Theorem 5.8 后的问题](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=21)。所有初等序列的 S-ILL 可证性恰等于固定二生成元自由交换幺半群上的平凡相语义有效性。三原子序列严格分离一维与二维。",
+  "verification": "Lean 4.37.0 with Std only; sh verify.sh. RankTwo.threshold proves the equivalence, inclusion and strict separation. All 14 axiom checks report subsets of propext, Classical.choice and Quot.sound. No priority claim.",
+  "sources": [
+    {
+      "label": "ACM TOCL 14(1), 6:1–6:41 (2013) · Larchey-Wendling and Galmiche",
+      "url": "https://doi.org/10.1145/2422085.2422091"
+    },
+    {
+      "label": "Public TOCL manuscript · §5.4, p. 1:21, unnumbered remark after Theorem 5.8",
+      "url": "https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=21"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/tocl-eill-rank-two",
+  "doi": [],
+  "claims": [],
+  "revision": "d2e6a2a52d910d5c8772346086e1655644f37fc5"
+}

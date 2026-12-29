@@ -2,7 +2,7 @@
 
 # Logic, languages & computability · 逻辑、形式语言与可计算性
 
-23 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+24 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Doubly Exponential Cut-off for Random Population Control
 
@@ -289,6 +289,24 @@ Yuanhongde Wang
 [Source · Kutz et al., ACM Transactions on Computational Logic 4(2), 260–294 (2003), §6 question (1), author manuscript p. 32](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32)
 
 [Source · Original article DOI](https://doi.org/10.1145/635499.635504)
+
+## Two generators are necessary and sufficient for trivial phase completeness of eILL
+
+eILL 平凡相语义完备所需的最小生成元数是二
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-eill-rank-two) · [Record](../data/records/tocl-eill-rank-two.json) · [PDF](https://github.com/zianyan233/tocl-eill-rank-two/blob/d2e6a2a52d910d5c8772346086e1655644f37fc5/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-eill-rank-two/tree/d2e6a2a52d910d5c8772346086e1655644f37fc5)
+
+Yuanhongde Wang
+
+[Larchey-Wendling and Galmiche, remark after Theorem 5.8](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=21). Equality for all elementary sequents between S-ILL provability and trivial phase validity over the fixed free commutative monoid of rank two. A three-atom sequent separates rank one.
+
+[TOCL 公开稿 Theorem 5.8 后的问题](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=21)。所有初等序列的 S-ILL 可证性恰等于固定二生成元自由交换幺半群上的平凡相语义有效性。三原子序列严格分离一维与二维。
+
+**Reported checks** · Lean 4.37.0 with Std only; sh verify.sh. RankTwo.threshold proves the equivalence, inclusion and strict separation. All 14 axiom checks report subsets of propext, Classical.choice and Quot.sound. No priority claim.
+
+[Source · ACM TOCL 14(1), 6:1–6:41 (2013) · Larchey-Wendling and Galmiche](https://doi.org/10.1145/2422085.2422091)
+
+[Source · Public TOCL manuscript · §5.4, p. 1:21, unnumbered remark after Theorem 5.8](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=21)
 
 ## Unbounded shortest cycles in two-variable integer linear-constraint loops
 
