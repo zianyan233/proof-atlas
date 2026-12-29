@@ -1,0 +1,37 @@
+{
+  "id": "jet-short-list-assignment-balance",
+  "topic": "markets",
+  "title": "Two pairs and one common object: Fair random assignment with short lists",
+  "zh": "两组申请人与一件公共物品：短名单下的公平随机匹配",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Another proof of Martini’s negative answer to [Erdil’s question](https://api.repository.cam.ac.uk/server/api/core/bitstreams/151b3b35-120d-4374-85c6-b9ee63924fe4/content#page=15), not a first solution. With individual rationality, even ex-ante weak non-wastefulness is incompatible with strategy-proofness and equal treatment for n ≥ 4 and m ≥ 3 unit objects. Two acceptable objects per agent suffice. This also addresses [Basteck–Ehlers, note 27](https://arxiv.org/pdf/2608.27261#page=15), distinguishing the test without individual rationality. The four-agent obstruction is formalized; the general reduction and positive boundary cases are on paper.",
+  "scope_zh": "这是 Martini 对 [Erdil 原问](https://api.repository.cam.ac.uk/server/api/core/bitstreams/151b3b35-120d-4374-85c6-b9ee63924fe4/content#page=15) 否定结论的另一证明，不是首解。保留个体理性，至少四人三件单位供给物品时，即使每人至多接受两件，防操纵与同等者同等待遇仍和事前弱无浪费不相容。另辨析 [Basteck–Ehlers 注27](https://arxiv.org/pdf/2608.27261#page=15) 在有无个体理性下的答案。Lean 覆盖四人核心；一般规模归约和小规模正例见论文。",
+  "verification": "Lean 4.36.0 with Mathlib: Key.lean verifies the four-agent marginal obstruction, signed balance and double sum. Six standard-axiom checks. An exact random-priority control tests 49 cells. Larger markets, small positive cases and the no-IR comparison are on paper.",
+  "sources": [
+    {
+      "label": "Aytek Erdil · Journal of Economic Theory 151 (2014), 146–162 · unnumbered closing question, author version p. 14",
+      "url": "https://doi.org/10.1016/j.jet.2013.11.002"
+    },
+    {
+      "label": "Erdil · Cambridge author version, p. 14",
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/151b3b35-120d-4374-85c6-b9ee63924fe4/content#page=15"
+    },
+    {
+      "label": "Giorgio Martini · Games and Economic Behavior 98 (2016), 172–179 · theorem and §§3–4",
+      "url": "https://doi.org/10.1016/j.geb.2016.06.007"
+    },
+    {
+      "label": "Christian Basteck and Lars Ehlers · Strategy-Proof and Minimally Wasteful Random Assignment · §6, p. 15, note 27",
+      "url": "https://arxiv.org/pdf/2608.27261#page=15"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/jet-short-list-assignment-balance",
+  "doi": [],
+  "claims": [],
+  "revision": "7250fe88c1ea9ffd1e99685191928b6fea506bbb"
+}

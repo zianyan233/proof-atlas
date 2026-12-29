@@ -2,7 +2,7 @@
 
 # Games, mechanisms & markets · 博弈、机制设计与市场
 
-22 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+23 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A private price in a first-price auction: correlation beyond mixtures of Bayes–Nash outcomes
 
@@ -345,6 +345,28 @@ The price of β-nondiscrimination in monotone submodular single-project contract
 回答 IJCAI 2026 第 376 篇 §6：给出非歧视支付比例接近 n 时的精确有限公式；β/n→ρ 的极限由四次方程刻画，含 β=n。
 
 **Reported checks** · 18 Lean 4.33.1 modules and 86 standard-only reports verify the finite price, lower-bound examples, and proportional limit. Two exact Python scripts and independent clean replay passed.
+
+## Two pairs and one common object: Fair random assignment with short lists
+
+两组申请人与一件公共物品：短名单下的公平随机匹配
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/jet-short-list-assignment-balance) · [Record](../data/records/jet-short-list-assignment-balance.json) · [PDF](https://github.com/zianyan233/jet-short-list-assignment-balance/blob/7250fe88c1ea9ffd1e99685191928b6fea506bbb/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jet-short-list-assignment-balance/tree/7250fe88c1ea9ffd1e99685191928b6fea506bbb)
+
+Yuanhongde Wang
+
+Another proof of Martini’s negative answer to [Erdil’s question](https://api.repository.cam.ac.uk/server/api/core/bitstreams/151b3b35-120d-4374-85c6-b9ee63924fe4/content#page=15), not a first solution. With individual rationality, even ex-ante weak non-wastefulness is incompatible with strategy-proofness and equal treatment for n ≥ 4 and m ≥ 3 unit objects. Two acceptable objects per agent suffice. This also addresses [Basteck–Ehlers, note 27](https://arxiv.org/pdf/2608.27261#page=15), distinguishing the test without individual rationality. The four-agent obstruction is formalized; the general reduction and positive boundary cases are on paper.
+
+这是 Martini 对 [Erdil 原问](https://api.repository.cam.ac.uk/server/api/core/bitstreams/151b3b35-120d-4374-85c6-b9ee63924fe4/content#page=15) 否定结论的另一证明，不是首解。保留个体理性，至少四人三件单位供给物品时，即使每人至多接受两件，防操纵与同等者同等待遇仍和事前弱无浪费不相容。另辨析 [Basteck–Ehlers 注27](https://arxiv.org/pdf/2608.27261#page=15) 在有无个体理性下的答案。Lean 覆盖四人核心；一般规模归约和小规模正例见论文。
+
+**Reported checks** · Lean 4.36.0 with Mathlib: Key.lean verifies the four-agent marginal obstruction, signed balance and double sum. Six standard-axiom checks. An exact random-priority control tests 49 cells. Larger markets, small positive cases and the no-IR comparison are on paper.
+
+[Source · Aytek Erdil · Journal of Economic Theory 151 (2014), 146–162 · unnumbered closing question, author version p. 14](https://doi.org/10.1016/j.jet.2013.11.002)
+
+[Source · Erdil · Cambridge author version, p. 14](https://api.repository.cam.ac.uk/server/api/core/bitstreams/151b3b35-120d-4374-85c6-b9ee63924fe4/content#page=15)
+
+[Source · Giorgio Martini · Games and Economic Behavior 98 (2016), 172–179 · theorem and §§3–4](https://doi.org/10.1016/j.geb.2016.06.007)
+
+[Source · Christian Basteck and Lars Ehlers · Strategy-Proof and Minimally Wasteful Random Assignment · §6, p. 15, note 27](https://arxiv.org/pdf/2608.27261#page=15)
 
 ## Verifying Nash equilibrium in multi-sender persuasion
 
