@@ -2,7 +2,7 @@
 
 # Learning theory & statistics · 学习理论与统计
 
-25 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+26 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A direct comparison for instance-optimal identity testing
 
@@ -109,6 +109,32 @@ Yuanhongde Wang
 **Reported checks** · Lean 4.33.1 and Mathlib check the minimax comparison polynomial ≤ exponential ≤ full, and the conditional equality under a polynomial benchmark or scaled interpolation. The paper proves the interpolation step and the positive-integer extension. Exact rational tests supplement the proof.
 
 [Source · COLT 2026 · Xie, §5, exponential sums (PDF p. 13)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/xie26a/xie26a.pdf#page=13)
+
+## Fictitious play with a dense extra row: paying for ties by tracking priority
+
+带稠密附加行的虚拟博弈：用优先序控制并列损失
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-dense-row-fictitious-play) · [Record](../data/records/soda-dense-row-fictitious-play.json) · [PDF](https://github.com/zianyan233/soda-dense-row-fictitious-play/blob/6986ef311bee7ddca87f75d95a8091d2968c0f73/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-dense-row-fictitious-play/tree/6986ef311bee7ddca87f75d95a8091d2968c0f73)
+
+Yuanhongde Wang
+
+[Abernethy, Lai and Wibisono, SODA 2021, §7, first question, p. 1401](https://arxiv.org/pdf/1911.08418#page=15). A positive extension of the known diagonal bound: simultaneous fictitious play from any two simplex points with independent fixed priority orders has O(t^(-1/2)) empirical gap on the augmented matrices of Theorem 1. For the identity, any positive probability row of spread at most 1/(4n) is allowed with a universal constant. Not a classification, a theorem for all doubly stochastic matrices, or a result for alternating or optimistic updates. No priority claim.
+
+[Abernethy、Lai、Wibisono，SODA 2021，§7 第 1401 页首问](https://arxiv.org/pdf/1911.08418#page=15)。将已知正对角结论扩展到定理 1 的附加行矩阵类：任意两个单纯形初值、各自任意固定字典序的同步虚拟博弈，经验对偶间隙为 O(t^(-1/2))。单位阵可添极差至多 1/(4n) 的满支撑概率行且常数统一。不是一般分类，不覆盖所有双随机矩阵，不是交替或乐观更新结论，不主张首次。
+
+**Reported checks** · Lean 4.36.0, pinned Mathlib, sh verify.sh. Nineteen standard-axiom checks. Full-tie and visit tests, switch inequalities, rank and visit accounting and the squared bound given reduced History. Extraction from play, lattice argument, projection, priority cases and recurrent example are on paper.
+
+[Source · Abernethy, Lai and Wibisono · SODA 2021 · 1387–1404 · §7 p. 1401, first question; Theorem 3.1 and Definition 4.4](https://arxiv.org/pdf/1911.08418#page=15)
+
+[Source · SODA proceedings](https://doi.org/10.1137/1.9781611976465.84)
+
+[Source · Daskalakis and Pan · adversarial tie-breaking](https://arxiv.org/abs/1412.4840)
+
+[Source · Lazarsfeld, Piliouras, Sim and Wibisono · COLT 2025 · symmetric learning](https://proceedings.mlr.press/v291/lazarsfeld25a.html)
+
+[Source · Yuanhao Wang · tie-breaking agnostic lower bound](https://arxiv.org/abs/2507.09902)
+
+[Source · Abernethy, Lazarsfeld and Wibisono · general lower bounds, structural question and formalization](https://arxiv.org/pdf/2610.08768v2#page=5)
 
 ## Fixed-Parameter Algorithms for Non-Clashing Teaching on Bounded-Treewidth Incidence Graphs
 

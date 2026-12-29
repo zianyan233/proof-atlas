@@ -1,0 +1,45 @@
+{
+  "id": "soda-dense-row-fictitious-play",
+  "topic": "learning",
+  "title": "Fictitious play with a dense extra row: paying for ties by tracking priority",
+  "zh": "带稠密附加行的虚拟博弈：用优先序控制并列损失",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Abernethy, Lai and Wibisono, SODA 2021, §7, first question, p. 1401](https://arxiv.org/pdf/1911.08418#page=15). A positive extension of the known diagonal bound: simultaneous fictitious play from any two simplex points with independent fixed priority orders has O(t^(-1/2)) empirical gap on the augmented matrices of Theorem 1. For the identity, any positive probability row of spread at most 1/(4n) is allowed with a universal constant. Not a classification, a theorem for all doubly stochastic matrices, or a result for alternating or optimistic updates. No priority claim.",
+  "scope_zh": "[Abernethy、Lai、Wibisono，SODA 2021，§7 第 1401 页首问](https://arxiv.org/pdf/1911.08418#page=15)。将已知正对角结论扩展到定理 1 的附加行矩阵类：任意两个单纯形初值、各自任意固定字典序的同步虚拟博弈，经验对偶间隙为 O(t^(-1/2))。单位阵可添极差至多 1/(4n) 的满支撑概率行且常数统一。不是一般分类，不覆盖所有双随机矩阵，不是交替或乐观更新结论，不主张首次。",
+  "verification": "Lean 4.36.0, pinned Mathlib, sh verify.sh. Nineteen standard-axiom checks. Full-tie and visit tests, switch inequalities, rank and visit accounting and the squared bound given reduced History. Extraction from play, lattice argument, projection, priority cases and recurrent example are on paper.",
+  "sources": [
+    {
+      "label": "Abernethy, Lai and Wibisono · SODA 2021 · 1387–1404 · §7 p. 1401, first question; Theorem 3.1 and Definition 4.4",
+      "url": "https://arxiv.org/pdf/1911.08418#page=15"
+    },
+    {
+      "label": "SODA proceedings",
+      "url": "https://doi.org/10.1137/1.9781611976465.84"
+    },
+    {
+      "label": "Daskalakis and Pan · adversarial tie-breaking",
+      "url": "https://arxiv.org/abs/1412.4840"
+    },
+    {
+      "label": "Lazarsfeld, Piliouras, Sim and Wibisono · COLT 2025 · symmetric learning",
+      "url": "https://proceedings.mlr.press/v291/lazarsfeld25a.html"
+    },
+    {
+      "label": "Yuanhao Wang · tie-breaking agnostic lower bound",
+      "url": "https://arxiv.org/abs/2507.09902"
+    },
+    {
+      "label": "Abernethy, Lazarsfeld and Wibisono · general lower bounds, structural question and formalization",
+      "url": "https://arxiv.org/pdf/2610.08768v2#page=5"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/soda-dense-row-fictitious-play",
+  "doi": [],
+  "claims": [],
+  "revision": "6986ef311bee7ddca87f75d95a8091d2968c0f73"
+}
