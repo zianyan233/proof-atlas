@@ -35,7 +35,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/neurips-mean-based-region-revisit",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25745211"
+  ],
   "claims": [],
   "revision": "cad5fbc8770b4659ed2bc7b5e3ee634a665025ec"
 }

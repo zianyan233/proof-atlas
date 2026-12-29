@@ -480,7 +480,7 @@ Yuanhongde Wang
 
 对抗均值型学习者的最优策略可能必须重访响应区
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/neurips-mean-based-region-revisit) · [Record](../data/records/neurips-mean-based-region-revisit.json) · [PDF](https://github.com/zianyan233/neurips-mean-based-region-revisit/blob/cad5fbc8770b4659ed2bc7b5e3ee634a665025ec/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/neurips-mean-based-region-revisit/tree/cad5fbc8770b4659ed2bc7b5e3ee634a665025ec)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/neurips-mean-based-region-revisit) · [Record](../data/records/neurips-mean-based-region-revisit.json) · [PDF](https://github.com/zianyan233/neurips-mean-based-region-revisit/blob/cad5fbc8770b4659ed2bc7b5e3ee634a665025ec/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/neurips-mean-based-region-revisit/tree/cad5fbc8770b4659ed2bc7b5e3ee634a665025ec) · [10.5281/zenodo.25745211](https://doi.org/10.5281/zenodo.25745211)
 
 Yuanhongde Wang
 

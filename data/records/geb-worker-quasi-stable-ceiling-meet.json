@@ -35,7 +35,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/geb-worker-quasi-stable-ceiling-meet",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25745547"
+  ],
   "claims": [],
   "revision": "e912b29fc211fd00fe98ec4db87700ca52b2a5c2"
 }
