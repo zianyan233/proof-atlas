@@ -42,6 +42,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [stable-matching-cycle-rat-bounds](../data/records/stable-matching-cycle-rat-bounds.json)
 - [volatile-priority-round-robin-rat-degree](../data/records/volatile-priority-round-robin-rat-degree.json)
 
+[Source](https://doi.org/10.1090/jams/1030)
+
+- [dihedral-two-order-sumset-counterexample](../data/records/dihedral-two-order-sumset-counterexample.json)
+- [jams-infinite-initial-sumsets](../data/records/jams-infinite-initial-sumsets.json)
+
 [Source](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf)
 
 - [oligomorphic-ascending-chain](../data/records/oligomorphic-ascending-chain.json)

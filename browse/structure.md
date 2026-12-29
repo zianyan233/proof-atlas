@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-15 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+17 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -154,6 +154,26 @@ Yuanhongde Wang
 
 [Source · Acta Mathematica 229 (2022) · Naor–Young, Appendix A, Question A.5, p. 195](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141)
 
+## Exactly d trees for constant stretch in Euclidean d-space
+
+欧氏 d 维空间常数伸长树覆盖的精确树数为 d
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-euclidean-tree-cover-d) · [Record](../data/records/soda-euclidean-tree-cover-d.json) · [PDF](https://github.com/zianyan233/soda-euclidean-tree-cover-d/blob/d8351fe846d01e1d33415df9769d4633a9b963c9/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-euclidean-tree-cover-d/tree/d8351fe846d01e1d33415df9769d4633a9b963c9)
+
+Yuanhongde Wang
+
+[Bikeev–Kupavskii–Turevskii, SODA 2026, §5](https://arxiv.org/pdf/2508.16875#page=10). A paper proof of the exact minimum d for ordinary constant-stretch covers of finite Euclidean sets. Lean checks selected scan and four-point lemmas, not the end-to-end theorem.
+
+[SODA 2026 原题，作者版 §5](https://arxiv.org/pdf/2508.16875#page=10)。纸面证明普通常数伸长覆盖恰需 d 棵树。Lean 核验部分扫描和四点引理，不是主定理的整体形式化。
+
+**Reported checks** · Lean 4.36.0 with local Mathlib, one file, 11 standard-axiom reports. Checks scan accounting and descent, quiet windows under stated observations, two scalar margins, and four-point gate inequalities. The construction, scale selection, topology, limiting argument and terminal reduction are on paper. Independent finite grid regression and cached TeX compilation passed.
+
+[Source · SODA 2026 · Bikeev–Kupavskii–Turevskii, pp. 3459–3471](https://doi.org/10.1137/1.9781611978971.125)
+
+[Source · Author version, unnumbered question following Theorem 1, p. 2](https://arxiv.org/pdf/2508.16875#page=2)
+
+[Source · Author version, §5, p. 10](https://arxiv.org/pdf/2508.16875#page=10)
+
 ## Noncongruence of the Nielsen components of PSL₂
 
 PSL₂ 的 Nielsen 分支非同余性
@@ -169,6 +189,28 @@ Answers Chen’s Annals 2024 all-components question (§5.6, p. 422) for q≥4, 
 **Reported checks** · 12 Lean 4.33.1 modules and 19 standard-only probes; independent exact finite-field and projective group checks. The geometric interpretation is cited, not re-formalized.
 
 [Source · Annals of Mathematics 199 (2024) · Chen, §5.6, p. 422](https://static1.squarespace.com/static/60d92f4398f4bb6a7b5a99c6/t/65dcfcb3b69a510efa7037dd/1708981427968/Chen%2B-%2BNonabelian%2Blevel%2Bstructures%2C%2BNielsen%2Bequivalence%2C%2Band%2BMarkoff%2Btriples.pdf#page=122)
+
+## One sequence of infinite sets for all initial sums
+
+一列无限集同时实现所有初段和集
+
+**Conditional Lean · 有前提** · [Repository](https://github.com/zianyan233/jams-infinite-initial-sumsets) · [Record](../data/records/jams-infinite-initial-sumsets.json) · [PDF](https://github.com/zianyan233/jams-infinite-initial-sumsets/blob/9d50a77e34ab61b20de62158ff3fa6689e78300f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jams-infinite-initial-sumsets/tree/9d50a77e34ab61b20de62158ff3fa6689e78300f)
+
+Yuanhongde Wang
+
+[Kra–Moreira–Richter–Robertson, Question 8.1](https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46). Affirmative paper proof, including countably infinite abelian groups and positive density of common translates of finite initial rectangles. Lean proves the positive-integer conclusion from explicit local dynamical inputs.
+
+[Kra 等，问题 8.1](https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46)。纸面肯定证明，兼及可数无限交换群和有限初段矩形的公共平移正密度。Lean 从显式动力系统输入推出正整数原题结论。
+
+**Reported checks** · Lean 4.36.0, one module, 18 standard-axiom checks. InitialSums.question81 takes AnalyticInput explicitly. The shift construction, ergodic lifting and simultaneous return, general groups and common-translate density are paper-only. Cached untrusted Tectonic build passed.
+
+[Source · JAMS 37 (2024), 637–682 · §8.1, Question 8.1, accepted manuscript p. 45](https://wrap.warwick.ac.uk/id/eprint/178133/1/WRAP-Infinite-sumsets-sets-positive-density-23.pdf#page=46)
+
+[Source · Journal of the American Mathematical Society · Source article](https://doi.org/10.1090/jams/1030)
+
+[Source · Kra et al., survey · Conjecture 2.10](https://arxiv.org/pdf/2311.06197#page=6)
+
+[Source · Li–Su · local cube operations, proofs of Propositions 2.22–2.23](https://arxiv.org/pdf/2610.39637#page=17)
 
 ## Quadratic Plücker inequalities for the Wronski map
 

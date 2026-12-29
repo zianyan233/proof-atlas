@@ -2,7 +2,7 @@
 
 # Logic, languages & computability · 逻辑、形式语言与可计算性
 
-20 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+21 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Doubly Exponential Cut-off for Random Population Control
 
@@ -169,6 +169,24 @@ Yuanhongde Wang
 Resolves both questions of Dagstuhl 25131 §4.5, using computable characteristic graphs of productive functions: IndProd and IndRed are strongly Weihrauch equivalent, and IndRed is strictly below its index-output version under ordinary Weihrauch reducibility.
 
 回答 Dagstuhl 25131 §4.5 两问。在以生产函数的可计算特征图为输出的定义下，IndProd 和 IndRed 强 Weihrauch 等价；而 IndRed 在普通 Weihrauch 度下严格弱于输出程序索引的版本。
+
+## One variable, two thresholds: model checking prefix averages
+
+一个变量、两个阈值：前缀平均值的模型检测
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-one-variable-prefix-averages) · [Record](../data/records/tocl-one-variable-prefix-averages.json) · [PDF](https://github.com/zianyan233/tocl-one-variable-prefix-averages/blob/fd13004d2ffe8a141fff5401b0920be379c586d4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-one-variable-prefix-averages/tree/fd13004d2ffe8a141fff5401b0920be379c586d4)
+
+Yuanhongde Wang
+
+[Boker et al., Section 1, p. A:3](https://faculty.runi.ac.il/udiboker/files/AccumulativeValuesJ.pdf#page=3). One numeric variable does not restore decidability. Lean proves the EG, EU and universal LTL simulation equivalences. The bit construction and slope dichotomy are on paper.
+
+[Boker 等，§1，A:3](https://faculty.runi.ac.il/udiboker/files/AccumulativeValuesJ.pdf#page=3)。单个数值变量仍不足以恢复可判定性。Lean 验证 EG、强 EU 及全称 LTL 的模拟等价；布尔化和斜率二分在论文中证明。
+
+**Reported checks** · Lean 4.37.0, Std, one module, 11 axiom checks. Explicit state paths, prefix sums, forced instruction segments, three semantic equivalences and a two-position arithmetic lemma. The source undecidability theorem is cited; effective coding, the general bit reduction and slope theorem are paper arguments. Exact arithmetic regression and offline PDF build passed.
+
+[Source · ACM TOCL 15(4), article 27 (2014) · Boker–Chatterjee–Henzinger–Kupferman](https://doi.org/10.1145/2629686)
+
+[Source · Journal author manuscript · Section 1, p. A:3, unnumbered single-variable question](https://faculty.runi.ac.il/udiboker/files/AccumulativeValuesJ.pdf#page=3)
 
 ## Pareto Cofinality in Partially Observable Markov Decision Processes
 

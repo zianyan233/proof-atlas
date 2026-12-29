@@ -1,0 +1,29 @@
+{
+  "id": "tocl-one-variable-prefix-averages",
+  "topic": "logic",
+  "title": "One variable, two thresholds: model checking prefix averages",
+  "zh": "一个变量、两个阈值：前缀平均值的模型检测",
+  "evidence": "scoped",
+  "doi": [],
+  "repository": "https://github.com/zianyan233/tocl-one-variable-prefix-averages",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Boker et al., Section 1, p. A:3](https://faculty.runi.ac.il/udiboker/files/AccumulativeValuesJ.pdf#page=3). One numeric variable does not restore decidability. Lean proves the EG, EU and universal LTL simulation equivalences. The bit construction and slope dichotomy are on paper.",
+  "scope_zh": "[Boker 等，§1，A:3](https://faculty.runi.ac.il/udiboker/files/AccumulativeValuesJ.pdf#page=3)。单个数值变量仍不足以恢复可判定性。Lean 验证 EG、强 EU 及全称 LTL 的模拟等价；布尔化和斜率二分在论文中证明。",
+  "verification": "Lean 4.37.0, Std, one module, 11 axiom checks. Explicit state paths, prefix sums, forced instruction segments, three semantic equivalences and a two-position arithmetic lemma. The source undecidability theorem is cited; effective coding, the general bit reduction and slope theorem are paper arguments. Exact arithmetic regression and offline PDF build passed.",
+  "sources": [
+    {
+      "label": "ACM TOCL 15(4), article 27 (2014) · Boker–Chatterjee–Henzinger–Kupferman",
+      "url": "https://doi.org/10.1145/2629686"
+    },
+    {
+      "label": "Journal author manuscript · Section 1, p. A:3, unnumbered single-variable question",
+      "url": "https://faculty.runi.ac.il/udiboker/files/AccumulativeValuesJ.pdf#page=3"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "fd13004d2ffe8a141fff5401b0920be379c586d4"
+}

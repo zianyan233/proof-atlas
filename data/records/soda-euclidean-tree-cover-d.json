@@ -1,0 +1,33 @@
+{
+  "id": "soda-euclidean-tree-cover-d",
+  "topic": "structure",
+  "title": "Exactly d trees for constant stretch in Euclidean d-space",
+  "zh": "欧氏 d 维空间常数伸长树覆盖的精确树数为 d",
+  "evidence": "scoped",
+  "doi": [],
+  "repository": "https://github.com/zianyan233/soda-euclidean-tree-cover-d",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Bikeev–Kupavskii–Turevskii, SODA 2026, §5](https://arxiv.org/pdf/2508.16875#page=10). A paper proof of the exact minimum d for ordinary constant-stretch covers of finite Euclidean sets. Lean checks selected scan and four-point lemmas, not the end-to-end theorem.",
+  "scope_zh": "[SODA 2026 原题，作者版 §5](https://arxiv.org/pdf/2508.16875#page=10)。纸面证明普通常数伸长覆盖恰需 d 棵树。Lean 核验部分扫描和四点引理，不是主定理的整体形式化。",
+  "verification": "Lean 4.36.0 with local Mathlib, one file, 11 standard-axiom reports. Checks scan accounting and descent, quiet windows under stated observations, two scalar margins, and four-point gate inequalities. The construction, scale selection, topology, limiting argument and terminal reduction are on paper. Independent finite grid regression and cached TeX compilation passed.",
+  "sources": [
+    {
+      "label": "SODA 2026 · Bikeev–Kupavskii–Turevskii, pp. 3459–3471",
+      "url": "https://doi.org/10.1137/1.9781611978971.125"
+    },
+    {
+      "label": "Author version, unnumbered question following Theorem 1, p. 2",
+      "url": "https://arxiv.org/pdf/2508.16875#page=2"
+    },
+    {
+      "label": "Author version, §5, p. 10",
+      "url": "https://arxiv.org/pdf/2508.16875#page=10"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "d8351fe846d01e1d33415df9769d4633a9b963c9"
+}

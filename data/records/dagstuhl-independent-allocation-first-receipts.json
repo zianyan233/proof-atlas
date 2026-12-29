@@ -1,0 +1,29 @@
+{
+  "id": "dagstuhl-independent-allocation-first-receipts",
+  "topic": "division",
+  "title": "How much envy can independent allocation rules avoid? First receipts, exchange cycles and two monotonicity guarantees",
+  "zh": "独立分配规则能避免多少嫉妒？首次获配、交换环与两种单调性",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Independent preprint motivated by [Peters, Dagstuhl 24401 §4.5, p. 163](https://doi.org/10.4230/DagRep.14.9.145). Characterizes the optimal EFk budget under category locality, proportional within-category values, Pareto efficiency and resource monotonicity. The construction also gives population monotonicity. Not a resolution on unrestricted additive profiles.",
+  "scope_zh": "受 Peters 在 Dagstuhl 24401 §4.5 所提方向启发。在类别独立、类内按比例赋值的模型下，刻画帕累托最优与资源单调规则的最小 EFk 删除预算；构造还满足人口单调性。不是一般加性估值问题的全解。",
+  "verification": "Lean 4.37.0 Std, ten axiom reports for load domination and local fairness/obstruction lemmas. The classification, cycle argument and profile corollary are paper proofs. Finite Python regression: 5625 template-profile tests.",
+  "sources": [
+    {
+      "label": "Dominik Peters, Dagstuhl Reports 14(9), §4.5, p. 163",
+      "url": "https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume14/issue09/24401/DagRep.14.9.145/DagRep.14.9.145.pdf#page=19"
+    },
+    {
+      "label": "Chakraborty, Schmidt-Kraepelin and Suksompong, Artificial Intelligence 301, 103578",
+      "url": "https://doi.org/10.1016/j.artint.2021.103578"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "repository": "https://github.com/zianyan233/dagstuhl-independent-allocation-first-receipts",
+  "doi": [],
+  "revision": "ba0df7de15b0991f029f84f690d7feea7ea037c9"
+}
