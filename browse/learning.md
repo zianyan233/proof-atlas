@@ -2,7 +2,7 @@
 
 # Learning theory & statistics · 学习理论与统计
 
-28 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+29 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A direct comparison for instance-optimal identity testing
 
@@ -33,6 +33,26 @@ Solution to COLT 2024 Open Problem 2, with Lean 4 verification of the triangle-c
 [Source · COLT 2024 · Open Problem 2, PDF p. 4](https://proceedings.mlr.press/v247/asilis24b/asilis24b.pdf#page=4)
 
 [Source · COLT 2024 companion · Appendix C.2, PDF p. 30](https://proceedings.mlr.press/v247/asilis24a/asilis24a.pdf#page=30)
+
+## A Pareto-optimal no-regret menu with a larger minimum face
+
+具有更大最低收益面的帕累托最优无遗憾菜单
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ec-parabolic-no-regret-menu) · [Record](../data/records/ec-parabolic-no-regret-menu.json) · [PDF](https://github.com/zianyan233/ec-parabolic-no-regret-menu/blob/3733e8cc929c9e2fb279b720170265f802b5f156/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/ec-parabolic-no-regret-menu/tree/3733e8cc929c9e2fb279b720170265f802b5f156)
+
+Yuanhongde Wang
+
+[Arunachaleswaran, Collina and Schneider, EC 2024, full version p. 16, Conjecture 4.7](https://arxiv.org/pdf/2402.09549v1#page=16). Negative answer to the extension of Theorem 4.1: a three-by-three no-regret menu has a strictly larger minimum face than the no-swap-regret menu, yet every weakly improving asymptotic menu equals it. Uses learner-favorable ties and the payoff direction of Definition 2.1. Section 5 distinguishes literal variants. No priority claim.
+
+[Arunachaleswaran、Collina、Schneider，EC 2024，全文第 16 页猜想 4.7](https://arxiv.org/pdf/2402.09549v1#page=16)。否定定理 4.1 向任意菜单的推广：一个三行三列博弈的无外部遗憾菜单，最低收益面严格大于无交换遗憾菜单的最低面，却不存在不同的弱改善渐近菜单。平手偏向学习者，按定义 2.1 比较收益；第五节另辨字面变种。不主张首次。
+
+**Reported checks** · Lean 4.36.0 and pinned Mathlib; 12 standard-axiom checks. The mesh comparison, containment, exposure, forcing, endpoint, concrete regret constraints, extra minimum and conditional menu equality are checked. Closedness of the constructed hull, the response-to-core implication, model and tie bridges, realization, sampling and literal variants are on paper.
+
+[Source · ACM EC 2024, 490–510 · Pareto-Optimal Algorithms for Learning in Games](https://doi.org/10.1145/3670865.3673517)
+
+[Source · Author version §4.3, p. 16, Conjecture 4.7; Theorem 4.1 on p. 12](https://arxiv.org/pdf/2402.09549v1#page=16)
+
+[Source · Menus: A Framework for Learning Against Strategic Opponents · SIGecom Exchanges 23(2), §3.1](https://www.sigecom.org/exchanges/volume_23/2/issue.pdf#page=74)
 
 ## A square SQ counterexample for bounded-memory learning
 
