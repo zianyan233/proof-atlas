@@ -2,7 +2,7 @@
 
 # Learning theory & statistics · 学习理论与统计
 
-29 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+30 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A direct comparison for instance-optimal identity testing
 
@@ -449,6 +449,32 @@ Yuanhongde Wang
 [Source · Preprint numbering: between Theorems 27 and 28, PDF p. 25](https://arxiv.org/pdf/2502.20229#page=25)
 
 [Source · Anagnostides et al., COLT 2026, PMLR 336:195–223](https://proceedings.mlr.press/v336/anagnostides26a.html)
+
+## When halving the learning rate prevents convergence in a first-price auction
+
+学习率减半何时阻止第一价格拍卖收敛
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/www-first-price-mwu-rate-drop) · [Record](../data/records/www-first-price-mwu-rate-drop.json) · [PDF](https://github.com/zianyan233/www-first-price-mwu-rate-drop/blob/f826435981cb34fb2a833f533d5367e9670373a7/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/www-first-price-mwu-rate-drop/tree/f826435981cb34fb2a833f533d5367e9670373a7)
+
+Yuanhongde Wang
+
+[Deng, Hu, Lin and Zheng, author version v4, §6 p. 16](https://arxiv.org/pdf/2110.03906v4#page=16). Negative answer to the mean-based no-regret convergence question with a unique highest value. For values (4,2) and full-history MWU at a blockwise square-root rate, almost surely the pure Nash fraction has lower limit 2/3 and a strictly larger upper limit. The empirical law approaches the mixed Nash set without converging; current strategies repeatedly leave a neighborhood of it. Not a universal failure claim or an answer to the revised general price question. No priority claim.
+
+[Deng、Hu、Lin、Zheng 作者稿 v4 §6 第16页](https://arxiv.org/pdf/2110.03906v4#page=16)。否定唯一最高价值时 mean-based 且无外部遗憾必然收敛的保证。价值 (4,2)，按分块平方根学习率对全部历史做 MWU，几乎必然纯 Nash 轮次占比下极限为 2/3，上极限严格更大；经验分布逼近混合 Nash 集但无极限，末轮策略反复离开其某个邻域。不声称所有算法都失败，不解修订版的一般价格问题，不主张首解。
+
+**Reported checks** · Lean 4.36.0 and Mathlib, one portable module, eight standard-axiom checks. Payoff differences, pure equilibrium, mixed necessity, finite rare-action budget, energy increment and telescoping, and the conditional adjacent-block obstruction are checked. Regret, stochastic estimates, application to sampled paths and asymptotic claims are proved on paper.
+
+[Source · Deng, Hu, Lin and Zheng · The ACM Web Conference 2022, 141–150](https://doi.org/10.1145/3485447.3512059)
+
+[Source · Original question · author version v4, §6 p. 16, first paragraph](https://arxiv.org/pdf/2110.03906v4#page=16)
+
+[Source · Revised discussion · v5, §6 p. 22](https://arxiv.org/pdf/2110.03906v5#page=22)
+
+[Source · Kolumbus and Nisan · conditional auction outcome, Theorem 2](https://arxiv.org/pdf/2110.11855#page=5)
+
+[Source · Ahunbay, Zheng and Lin · gradient dynamics, Theorem 5.1](https://arxiv.org/pdf/2606.05108#page=19)
+
+[Source · Bailey and Piliouras · Hamiltonian structure in network zero-sum games](https://arxiv.org/abs/1903.01720)
 
 ## Why optimal play against a mean-based learner can require a return to the same region
 

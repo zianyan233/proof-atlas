@@ -1,0 +1,45 @@
+{
+  "id": "www-first-price-mwu-rate-drop",
+  "topic": "learning",
+  "title": "When halving the learning rate prevents convergence in a first-price auction",
+  "zh": "学习率减半何时阻止第一价格拍卖收敛",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Deng, Hu, Lin and Zheng, author version v4, §6 p. 16](https://arxiv.org/pdf/2110.03906v4#page=16). Negative answer to the mean-based no-regret convergence question with a unique highest value. For values (4,2) and full-history MWU at a blockwise square-root rate, almost surely the pure Nash fraction has lower limit 2/3 and a strictly larger upper limit. The empirical law approaches the mixed Nash set without converging; current strategies repeatedly leave a neighborhood of it. Not a universal failure claim or an answer to the revised general price question. No priority claim.",
+  "scope_zh": "[Deng、Hu、Lin、Zheng 作者稿 v4 §6 第16页](https://arxiv.org/pdf/2110.03906v4#page=16)。否定唯一最高价值时 mean-based 且无外部遗憾必然收敛的保证。价值 (4,2)，按分块平方根学习率对全部历史做 MWU，几乎必然纯 Nash 轮次占比下极限为 2/3，上极限严格更大；经验分布逼近混合 Nash 集但无极限，末轮策略反复离开其某个邻域。不声称所有算法都失败，不解修订版的一般价格问题，不主张首解。",
+  "verification": "Lean 4.36.0 and Mathlib, one portable module, eight standard-axiom checks. Payoff differences, pure equilibrium, mixed necessity, finite rare-action budget, energy increment and telescoping, and the conditional adjacent-block obstruction are checked. Regret, stochastic estimates, application to sampled paths and asymptotic claims are proved on paper.",
+  "sources": [
+    {
+      "label": "Deng, Hu, Lin and Zheng · The ACM Web Conference 2022, 141–150",
+      "url": "https://doi.org/10.1145/3485447.3512059"
+    },
+    {
+      "label": "Original question · author version v4, §6 p. 16, first paragraph",
+      "url": "https://arxiv.org/pdf/2110.03906v4#page=16"
+    },
+    {
+      "label": "Revised discussion · v5, §6 p. 22",
+      "url": "https://arxiv.org/pdf/2110.03906v5#page=22"
+    },
+    {
+      "label": "Kolumbus and Nisan · conditional auction outcome, Theorem 2",
+      "url": "https://arxiv.org/pdf/2110.11855#page=5"
+    },
+    {
+      "label": "Ahunbay, Zheng and Lin · gradient dynamics, Theorem 5.1",
+      "url": "https://arxiv.org/pdf/2606.05108#page=19"
+    },
+    {
+      "label": "Bailey and Piliouras · Hamiltonian structure in network zero-sum games",
+      "url": "https://arxiv.org/abs/1903.01720"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/www-first-price-mwu-rate-drop",
+  "doi": [],
+  "claims": [],
+  "revision": "f826435981cb34fb2a833f533d5367e9670373a7"
+}
