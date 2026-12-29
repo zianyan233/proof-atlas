@@ -2,7 +2,7 @@
 
 # Learning theory & statistics · 学习理论与统计
 
-27 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+28 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A direct comparison for instance-optimal identity testing
 
@@ -429,3 +429,27 @@ Yuanhongde Wang
 [Source · Preprint numbering: between Theorems 27 and 28, PDF p. 25](https://arxiv.org/pdf/2502.20229#page=25)
 
 [Source · Anagnostides et al., COLT 2026, PMLR 336:195–223](https://proceedings.mlr.press/v336/anagnostides26a.html)
+
+## Why optimal play against a mean-based learner can require a return to the same region
+
+对抗均值型学习者的最优策略可能必须重访响应区
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/neurips-mean-based-region-revisit) · [Record](../data/records/neurips-mean-based-region-revisit.json) · [PDF](https://github.com/zianyan233/neurips-mean-based-region-revisit/blob/cad5fbc8770b4659ed2bc7b5e3ee634a665025ec/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/neurips-mean-based-region-revisit/tree/cad5fbc8770b4659ed2bc7b5e3ee634a665025ec)
+
+Yuanhongde Wang
+
+[Deng, Schneider and Sivan, NeurIPS 2019, §4.2, p. 8, Conjecture 10](https://proceedings.neurips.cc/paper_files/paper/2019/file/8b6dd7db9af49e67306feb59a8bdc52c-Paper.pdf#page=8). Negative answer. In a 14 × 5 game the control supremum is 1, but paths from zero or from P to λP (λ ≥ 1) using response A at most once earn at most 20/21 on average. Both distinct-region templates fail, even allowing ties and arbitrary row mixtures. This does not disprove a step bound without distinctness or settle general computability. No priority claim.
+
+[Deng、Schneider、Sivan，NeurIPS 2019，§4.2，第 8 页猜想 10](https://proceedings.neurips.cc/paper_files/paper/2019/file/8b6dd7db9af49e67306feb59a8bdc52c-Paper.pdf#page=8)。否定解。一个 14 × 5 博弈的控制值上确界为 1，但从零出发或从 P 返回 λP（λ≥1）且响应 A 至多用一次的路径平均至多 20/21。允许平手选区和任意行混合，仍排除两种响应区互异的证书。不否定去掉互异条件的纯步数界，不解一般可计算性，不主张首次。
+
+**Reported checks** · Lean 4.36.0 with pinned Mathlib, sh verify.sh, eleven standard-axiom checks. Real row masses, payoff witnesses, shortfall dynamics, gate and budget estimates, value one and exclusion of both endpoint types. Coordinate equivalence, scaling, the implication from distinct labels, strict interiors, limiting profile and perturbation stability are on paper.
+
+[Source · Yuan Deng, Jon Schneider and Balasubramanian Sivan · NeurIPS 32 (2019), 1577–1585 · Conjecture 10, p. 8](https://proceedings.neurips.cc/paper_files/paper/2019/file/8b6dd7db9af49e67306feb59a8bdc52c-Paper.pdf#page=8)
+
+[Source · Author version · Conjecture 11, p. 9](https://arxiv.org/pdf/1909.13861v2#page=9)
+
+[Source · Arunachaleswaran, Collina and Schneider · EC 2024 · full version, Lemmas 5.7–5.9](https://arxiv.org/pdf/2402.09549#page=21)
+
+[Source · Assos, Dagan and Daskalakis · NeurIPS 2024, pp. 8–9](https://proceedings.neurips.cc/paper_files/paper/2024/file/4476dd7320e0eba63961990d73525064-Paper-Conference.pdf#page=8)
+
+[Source · Su and Vlatakis-Gkaragkounis · finite-horizon hardness](https://arxiv.org/abs/2610.36261)
