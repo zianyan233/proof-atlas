@@ -150,7 +150,7 @@ Formalizes forecast transcripts, joint/product outcome laws, completeness, sound
 
 累计报价路径的双边替代偏好表示
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/restud-bilateral-offer-replay) · [Record](../data/records/restud-bilateral-offer-replay.json) · [PDF](https://github.com/zianyan233/restud-bilateral-offer-replay/blob/605c98202fb27bfbc5822969fd8d00515cfcc6ad/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/restud-bilateral-offer-replay/tree/605c98202fb27bfbc5822969fd8d00515cfcc6ad)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/restud-bilateral-offer-replay) · [Record](../data/records/restud-bilateral-offer-replay.json) · [PDF](https://github.com/zianyan233/restud-bilateral-offer-replay/blob/605c98202fb27bfbc5822969fd8d00515cfcc6ad/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/restud-bilateral-offer-replay/tree/605c98202fb27bfbc5822969fd8d00515cfcc6ad) · [10.5281/zenodo.25752879](https://doi.org/10.5281/zenodo.25752879)
 
 Yuanhongde Wang
 

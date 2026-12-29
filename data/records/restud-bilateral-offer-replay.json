@@ -39,7 +39,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/restud-bilateral-offer-replay",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25752879"
+  ],
   "claims": [],
   "revision": "605c98202fb27bfbc5822969fd8d00515cfcc6ad"
 }
