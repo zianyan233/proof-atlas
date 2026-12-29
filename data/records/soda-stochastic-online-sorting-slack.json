@@ -1,0 +1,33 @@
+{
+  "id": "soda-stochastic-online-sorting-slack",
+  "topic": "online",
+  "title": "The price of extra cells in stochastic online sorting",
+  "zh": "随机在线排序中额外格数与最优成本的精确量级",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Hu, SODA 2026, Section 8, second question](https://arxiv.org/pdf/2508.07823#page=25). For n independent uniform items and n+s cells the optimal expected cost is Θ(1+ln(1+n/(s+1))). The randomized lower bound matches Hermansen's deterministic upper bound.",
+  "scope_zh": "[Hu，SODA 2026，§8 第二问](https://arxiv.org/pdf/2508.07823#page=25)。n 个独立均匀输入与 n+s 个格的最优期望成本为 Θ(1+ln(1+n/(s+1)))。随机化下界匹配 Hermansen 的确定性上界。",
+  "verification": "Lean 4.36.0, one file, eight standard-axiom checks. Slack.randomized proves 1+ln((n+s+1)/(s+1)) ≤ 40 E C for n≥2 and s≥0 using continuous uniform decision trees with independent random seeds. The translation by Fubini, ratio comparison, tail inequality and matching upper bound are on paper.",
+  "sources": [
+    {
+      "label": "Yang Hu, SODA 2026, pp. 4969–4995, Nearly Optimal Bounds for Stochastic Online Sorting",
+      "url": "https://doi.org/10.1137/1.9781611978971.180"
+    },
+    {
+      "label": "Hu, author version, Section 8, second unnumbered question, p. 25",
+      "url": "https://arxiv.org/pdf/2508.07823#page=25"
+    },
+    {
+      "label": "Daniel Anker Hermansen, ESA 2026, Theorems 1–2 and Section 7 (matching upper bound and follow-up)",
+      "url": "https://doi.org/10.4230/LIPIcs.ESA.2026.142"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/soda-stochastic-online-sorting-slack",
+  "doi": [],
+  "claims": [],
+  "revision": "732f9ee579309248edf961096fa83b1fb7dafd20"
+}

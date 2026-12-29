@@ -2,7 +2,7 @@
 
 # Online algorithms & optimal stopping · 在线算法与最优停止
 
-21 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+22 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Certified 1.8883 Lower Bound and Small-Machine Trees for Online Parallel Machine Scheduling
 
@@ -203,6 +203,26 @@ Independent preprint with partial Lean checks.
 **Reported checks** · Lean proves a rational prefix crossing implication under sign and tail hypotheses and a rational payoff transfer under stated bounds. Python checks 766 Poisson calibration enclosures, 954 fixed-demand grid comparisons, 306 finite formula identities and a three-item counterexample with exact arithmetic. The probability model, log-concavity argument, sharpness, limits and demand characterization including termination rely on the paper proof. This is not a full Lean formalization.
 
 [Source · Mathieu Molina, Nicolas Gast, Patrick Loiseau and Vianney Perchet, SODA 2025, extended version arXiv 2408.07616v2, Section 6, page 18, unnumbered open question](https://arxiv.org/pdf/2408.07616v2#page=18)
+
+## The price of extra cells in stochastic online sorting
+
+随机在线排序中额外格数与最优成本的精确量级
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-stochastic-online-sorting-slack) · [Record](../data/records/soda-stochastic-online-sorting-slack.json) · [PDF](https://github.com/zianyan233/soda-stochastic-online-sorting-slack/blob/732f9ee579309248edf961096fa83b1fb7dafd20/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-stochastic-online-sorting-slack/tree/732f9ee579309248edf961096fa83b1fb7dafd20)
+
+Yuanhongde Wang
+
+[Hu, SODA 2026, Section 8, second question](https://arxiv.org/pdf/2508.07823#page=25). For n independent uniform items and n+s cells the optimal expected cost is Θ(1+ln(1+n/(s+1))). The randomized lower bound matches Hermansen's deterministic upper bound.
+
+[Hu，SODA 2026，§8 第二问](https://arxiv.org/pdf/2508.07823#page=25)。n 个独立均匀输入与 n+s 个格的最优期望成本为 Θ(1+ln(1+n/(s+1)))。随机化下界匹配 Hermansen 的确定性上界。
+
+**Reported checks** · Lean 4.36.0, one file, eight standard-axiom checks. Slack.randomized proves 1+ln((n+s+1)/(s+1)) ≤ 40 E C for n≥2 and s≥0 using continuous uniform decision trees with independent random seeds. The translation by Fubini, ratio comparison, tail inequality and matching upper bound are on paper.
+
+[Source · Yang Hu, SODA 2026, pp. 4969–4995, Nearly Optimal Bounds for Stochastic Online Sorting](https://doi.org/10.1137/1.9781611978971.180)
+
+[Source · Hu, author version, Section 8, second unnumbered question, p. 25](https://arxiv.org/pdf/2508.07823#page=25)
+
+[Source · Daniel Anker Hermansen, ESA 2026, Theorems 1–2 and Section 7 (matching upper bound and follow-up)](https://doi.org/10.4230/LIPIcs.ESA.2026.142)
 
 ## Three Visits with Distinct Deadlines Are Strongly NP-Complete
 

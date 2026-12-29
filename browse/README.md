@@ -9,7 +9,7 @@ Counts refer to records, not solved problems. One primary topic per record.
 | [Fair division & allocation](division.md) | [公平分配与资源配置](division.md) | 18 |
 | [Social choice & matching](choice.md) | [社会选择与匹配](choice.md) | 16 |
 | [Games, mechanisms & markets](markets.md) | [博弈、机制设计与市场](markets.md) | 17 |
-| [Online algorithms & optimal stopping](online.md) | [在线算法与最优停止](online.md) | 21 |
+| [Online algorithms & optimal stopping](online.md) | [在线算法与最优停止](online.md) | 22 |
 | [Learning theory & statistics](learning.md) | [学习理论与统计](learning.md) | 25 |
 | [Graph theory & networks](graphs.md) | [图论与网络](graphs.md) | 30 |
 | [Logic, languages & computability](logic.md) | [逻辑、形式语言与可计算性](logic.md) | 24 |
