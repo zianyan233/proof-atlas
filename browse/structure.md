@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-33 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+34 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -557,6 +557,28 @@ Yuanhongde Wang
 [Source · Le and Solomon · Truly optimal Euclidean spanners, SIAM J. Comput. 54(4)](https://doi.org/10.1137/20M1317906)
 
 [Source · Fung and Tóth · Bichromatic geometric spanners, §4.1 (different terminal metric)](https://arxiv.org/pdf/2607.10062)
+
+## Sharp lightness between stretch three and five
+
+伸长率从三到五之间的最优轻度
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-sharp-lightness-three-to-five) · [Record](../data/records/soda-sharp-lightness-three-to-five.json) · [PDF](https://github.com/zianyan233/soda-sharp-lightness-three-to-five/blob/868814c5d7ecc95fe8ff4b4bc0e7a106c07d2273/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-sharp-lightness-three-to-five/tree/868814c5d7ecc95fe8ff4b4bc0e7a106c07d2273)
+
+Yuanhongde Wang
+
+[Bodwin–Flics, SODA 2025, p. 4327, abstract](https://doi.org/10.1137/1.9781611978322.146): no single o(1/ε) factor can replace 1/ε in the general O_k(n^(1/k)/ε) guarantee for (2k−1)(1+ε)-spanners. Nonremovability was known. For every n≥2 and 0≤δ<2, worst-case optimal lightness at stretch 3+δ is Θ(min{n^(3/4), √n/δ}), with the first term at zero. The construction uses complementary projections of point-line incidences. The paper also proves an O_k(n^(1/k+1/k²)) bound at stretch 2k−1. Not a sharp characterization for each k≥3, a solution of the exact weighted girth conjecture or a priority claim.
+
+[Bodwin–Flics，SODA 2025，第4327页摘要](https://doi.org/10.1137/1.9781611978322.146)：对伸长率 (2k−1)(1+ε) 的一般 O_k(n^(1/k)/ε) 保证，不能把 1/ε 统一改成 o(1/ε)。完全去掉依赖不可能已知。由点线关联的互补投影，对所有 n≥2、0≤δ<2，伸长率 3+δ 的最坏情形最优轻度为 Θ(min{n^(3/4), √n/δ})，δ=0 取第一项。另证伸长率 2k−1 的 O_k(n^(1/k+1/k²)) 上界。不声称逐一求出 k≥3 的最优界、解决恰为整数的加权围长猜想或享有首创权。
+
+**Reported checks** · Lean 4.36.0; Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. Fourteen standard-axiom reports. The prime family, cheap connector, forced edges, mass lower bound and integer-sequence obstruction are proved in Key.lean. Real-parameter translation, padding, MST and all-pairs interpretation, upper bounds and running times are on paper. Run sh verify.sh with the prebuilt olean paths on LEAN_PATH. PDF built separately using cached Tectonic 0.17.0.
+
+[Source · Bodwin and Flics · SODA 2025, 4327–4337 · unnumbered question in abstract](https://doi.org/10.1137/1.9781611978322.146)
+
+[Source · Author version v3 · Table 1, Theorems 4 and 9 and technical overview](https://arxiv.org/pdf/2406.04459v3#page=3)
+
+[Source · Le and Solomon · STOC 2023, 295–308 · general upper bound](https://doi.org/10.1145/3564246.3585185)
+
+[Source · Bodwin · TheoretiCS 2025 · Table 1 and §1.1](https://doi.org/10.46298/theoretics.25.2)
 
 ## Single-Exponential Algorithms for Ulam k-Median
 
