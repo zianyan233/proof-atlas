@@ -43,7 +43,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/dagstuhl-11111-spherical-squared-cuts",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25750667"
+  ],
   "claims": [],
   "revision": "240f5611de225b7b20eb558fb14f9b845879558d"
 }

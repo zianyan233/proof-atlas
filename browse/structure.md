@@ -434,7 +434,7 @@ Another proof of the known [Chu–Miller–Sheehy theorem](https://donsheehy.net
 
 平面平方距离割：另一个反例与球面方法给出的界
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-11111-spherical-squared-cuts) · [Record](../data/records/dagstuhl-11111-spherical-squared-cuts.json) · [PDF](https://github.com/zianyan233/dagstuhl-11111-spherical-squared-cuts/blob/240f5611de225b7b20eb558fb14f9b845879558d/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-11111-spherical-squared-cuts/tree/240f5611de225b7b20eb558fb14f9b845879558d)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-11111-spherical-squared-cuts) · [Record](../data/records/dagstuhl-11111-spherical-squared-cuts.json) · [PDF](https://github.com/zianyan233/dagstuhl-11111-spherical-squared-cuts/blob/240f5611de225b7b20eb558fb14f9b845879558d/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-11111-spherical-squared-cuts/tree/240f5611de225b7b20eb558fb14f9b845879558d) · [10.5281/zenodo.25750667](https://doi.org/10.5281/zenodo.25750667)
 
 Yuanhongde Wang
 
