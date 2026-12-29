@@ -1,0 +1,45 @@
+{
+  "id": "stoc-kvv-disjoint-descents",
+  "topic": "structure",
+  "title": "Disjoint descents and the online matching upper bound",
+  "zh": "不交下降对与在线匹配上界",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Another proof of the known [KVV upper bound, §3, Theorem 2 and Lemmas 13, 14, 16](https://ics.uci.edu/~vazirani/KVV.pdf#page=6). For each n and every randomized one-sided irrevocable integral matcher on n+n vertices promised a perfect matching, some fixed input bounds its expected size by RANDOM's on the complete triangle. Post-decision ranks and reversible deletion identify the greedy deficit under uniform row relabeling with the maximum number of disjoint adjacent descents. The paper recovers Feige's mean and derives a renewal law and a threshold limit. Not a solution to §4 Question 1.",
+  "scope_zh": "已知定理的另一证明：[KVV 第 3 节定理 2 和引理 13、14、16](https://ics.uci.edu/~vazirani/KVV.pdf#page=6)。每个 n 下，对任一使用独立私有随机性的单侧在线不可撤回整数匹配算法，在两侧各 n 点且有完美匹配的输入中，存在固定图和顺序，使期望匹配数不超过 RANDOM 在完整三角图上的期望。用决策后秩与可逆删字，把均匀重排行的三角图上贪心缺额的分布等同于最大不交相邻下降数的分布，恢复 Feige 精确均值，给出更新过程表示及阈值极限。不解答第 4 节问题 1。",
+  "verification": "Lean 4.37.0, Std, eleven axiom reports using only propext, Classical.choice and Quot.sound. All-score bijection, residual identity, packing optimum, common-digit domination, fixed-priority realization and inverse rank codes for prefix-dependent listings. Policy interpretation and its link to the priority rank formula, probability, averaging, minimax, series, limits and cost bounds are on paper. Independent exact checks through n=8 and residual sizes through 7.",
+  "sources": [
+    {
+      "label": "Karp–Vazirani–Vazirani, STOC 1990, 352–358",
+      "url": "https://doi.org/10.1145/100216.100262"
+    },
+    {
+      "label": "KVV §3, p. 357, Theorem 2 and Lemmas 13, 14, 16",
+      "url": "https://ics.uci.edu/~vazirani/KVV.pdf#page=6"
+    },
+    {
+      "label": "Feige, Building Bridges II, 235–255",
+      "url": "https://doi.org/10.1007/978-3-662-59204-5_7"
+    },
+    {
+      "label": "Feige, preprint Theorem 6; also §3 and Appendix B",
+      "url": "https://arxiv.org/pdf/1812.11774#page=5"
+    },
+    {
+      "label": "Kitaev, FPSAC 2002 version, Theorem 32 and Example 33",
+      "url": "https://igm.univ-mlv.fr/~fpsac/FPSAC02/ARTICLES/Kitaev.pdf#page=14"
+    },
+    {
+      "label": "Mohammad Abdulaziz and Christoph Madlener, A Formal Analysis of RANKING, ITP 2023, LIPIcs 268, 3:1–3:18",
+      "url": "https://doi.org/10.4230/LIPIcs.ITP.2023.3"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/stoc-kvv-disjoint-descents",
+  "doi": [],
+  "claims": [],
+  "revision": "decdf26cbc54dbe7b62522b13c2b0f78acb481b7"
+}

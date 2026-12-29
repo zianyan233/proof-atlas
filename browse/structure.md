@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-36 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+37 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -341,6 +341,32 @@ Yuanhongde Wang
 [Source · Correction: scope of Theorems 2.7–2.11 and 2.15](https://doi.org/10.1007/s00222-025-01395-0)
 
 [Source · Barral and Brunet, related inhomogeneous measures in fractal percolation](https://arxiv.org/abs/2505.11721v3)
+
+## Disjoint descents and the online matching upper bound
+
+不交下降对与在线匹配上界
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stoc-kvv-disjoint-descents) · [Record](../data/records/stoc-kvv-disjoint-descents.json) · [PDF](https://github.com/zianyan233/stoc-kvv-disjoint-descents/blob/decdf26cbc54dbe7b62522b13c2b0f78acb481b7/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/stoc-kvv-disjoint-descents/tree/decdf26cbc54dbe7b62522b13c2b0f78acb481b7)
+
+Yuanhongde Wang
+
+Another proof of the known [KVV upper bound, §3, Theorem 2 and Lemmas 13, 14, 16](https://ics.uci.edu/~vazirani/KVV.pdf#page=6). For each n and every randomized one-sided irrevocable integral matcher on n+n vertices promised a perfect matching, some fixed input bounds its expected size by RANDOM's on the complete triangle. Post-decision ranks and reversible deletion identify the greedy deficit under uniform row relabeling with the maximum number of disjoint adjacent descents. The paper recovers Feige's mean and derives a renewal law and a threshold limit. Not a solution to §4 Question 1.
+
+已知定理的另一证明：[KVV 第 3 节定理 2 和引理 13、14、16](https://ics.uci.edu/~vazirani/KVV.pdf#page=6)。每个 n 下，对任一使用独立私有随机性的单侧在线不可撤回整数匹配算法，在两侧各 n 点且有完美匹配的输入中，存在固定图和顺序，使期望匹配数不超过 RANDOM 在完整三角图上的期望。用决策后秩与可逆删字，把均匀重排行的三角图上贪心缺额的分布等同于最大不交相邻下降数的分布，恢复 Feige 精确均值，给出更新过程表示及阈值极限。不解答第 4 节问题 1。
+
+**Reported checks** · Lean 4.37.0, Std, eleven axiom reports using only propext, Classical.choice and Quot.sound. All-score bijection, residual identity, packing optimum, common-digit domination, fixed-priority realization and inverse rank codes for prefix-dependent listings. Policy interpretation and its link to the priority rank formula, probability, averaging, minimax, series, limits and cost bounds are on paper. Independent exact checks through n=8 and residual sizes through 7.
+
+[Source · Karp–Vazirani–Vazirani, STOC 1990, 352–358](https://doi.org/10.1145/100216.100262)
+
+[Source · KVV §3, p. 357, Theorem 2 and Lemmas 13, 14, 16](https://ics.uci.edu/~vazirani/KVV.pdf#page=6)
+
+[Source · Feige, Building Bridges II, 235–255](https://doi.org/10.1007/978-3-662-59204-5_7)
+
+[Source · Feige, preprint Theorem 6; also §3 and Appendix B](https://arxiv.org/pdf/1812.11774#page=5)
+
+[Source · Kitaev, FPSAC 2002 version, Theorem 32 and Example 33](https://igm.univ-mlv.fr/~fpsac/FPSAC02/ARTICLES/Kitaev.pdf#page=14)
+
+[Source · Mohammad Abdulaziz and Christoph Madlener, A Formal Analysis of RANKING, ITP 2023, LIPIcs 268, 3:1–3:18](https://doi.org/10.4230/LIPIcs.ITP.2023.3)
 
 ## Distortion of Heisenberg word balls
 
