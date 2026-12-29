@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/jet-private-bundles-crown-width",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25742192"
+  ],
   "claims": [],
   "revision": "0d65a6e8c9d45296789fd21665551e29e5be3e3e"
 }

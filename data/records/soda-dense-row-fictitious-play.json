@@ -39,7 +39,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/soda-dense-row-fictitious-play",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25742210"
+  ],
   "claims": [],
   "revision": "6986ef311bee7ddca87f75d95a8091d2968c0f73"
 }
