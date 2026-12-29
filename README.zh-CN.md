@@ -36,7 +36,7 @@ python3 atlas.py check --views
 
 ## 最新预印本
 
-[Robbins 最小排名](https://github.com/zianyan233/robbins-rank-dyadic-decision-series/releases/tag/v1.0.0) · [Condorcet 投票](https://github.com/zianyan233/exact-rat-degrees-condorcet-voting/releases/tag/v1.0.0) · [在线匹配](https://github.com/zianyan233/greedy-online-matching-with-sublinear-excess/releases/tag/v1.0.0) · [历史条目](ARCHIVE.zh-CN.md#最新预印本)
+[欧氏树覆盖](https://github.com/zianyan233/soda-euclidean-tree-cover-d/releases/tag/v1.0.0) · [无限初段和集](https://github.com/zianyan233/jams-infinite-initial-sumsets/releases/tag/v1.0.0) · [前缀平均值](https://github.com/zianyan233/tocl-one-variable-prefix-averages/releases/tag/v1.0.0) · [历史条目](ARCHIVE.zh-CN.md#最新预印本)
 
 ## 许可
 

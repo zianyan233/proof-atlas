@@ -4,7 +4,9 @@
   "title": "One variable, two thresholds: model checking prefix averages",
   "zh": "一个变量、两个阈值：前缀平均值的模型检测",
   "evidence": "scoped",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25736630"
+  ],
   "repository": "https://github.com/zianyan233/tocl-one-variable-prefix-averages",
   "pdf": "paper/main.pdf",
   "lean_files": 1,

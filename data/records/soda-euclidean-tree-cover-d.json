@@ -4,7 +4,9 @@
   "title": "Exactly d trees for constant stretch in Euclidean d-space",
   "zh": "欧氏 d 维空间常数伸长树覆盖的精确树数为 d",
   "evidence": "scoped",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25736617"
+  ],
   "repository": "https://github.com/zianyan233/soda-euclidean-tree-cover-d",
   "pdf": "paper/main.pdf",
   "lean_files": 1,

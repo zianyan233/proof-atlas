@@ -158,7 +158,7 @@ Yuanhongde Wang
 
 欧氏 d 维空间常数伸长树覆盖的精确树数为 d
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-euclidean-tree-cover-d) · [Record](../data/records/soda-euclidean-tree-cover-d.json) · [PDF](https://github.com/zianyan233/soda-euclidean-tree-cover-d/blob/d8351fe846d01e1d33415df9769d4633a9b963c9/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-euclidean-tree-cover-d/tree/d8351fe846d01e1d33415df9769d4633a9b963c9)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-euclidean-tree-cover-d) · [Record](../data/records/soda-euclidean-tree-cover-d.json) · [PDF](https://github.com/zianyan233/soda-euclidean-tree-cover-d/blob/d8351fe846d01e1d33415df9769d4633a9b963c9/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-euclidean-tree-cover-d/tree/d8351fe846d01e1d33415df9769d4633a9b963c9) · [10.5281/zenodo.25736617](https://doi.org/10.5281/zenodo.25736617)
 
 Yuanhongde Wang
 
@@ -194,7 +194,7 @@ Answers Chen’s Annals 2024 all-components question (§5.6, p. 422) for q≥4, 
 
 一列无限集同时实现所有初段和集
 
-**Conditional Lean · 有前提** · [Repository](https://github.com/zianyan233/jams-infinite-initial-sumsets) · [Record](../data/records/jams-infinite-initial-sumsets.json) · [PDF](https://github.com/zianyan233/jams-infinite-initial-sumsets/blob/9d50a77e34ab61b20de62158ff3fa6689e78300f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jams-infinite-initial-sumsets/tree/9d50a77e34ab61b20de62158ff3fa6689e78300f)
+**Conditional Lean · 有前提** · [Repository](https://github.com/zianyan233/jams-infinite-initial-sumsets) · [Record](../data/records/jams-infinite-initial-sumsets.json) · [PDF](https://github.com/zianyan233/jams-infinite-initial-sumsets/blob/9d50a77e34ab61b20de62158ff3fa6689e78300f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jams-infinite-initial-sumsets/tree/9d50a77e34ab61b20de62158ff3fa6689e78300f) · [10.5281/zenodo.25736614](https://doi.org/10.5281/zenodo.25736614)
 
 Yuanhongde Wang
 

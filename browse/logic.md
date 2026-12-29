@@ -174,7 +174,7 @@ Resolves both questions of Dagstuhl 25131 §4.5, using computable characteristic
 
 一个变量、两个阈值：前缀平均值的模型检测
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-one-variable-prefix-averages) · [Record](../data/records/tocl-one-variable-prefix-averages.json) · [PDF](https://github.com/zianyan233/tocl-one-variable-prefix-averages/blob/fd13004d2ffe8a141fff5401b0920be379c586d4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-one-variable-prefix-averages/tree/fd13004d2ffe8a141fff5401b0920be379c586d4)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-one-variable-prefix-averages) · [Record](../data/records/tocl-one-variable-prefix-averages.json) · [PDF](https://github.com/zianyan233/tocl-one-variable-prefix-averages/blob/fd13004d2ffe8a141fff5401b0920be379c586d4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-one-variable-prefix-averages/tree/fd13004d2ffe8a141fff5401b0920be379c586d4) · [10.5281/zenodo.25736630](https://doi.org/10.5281/zenodo.25736630)
 
 Yuanhongde Wang
 
