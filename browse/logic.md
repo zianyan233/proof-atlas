@@ -350,13 +350,13 @@ Yuanhongde Wang
 
 二进制有理阈值下近远模态的双层模型与判定
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-near-far-binary-thresholds) · [Record](../data/records/tocl-near-far-binary-thresholds.json) · [PDF](https://github.com/zianyan233/tocl-near-far-binary-thresholds/blob/898016f80d7363108aee67e68b93f3d34264ee9b/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-near-far-binary-thresholds/tree/898016f80d7363108aee67e68b93f3d34264ee9b)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-near-far-binary-thresholds) · [Record](../data/records/tocl-near-far-binary-thresholds.json) · [PDF](https://github.com/zianyan233/tocl-near-far-binary-thresholds/blob/0347a73756bb5560ee3e7173efd60a86bd3869df/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-near-far-binary-thresholds/tree/0347a73756bb5560ee3e7173efd60a86bd3869df)
 
 Yuanhongde Wang
 
-[Kutz et al., Section 6, Question (3)](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32). Satisfiability for MS# with binary nonnegative rational thresholds is ExpTime-complete over metric and directed triangular spaces. This includes nominals and strict and exact named comparisons. The NExpTime upper bounds without triangles already follow from their Theorem 5.1.
+[Kutz et al., Section 6, Question (3)](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32). Satisfiability for MS# with binary nonnegative rational thresholds is ExpTime-complete over metric and directed triangular spaces. This includes nominals and strict and exact named comparisons. The NExpTime upper bounds without triangles already follow from their Theorem 5.1. Refines the earlier copying construction (Kutz et al., §4.2 and §5, Step 4; two copies for metrics, three for directed distances) using polynomial-width binary distance-to-set records and scalar-separator elimination. No novelty claim for the metric two-layer idea itself.
 
-[Kutz 等，§6 第 (3) 问](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32)。二进制非负有理阈值 MS# 在度量及有向三角距离空间上的可满足性为 ExpTime 完全，包含单点、具名严格比较及等式。无三角约束的两类已有原文定理 5.1 的 NExpTime 上界。
+[Kutz 等，§6 第 (3) 问](https://www.inf.unibz.it/~okutz/resources/metric_tocl.pdf#page=32)。二进制非负有理阈值 MS# 在度量及有向三角距离空间上的可满足性为 ExpTime 完全，包含单点、具名严格比较及等式。无三角约束的两类已有原文定理 5.1 的 NExpTime 上界。本工作改进原文已有的复制技术（§4.2 与 §5 的 Step 4，原度量构造使用双副本，有向构造使用三副本），采用多项式位宽的二进制集距离记录与标量分隔消除法；不将度量情形的双层构造本身主张为新成果。
 
 **Reported checks** · Lean 4.37.0, Std only, sh verify.sh. 29 axiom reports. Layers.Grid.compression constructs a truth-preserving bounded integer model, retaining symmetry when present. Width and injectivity certify the record encoding. The full grid reduction, algorithm, time and size estimates, and hardness proof are on paper.
 
