@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-50 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+51 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -413,6 +413,32 @@ An alternative proof of the known [Gelade–Neven Theorem 12(2)](https://www.cs.
 [Source · Gruber and Holzer · IFIG Report 0901, Theorem 8](https://www.informatik.uni-giessen.de/reports/Report0901.pdf#page=8)
 
 [Source · Gruber and Holzer · DLT 2009, 276–287](https://doi.org/10.1007/978-3-642-02737-6_22)
+
+## Computing the minimax load of online fractional edge coloring
+
+在线分数边着色最优负载的可计算刻画
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/focs-edge-coloring-cohort-lp) · [Record](../data/records/focs-edge-coloring-cohort-lp.json) · [PDF](https://github.com/zianyan233/focs-edge-coloring-cohort-lp/blob/ad441dd72f6dc02274cfed2dfcd975bed679c69e/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/focs-edge-coloring-cohort-lp/tree/ad441dd72f6dc02274cfed2dfcd975bed679c69e)
+
+Yuanhongde Wang
+
+[Cohen–Peng–Wajc, FOCS 2019, §2.1](https://arxiv.org/pdf/1904.09222#page=6), general-graph objective bounded in Theorem 1.5, not a separately numbered conjecture. Under arbitrary vertex arrivals with final maximum degree unknown, irrevocably split each edge over the current maximum degree many colors, minimizing worst vertex/color load. For every integer m≥2 a finite rational LP gives a_m ≤ α_forest ≤ α_all ≤ (1+1/m)(1+2/m)²a_m ≤ a_m+20/m. Thus forests suffice and the optimum is computable to arbitrary precision. The upper policy is deterministic. Separately, the same infimum holds for high-probability integral coloring of simple graphs with Δ/ log n → ∞ against oblivious vertex orders, with n known, using [Blikstad et al., Theorem B.1](https://arxiv.org/pdf/2402.18339#page=32). Fixed-precision policies, not a closed form, numerical improvement, or priority claim.
+
+[Cohen–Peng–Wajc，FOCS 2019，§2.1](https://arxiv.org/pdf/1904.09222#page=6) 明列的优化目标，定理 1.5 给出一般图上下界，并非单独编号猜想。任意顶点到达、最终最大度未知，每条边须即时不可撤销地在当前最大度个颜色间分配单位质量，最小化最坏顶点单色负载。每个整数 m≥2 对应有限有理 LP，a_m ≤ α_森林 ≤ α_一般图 ≤ (1+1/m)(1+2/m)²a_m ≤ a_m+20/m。因此森林与一般图的值相同，最优值可按任意精度计算，分数上界为确定性策略。另借 [Blikstad 等，定理 B.1](https://arxiv.org/pdf/2402.18339#page=32) 证明已知 n、Δ/log n→∞、输入预先固定的一般简单图随机整数着色高概率系数下确界也相同。按固定精度给算法，非闭式或新数值界，不主张首创。
+
+**Reported checks** · Lean 4.36.0, precompiled Mathlib; sh verify.sh with LEAN_PATH set, 17 standard-axiom reports. Relay.cohortFeasible assumes an abstract cohort experiment. Relay.star checks one heterogeneous update; epoch and pack check load and transport arithmetic. Relay.squeeze takes the LP bounds as hypotheses. Forest construction, full policy induction, interval layout, LP complexity, compactness and large-degree results are on paper. Build the PDF separately with Tectonic.
+
+[Source · Cohen, Peng and Wajc · FOCS 2019, 1–25](https://doi.org/10.1109/FOCS.2019.00010)
+
+[Source · Author version · §2.1, p. 5, An LP Formulation](https://www.cs.cmu.edu/~dwajc/pdfs/cohen19.pdf#page=6)
+
+[Source · Theorem 1.5, general graphs and unknown maximum degree](https://arxiv.org/pdf/1904.09222#page=3)
+
+[Source · Appendix E, one-switch lower bound](https://arxiv.org/pdf/1904.09222#page=31)
+
+[Source · Blikstad, Svensson, Vintan and Wajc · Theorems B.1 and B.11](https://arxiv.org/pdf/2402.18339#page=32)
+
+[Source · Günther, Maurer, Megow and Wiese · Definition 1.1, competitive-ratio approximation scheme](https://arxiv.org/pdf/1204.0897#page=2)
 
 ## Counting complete mappings between perturbed random subsets of a group
 

@@ -1,0 +1,45 @@
+{
+  "id": "focs-edge-coloring-cohort-lp",
+  "topic": "structure",
+  "title": "Computing the minimax load of online fractional edge coloring",
+  "zh": "在线分数边着色最优负载的可计算刻画",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Cohen–Peng–Wajc, FOCS 2019, §2.1](https://arxiv.org/pdf/1904.09222#page=6), general-graph objective bounded in Theorem 1.5, not a separately numbered conjecture. Under arbitrary vertex arrivals with final maximum degree unknown, irrevocably split each edge over the current maximum degree many colors, minimizing worst vertex/color load. For every integer m≥2 a finite rational LP gives a_m ≤ α_forest ≤ α_all ≤ (1+1/m)(1+2/m)²a_m ≤ a_m+20/m. Thus forests suffice and the optimum is computable to arbitrary precision. The upper policy is deterministic. Separately, the same infimum holds for high-probability integral coloring of simple graphs with Δ/ log n → ∞ against oblivious vertex orders, with n known, using [Blikstad et al., Theorem B.1](https://arxiv.org/pdf/2402.18339#page=32). Fixed-precision policies, not a closed form, numerical improvement, or priority claim.",
+  "scope_zh": "[Cohen–Peng–Wajc，FOCS 2019，§2.1](https://arxiv.org/pdf/1904.09222#page=6) 明列的优化目标，定理 1.5 给出一般图上下界，并非单独编号猜想。任意顶点到达、最终最大度未知，每条边须即时不可撤销地在当前最大度个颜色间分配单位质量，最小化最坏顶点单色负载。每个整数 m≥2 对应有限有理 LP，a_m ≤ α_森林 ≤ α_一般图 ≤ (1+1/m)(1+2/m)²a_m ≤ a_m+20/m。因此森林与一般图的值相同，最优值可按任意精度计算，分数上界为确定性策略。另借 [Blikstad 等，定理 B.1](https://arxiv.org/pdf/2402.18339#page=32) 证明已知 n、Δ/log n→∞、输入预先固定的一般简单图随机整数着色高概率系数下确界也相同。按固定精度给算法，非闭式或新数值界，不主张首创。",
+  "verification": "Lean 4.36.0, precompiled Mathlib; sh verify.sh with LEAN_PATH set, 17 standard-axiom reports. Relay.cohortFeasible assumes an abstract cohort experiment. Relay.star checks one heterogeneous update; epoch and pack check load and transport arithmetic. Relay.squeeze takes the LP bounds as hypotheses. Forest construction, full policy induction, interval layout, LP complexity, compactness and large-degree results are on paper. Build the PDF separately with Tectonic.",
+  "sources": [
+    {
+      "label": "Cohen, Peng and Wajc · FOCS 2019, 1–25",
+      "url": "https://doi.org/10.1109/FOCS.2019.00010"
+    },
+    {
+      "label": "Author version · §2.1, p. 5, An LP Formulation",
+      "url": "https://www.cs.cmu.edu/~dwajc/pdfs/cohen19.pdf#page=6"
+    },
+    {
+      "label": "Theorem 1.5, general graphs and unknown maximum degree",
+      "url": "https://arxiv.org/pdf/1904.09222#page=3"
+    },
+    {
+      "label": "Appendix E, one-switch lower bound",
+      "url": "https://arxiv.org/pdf/1904.09222#page=31"
+    },
+    {
+      "label": "Blikstad, Svensson, Vintan and Wajc · Theorems B.1 and B.11",
+      "url": "https://arxiv.org/pdf/2402.18339#page=32"
+    },
+    {
+      "label": "Günther, Maurer, Megow and Wiese · Definition 1.1, competitive-ratio approximation scheme",
+      "url": "https://arxiv.org/pdf/1204.0897#page=2"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/focs-edge-coloring-cohort-lp",
+  "doi": [],
+  "claims": [],
+  "revision": "ad441dd72f6dc02274cfed2dfcd975bed679c69e"
+}
