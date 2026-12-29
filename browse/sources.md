@@ -62,6 +62,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [stable-matching-cycle-rat-bounds](../data/records/stable-matching-cycle-rat-bounds.json)
 - [volatile-priority-round-robin-rat-degree](../data/records/volatile-priority-round-robin-rat-degree.json)
 
+[Source](https://arxiv.org/pdf/2502.20229)
+
+- [ec-profile-correlation-circuits](../data/records/ec-profile-correlation-circuits.json)
+- [ec-swap-regret-explicit-tables](../data/records/ec-swap-regret-explicit-tables.json)
+
 [Source](https://d-nb.info/1132306523/34)
 
 - [baranski-relative-dimension-gap](../data/records/baranski-relative-dimension-gap.json)
@@ -97,6 +102,7 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 
 - [ec-ftrl-signal-filter](../data/records/ec-ftrl-signal-filter.json)
 - [ec-profile-correlation-circuits](../data/records/ec-profile-correlation-circuits.json)
+- [ec-swap-regret-explicit-tables](../data/records/ec-swap-regret-explicit-tables.json)
 
 [Source](https://doi.org/10.1145/635499.635504)
 
