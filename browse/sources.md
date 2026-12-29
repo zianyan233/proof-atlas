@@ -13,6 +13,7 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 [Source](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf)
 
 - [acta-complete-monotonicity-double-zero](../data/records/acta-complete-monotonicity-double-zero.json)
+- [acta-quaternionic-uniform-matroids](../data/records/acta-quaternionic-uniform-matroids.json)
 - [scott-sokal-clique-duality](../data/records/scott-sokal-clique-duality.json)
 
 [Source](https://arxiv.org/abs/2505.11721v3)

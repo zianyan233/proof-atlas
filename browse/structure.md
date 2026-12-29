@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-52 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+53 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -935,6 +935,38 @@ Yuanhongde Wang
 **Reported checks** · Lean 4.33.1 checks the nonzero scalar two-point criterion, its weighted coordinate pullback, and the conditional refined bound and converse. The proof of complex splitting is included. The Specht-module construction of the splitting data, the positive-semidefinite and Toeplitz criteria, and sharpness remain paper proofs. Five axiom reports use only standard axioms; exact checks include 4,007 rational planes.
 
 [Source · JAMS Early View · Karp–Purbhoo, §5.6, Problem 5.28 (authors’ v2, p. 69)](https://arxiv.org/pdf/2309.04645v2#page=69)
+
+## Quaternionic volumes of uniform matroids
+
+均匀拟阵的四元数体积
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/acta-quaternionic-uniform-matroids) · [Record](../data/records/acta-quaternionic-uniform-matroids.json) · [PDF](https://github.com/zianyan233/acta-quaternionic-uniform-matroids/blob/065267240757ce46a11d90d8835b2d048511511c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/acta-quaternionic-uniform-matroids/tree/065267240757ce46a11d90d8835b2d048511511c)
+
+Yuanhongde Wang
+
+[Scott–Sokal, Acta Math. 213 (2014), §1.2, remark after Corollary 1.8, p. 332](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf#page=10). For every 0 ≤ r ≤ n, the uniform matroid U(r,n) has a quaternionic representation with all basis volumes one exactly when r ≤ 1, n−r ≤ 1 or n ≤ 6. Two simultaneous pivot equations give the rank-three obstruction. We identify the coefficient and QU chain definitions and give an alternative proof of known duality and minor closure by complementary volumes. The rank-two simplex is known. Additionally, U(3,6) has six classes with labels fixed, modulo invertible left row operations and nonzero right column scalings. Lean proves the all-square pivot criterion for normalized arrays, including a pointwise equivalence in zero dimensions and a size bound independent of the construction parameter. Determinants, normalization, matroid arguments and orbit counting are on paper. No general excluded-minor classification or claim of priority.
+
+[Scott–Sokal，Acta Math. 213 (2014)，§1.2，推论 1.8 后无编号问题，p.332](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf#page=10)。对所有 0 ≤ r ≤ n，均匀拟阵 U(r,n) 有全体基体积为一的四元数表示，当且仅当 r ≤ 1、n−r ≤ 1 或 n ≤ 6。两条消元等式给出秩三障碍。证明系数定义与 QU 链群定义等价，以补基体积另证已知的对偶和子式封闭性。秩二单纯形构造已知。另证 U(3,6) 有六个带标号的射影等价类（可逆左行变换及独立非零右列伸缩，不模置换）。Lean 证明规范化数组的全方块主元判据，包括零维的逐数组等价以及不依赖构造参数的大小界。行列式、规范化、拟阵论证、轨道计数在纸面。不声称解决一般排除子式分类或首次解题。
+
+**Reported checks** · Use a clean, reviewed source tree with PATH selecting preinstalled native Lean 4.36.0 (bundled Std) and Python 3.10+ (tested: 3.15.2). From the root: export LEAN_PATH="$(lean --print-prefix)/lib/lean"; then run lean -j1 Key.lean &amp;&amp; python3 -B check.py. The shell shortcut /bin/sh verify.sh is for the same nonempty LEAN_PATH only; it can prepend the working directory. Do not use a packaging wrapper with empty or unset LEAN_PATH: a lake env fallback can resolve dependencies. No Lake or Mathlib needed for the direct commands. The guard is in Key.lean. Not an isolation guarantee. 28 axiom reports: propext, Classical.choice, Quot.sound. BasisVolume.normalizedCriterion covers all r ≤ n for the normalized unit-pivot problem over a characteristic-zero field given t²=t+1. The Moore determinant bridge, reduction to charts, chain equivalence, closure and orbit count are paper proofs. Exact complex block regression: 15 rank-two and 120 rank-three basis checks, two single-test counterexamples and four overlap determinants. Separate PDF build: tectonic --only-cached --untrusted paper/main.tex.
+
+[Source · A. D. Scott and A. D. Sokal · Acta Mathematica 213 (2014), 323–392](https://doi.org/10.1007/s11511-014-0121-6)
+
+[Source · Journal text · §1.2, p.332, unnumbered questions](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf#page=10)
+
+[Source · Scott–Sokal · expanded version, p. 11, questions](https://people.maths.ox.ac.uk/scott/Papers/compmono.pdf#page=11)
+
+[Source · Scott–Sokal · expanded version, Proposition A.3](https://people.maths.ox.ac.uk/scott/Papers/compmono.pdf#page=65)
+
+[Source · Pendavingh–van Zwam · Adv. Appl. Math. 50 (2013), 201–227, §§3, 5–6](https://doi.org/10.1016/j.aam.2011.08.003)
+
+[Source · Pendavingh–van Zwam · author manuscript, Theorems 3.12 and 3.17, §5 and Question 6.6](https://www.matroidunion.org/stefan/pdf/skewpfV5.pdf)
+
+[Source · Pendavingh · rank-two observation (2017)](https://mathoverflow.net/questions/254316/matroids-representable-over-root-of-unity-partial-fields-that-are-not-the-6th-ro)
+
+[Source · Kummer–Sawall · Algebraic Combinatorics 8 (2025), 1–15, §5](https://doi.org/10.5802/alco.399)
+
+[Source · Kummer–Sawall · Definitions 5.1 and 5.3, Lemma 5.7 and Theorem 5.8](https://alco.centre-mersenne.org/item/10.5802/alco.399.pdf#page=13)
 
 ## Sharing edges across reflected blocks: sparse emulators for two sides of a square
 
