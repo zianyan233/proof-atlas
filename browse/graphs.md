@@ -190,7 +190,7 @@ Yuanhongde Wang
 
 预着色扩张的每一道重数门槛：以互不相交的邻域截断核心中的所有环
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-19271-precoloring-multiplicity) · [Record](../data/records/dagstuhl-19271-precoloring-multiplicity.json) · [PDF](https://github.com/zianyan233/dagstuhl-19271-precoloring-multiplicity/blob/fa212b59832794a8406331c83c16d56005c965e6/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-19271-precoloring-multiplicity/tree/fa212b59832794a8406331c83c16d56005c965e6)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-19271-precoloring-multiplicity) · [Record](../data/records/dagstuhl-19271-precoloring-multiplicity.json) · [PDF](https://github.com/zianyan233/dagstuhl-19271-precoloring-multiplicity/blob/fa212b59832794a8406331c83c16d56005c965e6/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-19271-precoloring-multiplicity/tree/fa212b59832794a8406331c83c16d56005c965e6) · [10.5281/zenodo.25754363](https://doi.org/10.5281/zenodo.25754363)
 
 Yuanhongde Wang
 
