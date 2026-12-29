@@ -132,7 +132,7 @@ Yuanhongde Wang
 
 含环消息路由下分段 FIFO 极限语言的有效构造
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit) · [Record](../data/records/tocl-piecewise-fifo-cyclic-limit.json) · [PDF](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit/blob/67934dbff1d9743754f5ad95bc10e648a631252d/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit/tree/67934dbff1d9743754f5ad95bc10e648a631252d)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit) · [Record](../data/records/tocl-piecewise-fifo-cyclic-limit.json) · [PDF](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit/blob/5c03fb8f5e23958b31e3773262b1743ffcf54bef/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-piecewise-fifo-cyclic-limit/tree/5c03fb8f5e23958b31e3773262b1743ffcf54bef)
 
 Yuanhongde Wang
 
