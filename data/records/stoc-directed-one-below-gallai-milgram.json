@@ -1,0 +1,29 @@
+{
+  "id": "stoc-directed-one-below-gallai-milgram",
+  "topic": "structure",
+  "title": "One below Gallai–Milgram in subcubic acyclic digraphs",
+  "zh": "最大总度三的有向无环图中低于 Gallai–Milgram 界一条路径的判定",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Fomin et al., final question of §5, p. 32](https://arxiv.org/pdf/2403.05943v4#page=32). Deciding whether a digraph alone has an exact (α−1)-path partition is NP-complete even for weakly connected subcubic DAGs of height three. This does not address the alternative-output task of Theorem 1.",
+  "scope_zh": "[Fomin 等，§5 第 32 页最后一问](https://arxiv.org/pdf/2403.05943v4#page=32)。仅输入有向图，判定能否用恰好 α−1 条点不交路径覆盖全部顶点为 NP 完全，即使限于高度三、最大总度三的弱连通 DAG。不同于定理 1 的二选一输出任务。",
+  "verification": "Lean 4.36.0, one module, 14 standard-axiom checks. The exact cover decision, both optimum values and increasing levels are verified for the occurrence-cycle reduction. Complexity, encoding, degree, connectivity, shortcut and boundary results are proved on paper. Independent exact regression: 2147 instances.",
+  "sources": [
+    {
+      "label": "STOC 2026 · Fomin, Golovach, Jedličková, Kratochvíl, Sagunov and Simonov, pp. 276–285",
+      "url": "https://doi.org/10.1145/3798129.3800747"
+    },
+    {
+      "label": "STOC full version v4 · §5, p. 32, last unnumbered decision question",
+      "url": "https://arxiv.org/pdf/2403.05943v4#page=32"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/stoc-directed-one-below-gallai-milgram",
+  "doi": [],
+  "claims": [],
+  "revision": "6f5a7e17c14a2d10f99b823158b2875aa77c6289"
+}

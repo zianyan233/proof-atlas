@@ -2,7 +2,7 @@
 
 # Algebra, geometry & combinatorics · 代数、几何与组合数学
 
-20 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+21 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A bijective proof for marked permutation factorizations
 
@@ -231,6 +231,24 @@ Answers Chen’s Annals 2024 all-components question (§5.6, p. 422) for q≥4, 
 **Reported checks** · 12 Lean 4.33.1 modules and 19 standard-only probes; independent exact finite-field and projective group checks. The geometric interpretation is cited, not re-formalized.
 
 [Source · Annals of Mathematics 199 (2024) · Chen, §5.6, p. 422](https://static1.squarespace.com/static/60d92f4398f4bb6a7b5a99c6/t/65dcfcb3b69a510efa7037dd/1708981427968/Chen%2B-%2BNonabelian%2Blevel%2Bstructures%2C%2BNielsen%2Bequivalence%2C%2Band%2BMarkoff%2Btriples.pdf#page=122)
+
+## One below Gallai–Milgram in subcubic acyclic digraphs
+
+最大总度三的有向无环图中低于 Gallai–Milgram 界一条路径的判定
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stoc-directed-one-below-gallai-milgram) · [Record](../data/records/stoc-directed-one-below-gallai-milgram.json) · [PDF](https://github.com/zianyan233/stoc-directed-one-below-gallai-milgram/blob/6f5a7e17c14a2d10f99b823158b2875aa77c6289/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/stoc-directed-one-below-gallai-milgram/tree/6f5a7e17c14a2d10f99b823158b2875aa77c6289)
+
+Yuanhongde Wang
+
+[Fomin et al., final question of §5, p. 32](https://arxiv.org/pdf/2403.05943v4#page=32). Deciding whether a digraph alone has an exact (α−1)-path partition is NP-complete even for weakly connected subcubic DAGs of height three. This does not address the alternative-output task of Theorem 1.
+
+[Fomin 等，§5 第 32 页最后一问](https://arxiv.org/pdf/2403.05943v4#page=32)。仅输入有向图，判定能否用恰好 α−1 条点不交路径覆盖全部顶点为 NP 完全，即使限于高度三、最大总度三的弱连通 DAG。不同于定理 1 的二选一输出任务。
+
+**Reported checks** · Lean 4.36.0, one module, 14 standard-axiom checks. The exact cover decision, both optimum values and increasing levels are verified for the occurrence-cycle reduction. Complexity, encoding, degree, connectivity, shortcut and boundary results are proved on paper. Independent exact regression: 2147 instances.
+
+[Source · STOC 2026 · Fomin, Golovach, Jedličková, Kratochvíl, Sagunov and Simonov, pp. 276–285](https://doi.org/10.1145/3798129.3800747)
+
+[Source · STOC full version v4 · §5, p. 32, last unnumbered decision question](https://arxiv.org/pdf/2403.05943v4#page=32)
 
 ## One sequence of infinite sets for all initial sums
 

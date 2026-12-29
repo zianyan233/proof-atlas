@@ -2,7 +2,7 @@
 
 # Logic, languages & computability · 逻辑、形式语言与可计算性
 
-24 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+25 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Doubly Exponential Cut-off for Random Population Control
 
@@ -191,6 +191,26 @@ Yuanhongde Wang
 Resolves both questions of Dagstuhl 25131 §4.5, using computable characteristic graphs of productive functions: IndProd and IndRed are strongly Weihrauch equivalent, and IndRed is strictly below its index-output version under ordinary Weihrauch reducibility.
 
 回答 Dagstuhl 25131 §4.5 两问。在以生产函数的可计算特征图为输出的定义下，IndProd 和 IndRed 强 Weihrauch 等价；而 IndRed 在普通 Weihrauch 度下严格弱于输出程序索引的版本。
+
+## One variable separates three classes of monoids in trivial phase semantics
+
+一个变元分离平凡相语义中的三类幺半群
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-trivial-ill-one-variable) · [Record](../data/records/tocl-trivial-ill-one-variable.json) · [PDF](https://github.com/zianyan233/tocl-trivial-ill-one-variable/blob/118fcc2d9011bbe10b2e87c69d1c2be9ba58afca/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-trivial-ill-one-variable/tree/118fcc2d9011bbe10b2e87c69d1c2be9ba58afca)
+
+Yuanhongde Wang
+
+[Larchey-Wendling and Galmiche, remark following Proposition 6.5](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=26). Both inclusions of trivial ILL validities are proper. One variable is optimal, and the least counterframe sizes are three and two. A separate translation preserves BBI validity on each frame.
+
+[Larchey-Wendling 与 Galmiche，命题 6.5 后注记](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=26)。平凡 ILL 的两处包含均严格。一个变元最优，最小反模型分别为三点和二点。另有保持各框架 BBI 有效性的翻译。
+
+**Reported checks** · Lean 4.37.0, Init only, one module, 21 axiom reports. Atlas.journal proves both proper inclusions, with oneLetter, noLetters, twoBound and singletonBound proving sharpness. B.frameTransfer uses the Boolean basis with negation. Independent set calculations check the two countervaluations. No novelty claim.
+
+[Source · ACM TOCL 14(1), 6:1–6:41 (2013) · Larchey-Wendling and Galmiche](https://doi.org/10.1145/2422085.2422091)
+
+[Source · Journal manuscript §3.3, p. 1:10 · after Definition 3.9](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=10)
+
+[Source · Journal manuscript §6.2, p. 1:26 · unnumbered remark after Proposition 6.5](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=26)
 
 ## One variable, two thresholds: model checking prefix averages
 

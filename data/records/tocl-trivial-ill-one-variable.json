@@ -1,0 +1,33 @@
+{
+  "id": "tocl-trivial-ill-one-variable",
+  "topic": "logic",
+  "title": "One variable separates three classes of monoids in trivial phase semantics",
+  "zh": "一个变元分离平凡相语义中的三类幺半群",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Larchey-Wendling and Galmiche, remark following Proposition 6.5](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=26). Both inclusions of trivial ILL validities are proper. One variable is optimal, and the least counterframe sizes are three and two. A separate translation preserves BBI validity on each frame.",
+  "scope_zh": "[Larchey-Wendling 与 Galmiche，命题 6.5 后注记](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=26)。平凡 ILL 的两处包含均严格。一个变元最优，最小反模型分别为三点和二点。另有保持各框架 BBI 有效性的翻译。",
+  "verification": "Lean 4.37.0, Init only, one module, 21 axiom reports. Atlas.journal proves both proper inclusions, with oneLetter, noLetters, twoBound and singletonBound proving sharpness. B.frameTransfer uses the Boolean basis with negation. Independent set calculations check the two countervaluations. No novelty claim.",
+  "sources": [
+    {
+      "label": "ACM TOCL 14(1), 6:1–6:41 (2013) · Larchey-Wendling and Galmiche",
+      "url": "https://doi.org/10.1145/2422085.2422091"
+    },
+    {
+      "label": "Journal manuscript §3.3, p. 1:10 · after Definition 3.9",
+      "url": "https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=10"
+    },
+    {
+      "label": "Journal manuscript §6.2, p. 1:26 · unnumbered remark after Proposition 6.5",
+      "url": "https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf#page=26"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/tocl-trivial-ill-one-variable",
+  "doi": [],
+  "claims": [],
+  "revision": "118fcc2d9011bbe10b2e87c69d1c2be9ba58afca"
+}

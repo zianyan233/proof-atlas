@@ -52,6 +52,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [dihedral-two-order-sumset-counterexample](../data/records/dihedral-two-order-sumset-counterexample.json)
 - [jams-infinite-initial-sumsets](../data/records/jams-infinite-initial-sumsets.json)
 
+[Source](https://doi.org/10.1145/2422085.2422091)
+
+- [tocl-eill-rank-two](../data/records/tocl-eill-rank-two.json)
+- [tocl-trivial-ill-one-variable](../data/records/tocl-trivial-ill-one-variable.json)
+
 [Source](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf)
 
 - [oligomorphic-ascending-chain](../data/records/oligomorphic-ascending-chain.json)
@@ -62,3 +67,8 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [amenable-infinite-ordered-products](../data/records/amenable-infinite-ordered-products.json)
 - [dihedral-two-order-sumset-counterexample](../data/records/dihedral-two-order-sumset-counterexample.json)
 - [one-sided-folner-product-sets](../data/records/one-sided-folner-product-sets.json)
+
+[Source](https://www.cs.utexas.edu/~tocl/a/TOCL-2011-0020.R1.pdf)
+
+- [tocl-eill-rank-two](../data/records/tocl-eill-rank-two.json)
+- [tocl-trivial-ill-one-variable](../data/records/tocl-trivial-ill-one-variable.json)
