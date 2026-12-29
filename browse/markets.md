@@ -2,7 +2,7 @@
 
 # Games, mechanisms & markets · 博弈、机制设计与市场
 
-27 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+28 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A deletion normal form for many-to-many matching
 
@@ -143,6 +143,32 @@ Yuanhongde Wang
 Formalizes forecast transcripts, joint/product outcome laws, completeness, soundness, and approximate truthfulness, proving **Theorem 1** ($h(T)/T \to 0$ iff dichotomy), **Theorem 2** (finite certificate), and **Corollary 3** (sharp coefficient $((1+q)^T-1)^{-1}$). Note: Lemma 4 and Theorem 5 remain outside `EndToEnd.lean`.
 
 从预测转录、联合/乘积分布、完备性、可靠性与近似诚实定义出发，端到端证明 **Theorem 1**（$h(T)/T \to 0$ 充要二分）、**Theorem 2**（有限轮证书）与 **Corollary 3**（最优端点系数 $((1+q)^T-1)^{-1}$）。注：Lemma 4 与 Theorem 5 仍在 `EndToEnd.lean` 之外。
+
+## Bilateral substitutes along a cumulative offer path
+
+累计报价路径的双边替代偏好表示
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/restud-bilateral-offer-replay) · [Record](../data/records/restud-bilateral-offer-replay.json) · [PDF](https://github.com/zianyan233/restud-bilateral-offer-replay/blob/605c98202fb27bfbc5822969fd8d00515cfcc6ad/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/restud-bilateral-offer-replay/tree/605c98202fb27bfbc5822969fd8d00515cfcc6ad)
+
+Yuanhongde Wang
+
+[Hatfield, Kominers and Westkamp, Review of Economic Studies 88 (2021), 1457–1502; authors' full version, Appendix D.2, p. 96, n. 80](https://static1.squarespace.com/static/551c608ce4b0f5016a1edc0f/t/5dbc5dd190b63125db5af3d8/1572625875307/Many-to-One%2BStrategy-Proof%2BMatching%2B20191026.pdf#page=96). Negative answer to the separation question. For feasible IRC choice, observable substitutability across doctors is equivalent to bilateral rationalizability execution by execution. One strict ranking reproduces all prefixes of the given observable finite history; it may change across executions. A two-date criterion characterizes arbitrary finite records, even over an infinite contract universe. The finite necessity implication also follows from Gammie, §6.1; the construction proves sufficiency. No priority claim.
+
+[Hatfield、Kominers、Westkamp，Review of Economic Studies 88 (2021)，1457–1502；作者全文附录 D.2，第 96 页及注 80](https://static1.squarespace.com/static/551c608ce4b0f5016a1edc0f/t/5dbc5dd190b63125db5af3d8/1572625875307/Many-to-One%2BStrategy-Proof%2BMatching%2B20191026.pdf#page=96)。否定分离问题。在可行性与 IRC 下，跨医生可观察替代性等价于逐次执行可由双边替代偏好解释。每条有限可观察历史用一个严格排序复制所有前缀，不同执行可以更换排序。任意有限记录有两时点充要判据，合同全集可无限。有限市场的必要性也可从 Gammie §6.1 推出；本文构造证明充分性。不主张首解。
+
+**Reported checks** · Lean 4.36.0 with Mathlib; eleven standard-axiom checks. Replay.trace_iff verifies both directions for observable traces; pathwise covers separately reachable prefixes. Replay.exact_test assumes feasibility and (I) in Log; rule_of_delete converts finite IRC. Global execution projection and realization, and examples, are on paper. Independent Python regression: strict preference and IRC-table oracles through three contracts, construction through four.
+
+[Source · Hatfield, Kominers and Westkamp · Review of Economic Studies 88 (2021), 1457–1502](https://doi.org/10.1093/restud/rdaa052)
+
+[Source · Authors' full text, 1 November 2019, Appendix D.2, p. 96, note 80](https://static1.squarespace.com/static/551c608ce4b0f5016a1edc0f/t/5dbc5dd190b63125db5af3d8/1572625875307/Many-to-One%2BStrategy-Proof%2BMatching%2B20191026.pdf#page=96)
+
+[Source · Flanagan · Economics Letters 123 (2014), 113–117, p. 115, as quoted in HKW](https://doi.org/10.1016/j.econlet.2014.01.040)
+
+[Source · Hatfield and Kojima · Journal of Economic Theory 145 (2010), 1704–1723, Definition 3](https://kylewoodward.com/blog-data/pdfs/references/hatfield%2Bkojima-journal-of-economic-theory-2010A.pdf#page=6)
+
+[Source · Schlegel · Games and Economic Behavior 123 (2020), 41–53, Theorem 1](https://arxiv.org/pdf/1812.10326#page=13)
+
+[Source · Peter Gammie, Stable Matching, Archive of Formal Proofs, §6.1, pp. 46–48](https://isa-afp.org/browser_info/current/AFP/Stable_Matching/document.pdf#page=47)
 
 ## Calibrated Refinement Can Lower Revenue and Welfare at Every Pure Equilibrium
 

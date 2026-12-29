@@ -1,0 +1,45 @@
+{
+  "id": "restud-bilateral-offer-replay",
+  "topic": "markets",
+  "title": "Bilateral substitutes along a cumulative offer path",
+  "zh": "累计报价路径的双边替代偏好表示",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "[Hatfield, Kominers and Westkamp, Review of Economic Studies 88 (2021), 1457–1502; authors' full version, Appendix D.2, p. 96, n. 80](https://static1.squarespace.com/static/551c608ce4b0f5016a1edc0f/t/5dbc5dd190b63125db5af3d8/1572625875307/Many-to-One%2BStrategy-Proof%2BMatching%2B20191026.pdf#page=96). Negative answer to the separation question. For feasible IRC choice, observable substitutability across doctors is equivalent to bilateral rationalizability execution by execution. One strict ranking reproduces all prefixes of the given observable finite history; it may change across executions. A two-date criterion characterizes arbitrary finite records, even over an infinite contract universe. The finite necessity implication also follows from Gammie, §6.1; the construction proves sufficiency. No priority claim.",
+  "scope_zh": "[Hatfield、Kominers、Westkamp，Review of Economic Studies 88 (2021)，1457–1502；作者全文附录 D.2，第 96 页及注 80](https://static1.squarespace.com/static/551c608ce4b0f5016a1edc0f/t/5dbc5dd190b63125db5af3d8/1572625875307/Many-to-One%2BStrategy-Proof%2BMatching%2B20191026.pdf#page=96)。否定分离问题。在可行性与 IRC 下，跨医生可观察替代性等价于逐次执行可由双边替代偏好解释。每条有限可观察历史用一个严格排序复制所有前缀，不同执行可以更换排序。任意有限记录有两时点充要判据，合同全集可无限。有限市场的必要性也可从 Gammie §6.1 推出；本文构造证明充分性。不主张首解。",
+  "verification": "Lean 4.36.0 with Mathlib; eleven standard-axiom checks. Replay.trace_iff verifies both directions for observable traces; pathwise covers separately reachable prefixes. Replay.exact_test assumes feasibility and (I) in Log; rule_of_delete converts finite IRC. Global execution projection and realization, and examples, are on paper. Independent Python regression: strict preference and IRC-table oracles through three contracts, construction through four.",
+  "sources": [
+    {
+      "label": "Hatfield, Kominers and Westkamp · Review of Economic Studies 88 (2021), 1457–1502",
+      "url": "https://doi.org/10.1093/restud/rdaa052"
+    },
+    {
+      "label": "Authors' full text, 1 November 2019, Appendix D.2, p. 96, note 80",
+      "url": "https://static1.squarespace.com/static/551c608ce4b0f5016a1edc0f/t/5dbc5dd190b63125db5af3d8/1572625875307/Many-to-One%2BStrategy-Proof%2BMatching%2B20191026.pdf#page=96"
+    },
+    {
+      "label": "Flanagan · Economics Letters 123 (2014), 113–117, p. 115, as quoted in HKW",
+      "url": "https://doi.org/10.1016/j.econlet.2014.01.040"
+    },
+    {
+      "label": "Hatfield and Kojima · Journal of Economic Theory 145 (2010), 1704–1723, Definition 3",
+      "url": "https://kylewoodward.com/blog-data/pdfs/references/hatfield%2Bkojima-journal-of-economic-theory-2010A.pdf#page=6"
+    },
+    {
+      "label": "Schlegel · Games and Economic Behavior 123 (2020), 41–53, Theorem 1",
+      "url": "https://arxiv.org/pdf/1812.10326#page=13"
+    },
+    {
+      "label": "Peter Gammie, Stable Matching, Archive of Formal Proofs, §6.1, pp. 46–48",
+      "url": "https://isa-afp.org/browser_info/current/AFP/Stable_Matching/document.pdf#page=47"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/restud-bilateral-offer-replay",
+  "doi": [],
+  "claims": [],
+  "revision": "605c98202fb27bfbc5822969fd8d00515cfcc6ad"
+}
