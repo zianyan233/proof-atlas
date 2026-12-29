@@ -2,7 +2,7 @@
 
 # Social choice & matching · 社会选择与匹配
 
-17 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+18 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## An 11/8-Approximation and Exact Certificates for Strategyproof Facility Location on a Circle
 
@@ -121,6 +121,28 @@ Yuanhongde Wang
 Addresses the bottom-of-list branch of Dagstuhl 25342 §4.6. A verified reduction proves W[1]-hardness in the total number of types, even with women-only demotions. This is not a classification of other exception models.
 
 解决 Dagstuhl 25342 §4.6 的末位例外分支：即使只有女方可把至多一名原本可接受的对象降至末位，按两侧类型总数参数化仍是 W[1]-hard。未分类其他例外模型。
+
+## Private bundles on incomparable menus: Another proof of transitive rationalizability and the size of a refutation
+
+不可比菜单中的私有束：传递理性化的另一证明与反证规模
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/jet-private-bundles-crown-width) · [Record](../data/records/jet-private-bundles-crown-width.json) · [PDF](https://github.com/zianyan233/jet-private-bundles-crown-width/blob/0d65a6e8c9d45296789fd21665551e29e5be3e3e/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jet-private-bundles-crown-width/tree/0d65a6e8c9d45296789fd21665551e29e5be3e3e)
+
+Yuanhongde Wang
+
+[Alva, author version, p. 3](https://samsonalva.com/WARP.pdf#page=3). Alternative proof of a known rationalizability result, not a first solution. For arbitrary item sets, contraction and privacy on finite menu antichains characterize transitive greatest-bundle choice. Under contraction and at most one rejection per menu, the worst minimum refutation size equals the longest adjacent-level crown half-length and reaches 2^(n-O(log n)).
+
+[Alva 作者稿第 3 页](https://samsonalva.com/WARP.pdf#page=3)。已知理性化结论的另一证明，非首次解题。任意物品集上，拒绝项无关性与有限菜单反链私有性等价于传递关系下的唯一最优束选择。在拒绝项无关且每行至多拒一件时，最坏最短反证规模等于相邻层最长诱导冠的半长，可达 2^(n-O(log n))。
+
+**Reported checks** · Lean 4.36.0 and Mathlib v4.36.0, one standalone module with 12 axiom checks. Covers the equivalence, thin permutation test, and abstract crown feasibility, consistency, failure and repair. The single-orbit refinement, cardinal reduction, Gray construction, asymptotic estimate and query bound are paper proofs. Separate Python checks cover all three-item rules and base dimensions 3 through 13.
+
+[Source · Samson Alva, Journal of Economic Theory 173 (2018), 320–333, unnumbered question, author PDF p. 3](https://samsonalva.com/WARP.pdf#page=3)
+
+[Source · Alva, WARP and combinatorial choice](https://doi.org/10.1016/j.jet.2017.11.007)
+
+[Source · Yi-You Yang, Games and Economic Behavior 123 (2020), 120–126, Theorems 1 and 3](https://doi.org/10.1016/j.geb.2020.07.003)
+
+[Source · Gonczarowski, Kominers and Shorrer, Theoretical Economics 20 (2025), 511–542, §3](https://doi.org/10.3982/TE5878)
 
 ## Sharp Query Complexity and Voter-Supported Regret in the Hotelling-Downs Model
 

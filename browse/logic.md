@@ -214,7 +214,7 @@ Resolves both questions of Dagstuhl 25131 §4.5, using computable characteristic
 
 一个变元分离平凡相语义中的三类幺半群
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-trivial-ill-one-variable) · [Record](../data/records/tocl-trivial-ill-one-variable.json) · [PDF](https://github.com/zianyan233/tocl-trivial-ill-one-variable/blob/118fcc2d9011bbe10b2e87c69d1c2be9ba58afca/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-trivial-ill-one-variable/tree/118fcc2d9011bbe10b2e87c69d1c2be9ba58afca)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-trivial-ill-one-variable) · [Record](../data/records/tocl-trivial-ill-one-variable.json) · [PDF](https://github.com/zianyan233/tocl-trivial-ill-one-variable/blob/118fcc2d9011bbe10b2e87c69d1c2be9ba58afca/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-trivial-ill-one-variable/tree/118fcc2d9011bbe10b2e87c69d1c2be9ba58afca) · [10.5281/zenodo.25741459](https://doi.org/10.5281/zenodo.25741459)
 
 Yuanhongde Wang
 

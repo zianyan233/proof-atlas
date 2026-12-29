@@ -72,7 +72,7 @@ Yuanhongde Wang
 
 由唯一双零点确定完全单调性的临界指数
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/acta-complete-monotonicity-double-zero) · [Record](../data/records/acta-complete-monotonicity-double-zero.json) · [PDF](https://github.com/zianyan233/acta-complete-monotonicity-double-zero/blob/6b54fc103abf711ecac3eec3cf1985d21ff91fa1/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/acta-complete-monotonicity-double-zero/tree/6b54fc103abf711ecac3eec3cf1985d21ff91fa1)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/acta-complete-monotonicity-double-zero) · [Record](../data/records/acta-complete-monotonicity-double-zero.json) · [PDF](https://github.com/zianyan233/acta-complete-monotonicity-double-zero/blob/6b54fc103abf711ecac3eec3cf1985d21ff91fa1/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/acta-complete-monotonicity-double-zero/tree/6b54fc103abf711ecac3eec3cf1985d21ff91fa1) · [10.5281/zenodo.25740821](https://doi.org/10.5281/zenodo.25740821)
 
 Yuanhongde Wang
 

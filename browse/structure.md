@@ -170,7 +170,7 @@ Elliptic descent ruling out all associative 5×5 bimagic squares, commuting symm
 
 一个不存在向上 1-平面绘图的无环定向扇图
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-24062-upward-fan) · [Record](../data/records/dagstuhl-24062-upward-fan.json) · [PDF](https://github.com/zianyan233/dagstuhl-24062-upward-fan/blob/197c0f9ca5bb0a6672f8d08006203fa1bb543c6c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-24062-upward-fan/tree/197c0f9ca5bb0a6672f8d08006203fa1bb543c6c)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-24062-upward-fan) · [Record](../data/records/dagstuhl-24062-upward-fan.json) · [PDF](https://github.com/zianyan233/dagstuhl-24062-upward-fan/blob/197c0f9ca5bb0a6672f8d08006203fa1bb543c6c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-24062-upward-fan/tree/197c0f9ca5bb0a6672f8d08006203fa1bb543c6c) · [10.5281/zenodo.25741050](https://doi.org/10.5281/zenodo.25741050)
 
 Yuanhongde Wang
 
@@ -270,7 +270,7 @@ Yuanhongde Wang
 
 自仿射海绵之外的维数间隙
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dimension-gaps-beyond-self-affine-sponges) · [Record](../data/records/dimension-gaps-beyond-self-affine-sponges.json) · [PDF](https://github.com/zianyan233/dimension-gaps-beyond-self-affine-sponges/blob/6c0331f8d31ac1463e8ff4f98ad3fdcff40e4a34/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dimension-gaps-beyond-self-affine-sponges/tree/6c0331f8d31ac1463e8ff4f98ad3fdcff40e4a34)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dimension-gaps-beyond-self-affine-sponges) · [Record](../data/records/dimension-gaps-beyond-self-affine-sponges.json) · [PDF](https://github.com/zianyan233/dimension-gaps-beyond-self-affine-sponges/blob/6c0331f8d31ac1463e8ff4f98ad3fdcff40e4a34/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dimension-gaps-beyond-self-affine-sponges/tree/6c0331f8d31ac1463e8ff4f98ad3fdcff40e4a34) · [10.5281/zenodo.25741494](https://doi.org/10.5281/zenodo.25741494)
 
 Yuanhongde Wang
 
@@ -368,7 +368,7 @@ Answers Chen’s Annals 2024 all-components question (§5.6, p. 422) for q≥4, 
 
 最大总度三的有向无环图中低于 Gallai–Milgram 界一条路径的判定
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stoc-directed-one-below-gallai-milgram) · [Record](../data/records/stoc-directed-one-below-gallai-milgram.json) · [PDF](https://github.com/zianyan233/stoc-directed-one-below-gallai-milgram/blob/6f5a7e17c14a2d10f99b823158b2875aa77c6289/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/stoc-directed-one-below-gallai-milgram/tree/6f5a7e17c14a2d10f99b823158b2875aa77c6289)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stoc-directed-one-below-gallai-milgram) · [Record](../data/records/stoc-directed-one-below-gallai-milgram.json) · [PDF](https://github.com/zianyan233/stoc-directed-one-below-gallai-milgram/blob/6f5a7e17c14a2d10f99b823158b2875aa77c6289/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/stoc-directed-one-below-gallai-milgram/tree/6f5a7e17c14a2d10f99b823158b2875aa77c6289) · [10.5281/zenodo.25741468](https://doi.org/10.5281/zenodo.25741468)
 
 Yuanhongde Wang
 
@@ -386,7 +386,7 @@ Yuanhongde Wang
 
 一列无限集同时实现所有初段和集
 
-**Conditional Lean · 有前提** · [Repository](https://github.com/zianyan233/jams-infinite-initial-sumsets) · [Record](../data/records/jams-infinite-initial-sumsets.json) · [PDF](https://github.com/zianyan233/jams-infinite-initial-sumsets/blob/00eb81efc05460835156b3bfd64b6cd98fd9fa10/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jams-infinite-initial-sumsets/tree/00eb81efc05460835156b3bfd64b6cd98fd9fa10) · [10.5281/zenodo.25736614](https://doi.org/10.5281/zenodo.25736614)
+**Conditional Lean · 有前提** · [Repository](https://github.com/zianyan233/jams-infinite-initial-sumsets) · [Record](../data/records/jams-infinite-initial-sumsets.json) · [PDF](https://github.com/zianyan233/jams-infinite-initial-sumsets/blob/00eb81efc05460835156b3bfd64b6cd98fd9fa10/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/jams-infinite-initial-sumsets/tree/00eb81efc05460835156b3bfd64b6cd98fd9fa10) · [10.5281/zenodo.25738402](https://doi.org/10.5281/zenodo.25738402) · [10.5281/zenodo.25736614](https://doi.org/10.5281/zenodo.25736614)
 
 Yuanhongde Wang
 
@@ -450,7 +450,7 @@ Yuanhongde Wang
 
 反射分块与共享边：正方形两条对边的稀疏距离模拟图
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-25212-reflected-block-emulator) · [Record](../data/records/dagstuhl-25212-reflected-block-emulator.json) · [PDF](https://github.com/zianyan233/dagstuhl-25212-reflected-block-emulator/blob/30cecd820be6cd65b443d3f9ee3359aa652af9df/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-25212-reflected-block-emulator/tree/30cecd820be6cd65b443d3f9ee3359aa652af9df)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-25212-reflected-block-emulator) · [Record](../data/records/dagstuhl-25212-reflected-block-emulator.json) · [PDF](https://github.com/zianyan233/dagstuhl-25212-reflected-block-emulator/blob/30cecd820be6cd65b443d3f9ee3359aa652af9df/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-25212-reflected-block-emulator/tree/30cecd820be6cd65b443d3f9ee3359aa652af9df) · [10.5281/zenodo.25741480](https://doi.org/10.5281/zenodo.25741480)
 
 Yuanhongde Wang
 
