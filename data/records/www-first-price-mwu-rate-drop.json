@@ -39,7 +39,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/www-first-price-mwu-rate-drop",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25745916"
+  ],
   "claims": [],
   "revision": "f826435981cb34fb2a833f533d5367e9670373a7"
 }

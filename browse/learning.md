@@ -476,7 +476,7 @@ Yuanhongde Wang
 
 学习率减半何时阻止第一价格拍卖收敛
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/www-first-price-mwu-rate-drop) · [Record](../data/records/www-first-price-mwu-rate-drop.json) · [PDF](https://github.com/zianyan233/www-first-price-mwu-rate-drop/blob/f826435981cb34fb2a833f533d5367e9670373a7/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/www-first-price-mwu-rate-drop/tree/f826435981cb34fb2a833f533d5367e9670373a7)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/www-first-price-mwu-rate-drop) · [Record](../data/records/www-first-price-mwu-rate-drop.json) · [PDF](https://github.com/zianyan233/www-first-price-mwu-rate-drop/blob/f826435981cb34fb2a833f533d5367e9670373a7/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/www-first-price-mwu-rate-drop/tree/f826435981cb34fb2a833f533d5367e9670373a7) · [10.5281/zenodo.25745916](https://doi.org/10.5281/zenodo.25745916)
 
 Yuanhongde Wang
 
