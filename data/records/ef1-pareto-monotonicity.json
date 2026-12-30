@@ -1,0 +1,29 @@
+{
+  "id": "ef1-pareto-monotonicity",
+  "topic": "division",
+  "title": "Six goods obstruct resource monotonicity; a finite horizon for population monotonicity",
+  "zh": "六件物品排除资源单调性：人口单调性的有限步归约",
+  "evidence": "scoped",
+  "doi": [],
+  "repository": "https://github.com/zianyan233/ef1-pareto-monotonicity",
+  "pdf": "paper/main.pdf",
+  "lean_files": 8,
+  "scope": "No EF1 and Pareto-optimal rule is resource-monotone, even on three agents and at most six goods. For population monotonicity we give a fixed-goods horizon reduction, not a general solution.",
+  "scope_zh": "三人、至多六件物品时，EF1 与帕累托最优性不能同时兼容资源单调性。人口单调性给出固定物品数的有限步归约，一般存在性仍未解决。",
+  "verification": "Lean 4.36.0, seven core files and one MathEconLib extension, 34 + 2 axiom checks. Both resource impossibilities are formalized. The population horizon is a paper proof with formalized potential arithmetic only. Exact enumeration and 266,240 menu comparisons passed.",
+  "sources": [
+    {
+      "label": "Chakraborty, Schmidt-Kraepelin and Suksompong, Definition 2.2 and Section 7",
+      "url": "https://arxiv.org/pdf/2104.14347#page=28"
+    },
+    {
+      "label": "Huang and Teh, related work on upgrade recourse",
+      "url": "https://arxiv.org/abs/2610.16943"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "0ec5c8db0456761628cf859d941348c258531e03"
+}

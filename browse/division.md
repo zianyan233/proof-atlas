@@ -2,7 +2,7 @@
 
 # Fair division & allocation · 公平分配与资源配置
 
-18 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+19 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Polynomial-Time 5/6-EPMMS Algorithm and Improved Simultaneous PMMS–EFX Guarantees
 
@@ -153,6 +153,24 @@ Yuanhongde Wang
 Selected algebraic or finite checks only. The general argument is on paper.
 
 局部代数引理或有限实例核验；一般论证依赖纸面证明。
+
+## Six goods obstruct resource monotonicity; a finite horizon for population monotonicity
+
+六件物品排除资源单调性：人口单调性的有限步归约
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ef1-pareto-monotonicity) · [Record](../data/records/ef1-pareto-monotonicity.json) · [PDF](https://github.com/zianyan233/ef1-pareto-monotonicity/blob/0ec5c8db0456761628cf859d941348c258531e03/paper/main.pdf) · [Tree · 8 Lean](https://github.com/zianyan233/ef1-pareto-monotonicity/tree/0ec5c8db0456761628cf859d941348c258531e03)
+
+Yuanhongde Wang
+
+No EF1 and Pareto-optimal rule is resource-monotone, even on three agents and at most six goods. For population monotonicity we give a fixed-goods horizon reduction, not a general solution.
+
+三人、至多六件物品时，EF1 与帕累托最优性不能同时兼容资源单调性。人口单调性给出固定物品数的有限步归约，一般存在性仍未解决。
+
+**Reported checks** · Lean 4.36.0, seven core files and one MathEconLib extension, 34 + 2 axiom checks. Both resource impossibilities are formalized. The population horizon is a paper proof with formalized potential arithmetic only. Exact enumeration and 266,240 menu comparisons passed.
+
+[Source · Chakraborty, Schmidt-Kraepelin and Suksompong, Definition 2.2 and Section 7](https://arxiv.org/pdf/2104.14347#page=28)
+
+[Source · Huang and Teh, related work on upgrade recourse](https://arxiv.org/abs/2610.16943)
 
 ## Sublinear Reordering Buffers for Temporal Approximate EF1
 
