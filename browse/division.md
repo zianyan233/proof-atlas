@@ -68,7 +68,7 @@ Formalizes additive `Valuation`, `Allocation`, `goodsMMS`, and `choresMMS`, cove
 
 拟阵秩估值下的精确任意价格份额与最优加权最大最小份额保证
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/matroid-rank-fair-shares) · [Record](../data/records/matroid-rank-fair-shares.json) · [PDF](https://github.com/zianyan233/matroid-rank-fair-shares/blob/4620995865b74d994aefad87b1bf1c1e814d5cfb/paper/main.pdf) · [Tree · 7 Lean](https://github.com/zianyan233/matroid-rank-fair-shares/tree/4620995865b74d994aefad87b1bf1c1e814d5cfb)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/matroid-rank-fair-shares) · [Record](../data/records/matroid-rank-fair-shares.json) · [PDF](https://github.com/zianyan233/matroid-rank-fair-shares/blob/4620995865b74d994aefad87b1bf1c1e814d5cfb/paper/main.pdf) · [Tree · 7 Lean](https://github.com/zianyan233/matroid-rank-fair-shares/tree/4620995865b74d994aefad87b1bf1c1e814d5cfb) · [10.5281/zenodo.25833503](https://doi.org/10.5281/zenodo.25833503)
 
 Yuanhongde Wang
 

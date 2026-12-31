@@ -4,7 +4,9 @@
   "title": "Exact AnyPrice shares and optimal weighted maximin guarantees for matroid ranks",
   "zh": "拟阵秩估值下的精确任意价格份额与最优加权最大最小份额保证",
   "evidence": "scoped",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25833503"
+  ],
   "repository": "https://github.com/zianyan233/matroid-rank-fair-shares",
   "pdf": "paper/main.pdf",
   "lean_files": 7,
