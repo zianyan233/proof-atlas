@@ -1,0 +1,53 @@
+{
+  "id": "envy-free-multiplicity-threshold",
+  "topic": "division",
+  "title": "Rounding allocations of repeated goods with prescribed envy-free margins",
+  "zh": "带指定无嫉妒裕量的多副本物品分配舍入",
+  "evidence": "scoped",
+  "doi": [],
+  "repository": "https://github.com/zianyan233/envy-free-multiplicity-threshold",
+  "pdf": "paper/main.pdf",
+  "lean_files": 25,
+  "scope": "Repeated goods with nonnegative, nonzero additive type rows, identical bundles within groups and supplies divisible by the group-size gcd g. Write N=n/g and s=sin δ>0 for the minimum angle guarantee. For nonnegative prices of total at most Q, any prescribed feasible fractional target with every entry at least 80(N+Q)/s can be rounded within that radius while increasing each normalized directed gap by at least the two prices plus N times the chord distance. The worst-case supply per type is Θ(n(N+Q)/s), over group profiles, for every t≥2. Independent proof, not a priority claim: Peng already settled the EF order; see also his reference-margin lemma. The method here uses weighted cyclic transfers and a common shift.",
+  "scope_zh": "非零非负可加估值，同组每人同束，各类物品供给为组人数最大公约数 g 的倍数。记 N=n/g，s=sin δ>0，各组预设非负裕量之和至多 Q。从每项不少于 80(N+Q)/s 的任意可行分数目标出发，可在该逐项误差内整数化，且有向效用差至少增加两端裕量之和及 N 倍单位估值向量距离。对任意类型数 t≥2，在组结构可变时最坏每类库存阈值为 Θ(n(N+Q)/s)。Peng 已给出普通无嫉妒情形的同阶解；本稿是加权环转移和公共平移的独立证明，不主张首解。Lean 覆盖存在性和上下界，位复杂度为纸证。",
+  "verification": "Lean 4.36.0 with mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842: 25 modules, 38 axiom reports using only propext, Classical.choice and Quot.sound. End-to-end proofs of the algebraic rounding, strict EF and matching uniform threshold statements. Trigonometric translation, rational bit complexity, implementation correctness and historical comparison are outside Lean. Two Python programs check 62 constructions and independently enumerate 351,991 profiles of 2,575 infeasible inventories, with positive controls.",
+  "sources": [
+    {
+      "label": "Gagushin, Mertzanidis and Psomas, FOCS 2026, official session 3C",
+      "url": "https://focs.computer.org/2026/main-program/"
+    },
+    {
+      "label": "Authors' full version, v3, §2, type vectors and group bundles",
+      "url": "https://arxiv.org/pdf/2511.03810v3#page=8"
+    },
+    {
+      "label": "Authors' full version, v3, §3, open threshold question after Corollary 3, p. 13",
+      "url": "https://arxiv.org/pdf/2511.03810v3#page=14"
+    },
+    {
+      "label": "Gorantla, Marwaha and Velusamy, SODA 2023, pp. 304–331",
+      "url": "https://doi.org/10.1137/1.9781611977554.ch13"
+    },
+    {
+      "label": "Gorantla, Marwaha and Velusamy, §1.3, first question",
+      "url": "https://arxiv.org/pdf/2202.05186v5#page=8"
+    },
+    {
+      "label": "Gorantla, Marwaha and Velusamy, Theorem 2.23, two-group lower bound",
+      "url": "https://arxiv.org/pdf/2202.05186v5#page=17"
+    },
+    {
+      "label": "Peng, Which Goods Must Be Abundant to Guarantee Fair Division?, Hexagon 2612.00534v1, prior resolution, Theorem 1.1",
+      "url": "https://hexagonmath.org/pdf/2612.00534v1#page=7"
+    },
+    {
+      "label": "Peng, Appendix D, Lemma D.2, reference-menu separation",
+      "url": "https://hexagonmath.org/pdf/2612.00534v1#page=40"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "709e53b486e68848f15b1b97c048ad94b34c5481"
+}

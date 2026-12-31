@@ -2,7 +2,7 @@
 
 # Fair division & allocation · 公平分配与资源配置
 
-21 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+22 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A multiplicative approximation for optimal bidding with arbitrary entitlements
 
@@ -173,6 +173,36 @@ Answers both AAAI 2026 §7 questions. For three agents, the gap between Nash-opt
 回答 AAAI 2026 §7 两问：三人情形下，两份纳什最优分配的差距可能需要删任意多件才能消除；存在保持估值独立缩放不变的 PEF1 规则，始终给出 EF1 且帕累托最优的整数分配。不主张多项式时间。
 
 **Reported checks** · An independent fresh-project replay verified six Lean 4.33.1 modules, 61 axiom reports using only standard axioms, and two exact Python suites. The result concerns integral allocations and does not claim polynomial-time running time.
+
+## Rounding allocations of repeated goods with prescribed envy-free margins
+
+带指定无嫉妒裕量的多副本物品分配舍入
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/envy-free-multiplicity-threshold) · [Record](../data/records/envy-free-multiplicity-threshold.json) · [PDF](https://github.com/zianyan233/envy-free-multiplicity-threshold/blob/709e53b486e68848f15b1b97c048ad94b34c5481/paper/main.pdf) · [Tree · 25 Lean](https://github.com/zianyan233/envy-free-multiplicity-threshold/tree/709e53b486e68848f15b1b97c048ad94b34c5481)
+
+Yuanhongde Wang
+
+Repeated goods with nonnegative, nonzero additive type rows, identical bundles within groups and supplies divisible by the group-size gcd g. Write N=n/g and s=sin δ>0 for the minimum angle guarantee. For nonnegative prices of total at most Q, any prescribed feasible fractional target with every entry at least 80(N+Q)/s can be rounded within that radius while increasing each normalized directed gap by at least the two prices plus N times the chord distance. The worst-case supply per type is Θ(n(N+Q)/s), over group profiles, for every t≥2. Independent proof, not a priority claim: Peng already settled the EF order; see also his reference-margin lemma. The method here uses weighted cyclic transfers and a common shift.
+
+非零非负可加估值，同组每人同束，各类物品供给为组人数最大公约数 g 的倍数。记 N=n/g，s=sin δ>0，各组预设非负裕量之和至多 Q。从每项不少于 80(N+Q)/s 的任意可行分数目标出发，可在该逐项误差内整数化，且有向效用差至少增加两端裕量之和及 N 倍单位估值向量距离。对任意类型数 t≥2，在组结构可变时最坏每类库存阈值为 Θ(n(N+Q)/s)。Peng 已给出普通无嫉妒情形的同阶解；本稿是加权环转移和公共平移的独立证明，不主张首解。Lean 覆盖存在性和上下界，位复杂度为纸证。
+
+**Reported checks** · Lean 4.36.0 with mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842: 25 modules, 38 axiom reports using only propext, Classical.choice and Quot.sound. End-to-end proofs of the algebraic rounding, strict EF and matching uniform threshold statements. Trigonometric translation, rational bit complexity, implementation correctness and historical comparison are outside Lean. Two Python programs check 62 constructions and independently enumerate 351,991 profiles of 2,575 infeasible inventories, with positive controls.
+
+[Source · Gagushin, Mertzanidis and Psomas, FOCS 2026, official session 3C](https://focs.computer.org/2026/main-program/)
+
+[Source · Authors' full version, v3, §2, type vectors and group bundles](https://arxiv.org/pdf/2511.03810v3#page=8)
+
+[Source · Authors' full version, v3, §3, open threshold question after Corollary 3, p. 13](https://arxiv.org/pdf/2511.03810v3#page=14)
+
+[Source · Gorantla, Marwaha and Velusamy, SODA 2023, pp. 304–331](https://doi.org/10.1137/1.9781611977554.ch13)
+
+[Source · Gorantla, Marwaha and Velusamy, §1.3, first question](https://arxiv.org/pdf/2202.05186v5#page=8)
+
+[Source · Gorantla, Marwaha and Velusamy, Theorem 2.23, two-group lower bound](https://arxiv.org/pdf/2202.05186v5#page=17)
+
+[Source · Peng, Which Goods Must Be Abundant to Guarantee Fair Division?, Hexagon 2612.00534v1, prior resolution, Theorem 1.1](https://hexagonmath.org/pdf/2612.00534v1#page=7)
+
+[Source · Peng, Appendix D, Lemma D.2, reference-menu separation](https://hexagonmath.org/pdf/2612.00534v1#page=40)
 
 ## Sharp Guarantees for Layered Drafting, Penalized Nash Welfare, and Fixed-Agent Exact EF1 with EFkX
 
