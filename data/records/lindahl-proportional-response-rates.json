@@ -4,13 +4,15 @@
   "title": "Convergence rates for Lindahl proportional response under gross substitutes",
   "zh": "总替代条件下林达尔比例响应的收敛速度",
   "evidence": "scoped",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25840564"
+  ],
   "repository": "https://github.com/zianyan233/lindahl-proportional-response-rates",
   "pdf": "paper/main.pdf",
   "lean_files": 24,
   "scope": "PRD-Lindahl-GS has no common decaying allocation or relative entropy rate under gross substitutes and normality. One fixed smooth two-by-two market defeats each proposed rate. All instances have a market-dependent static last-iterate bound, and the averages of a capped welfare residual and funded-price relative entropy are O(1/T). Each semialgebraic market admits a power rate, without a common exponent.",
   "scope_zh": "在总替代和正常品条件下，实际分配和相对熵不存在统一的趋零速率。对任意趋零的正数序列，都有一个固定的两人两商品市场，效用光滑，收敛却比该序列更慢。对一般市场给出依赖静态最小化的末次迭代界，以及福利残差和均衡中获正额出资的商品的价格相对熵的 O(1/T) 平均界。半代数市场逐实例有幂速率，但没有统一指数。Lean 核验 C¹ 构造和一般速率界；光滑强化、半代数推论等见纸证。",
-  "verification": "Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 24 modules exited 0 under warnings-as-errors. All 60 axiom reports use only propext, Classical.choice and Quot.sound. The arbitrary-slow C¹ construction and the static last-iterate bound are proved in the formal market models. The smooth strengthening and semialgebraic results are on paper. Both Python checks exited 0.",
+  "verification": "Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 24 modules exited 0 under warnings-as-errors. All 60 axiom reports use only propext, Classical.choice and Quot.sound. The arbitrary-slow C¹ construction and the static last-iterate bound are proved in the formal market models. The smooth strengthening and semialgebraic results are on paper. Both Python checks exited 0. Independent replay with Lean 4.37: all 24 original modules pass with warnings as errors, all 60 axiom checks use only the three standard axioms; Python replay byte-identical. Original Lean 4.36 verification archive remains intact.",
   "sources": [
     {
       "label": "Y. Tao and W. Zheng, Fisher Meets Lindahl: A Unified Duality Framework for Market Equilibrium, STOC 2026, pp. 286–297",

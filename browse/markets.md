@@ -282,7 +282,7 @@ Yuanhongde Wang
 
 总替代条件下林达尔比例响应的收敛速度
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/lindahl-proportional-response-rates) · [Record](../data/records/lindahl-proportional-response-rates.json) · [PDF](https://github.com/zianyan233/lindahl-proportional-response-rates/blob/a8454e2b780ca789d84306b1be8607f4962d06fe/paper/main.pdf) · [Tree · 24 Lean](https://github.com/zianyan233/lindahl-proportional-response-rates/tree/a8454e2b780ca789d84306b1be8607f4962d06fe)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/lindahl-proportional-response-rates) · [Record](../data/records/lindahl-proportional-response-rates.json) · [PDF](https://github.com/zianyan233/lindahl-proportional-response-rates/blob/a8454e2b780ca789d84306b1be8607f4962d06fe/paper/main.pdf) · [Tree · 24 Lean](https://github.com/zianyan233/lindahl-proportional-response-rates/tree/a8454e2b780ca789d84306b1be8607f4962d06fe) · [10.5281/zenodo.25840564](https://doi.org/10.5281/zenodo.25840564)
 
 Yuanhongde Wang
 
@@ -290,7 +290,7 @@ PRD-Lindahl-GS has no common decaying allocation or relative entropy rate under 
 
 在总替代和正常品条件下，实际分配和相对熵不存在统一的趋零速率。对任意趋零的正数序列，都有一个固定的两人两商品市场，效用光滑，收敛却比该序列更慢。对一般市场给出依赖静态最小化的末次迭代界，以及福利残差和均衡中获正额出资的商品的价格相对熵的 O(1/T) 平均界。半代数市场逐实例有幂速率，但没有统一指数。Lean 核验 C¹ 构造和一般速率界；光滑强化、半代数推论等见纸证。
 
-**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 24 modules exited 0 under warnings-as-errors. All 60 axiom reports use only propext, Classical.choice and Quot.sound. The arbitrary-slow C¹ construction and the static last-iterate bound are proved in the formal market models. The smooth strengthening and semialgebraic results are on paper. Both Python checks exited 0.
+**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 24 modules exited 0 under warnings-as-errors. All 60 axiom reports use only propext, Classical.choice and Quot.sound. The arbitrary-slow C¹ construction and the static last-iterate bound are proved in the formal market models. The smooth strengthening and semialgebraic results are on paper. Both Python checks exited 0. Independent replay with Lean 4.37: all 24 original modules pass with warnings as errors, all 60 axiom checks use only the three standard axioms; Python replay byte-identical. Original Lean 4.36 verification archive remains intact.
 
 [Source · Y. Tao and W. Zheng, Fisher Meets Lindahl: A Unified Duality Framework for Market Equilibrium, STOC 2026, pp. 286–297](https://doi.org/10.1145/3798129.3800748)
 
