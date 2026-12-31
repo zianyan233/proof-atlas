@@ -1,0 +1,37 @@
+{
+  "id": "online-apportionment-obstruction",
+  "topic": "choice",
+  "title": "A cumulative-state obstruction to unbiased online apportionment",
+  "zh": "在线席位分配中累计状态规则的无偏性障碍",
+  "evidence": "scoped",
+  "doi": [],
+  "repository": "https://github.com/zianyan233/online-apportionment-obstruction",
+  "pdf": "paper/main.pdf",
+  "lean_files": 11,
+  "scope": "Under the cumulative-state transition definition, four parties preclude exact ex-ante shares with discrepancy at most 3/2. A fixed family of 536 inputs uses at most nine one-seat, two-positive-share elections; allowing a two-seat opener reduces this to eight. On pair inputs, a rule with persistent edge offsets attains 3/2. No impossibility with unrestricted memory is claimed.",
+  "scope_zh": "四党在线席位分配中，若每轮的分配概率只依赖轮次、累计票数、累计席位和本轮票数，则逐轮事前无偏与任一路径偏差至多 3/2 席不可兼得。536 个固定输入均不超过九轮，每轮只有两党得票、分配一席。允许首轮分配两席时八轮即可。若可另存记忆，对每轮只有两党得票的情形给出正面构造；不主张一般记忆模型下的不可能性。",
+  "verification": "Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 11 modules exited 0. The 36 axiom reports use only subsets of propext, Classical.choice and Quot.sound. Lean proves the qualitative impossibility and quantitative expectation estimates under explicit hypotheses. The finite-horizon reduction and the construction with extra memory are paper arguments. All three exact Python checks exited 0.",
+  "sources": [
+    {
+      "label": "J. Cembrano, J. Correa, S. M. Griesbach and V. Verdugo, Online Proportional Apportionment, SODA 2026, pp. 4846–4860",
+      "url": "https://doi.org/10.1137/1.9781611978971.174"
+    },
+    {
+      "label": "Public full version arXiv:2510.14752v1, Section 4, printed p. 10, cumulative-state kernel and equation (1)",
+      "url": "https://arxiv.org/pdf/2510.14752v1#page=11"
+    },
+    {
+      "label": "Section 6, printed p. 18, first future direction on Theorems 1 and 2",
+      "url": "https://arxiv.org/pdf/2510.14752v1#page=19"
+    },
+    {
+      "label": "Journal version, Mathematical Programming, September 2026",
+      "url": "https://doi.org/10.1007/s10107-026-02422-5"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "f26190b7fbad6999876b4c1afb6d63b7ebe0c937"
+}
