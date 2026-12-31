@@ -39,7 +39,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/focs-edge-coloring-cohort-lp",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834976"
+  ],
   "claims": [],
   "revision": "ad441dd72f6dc02274cfed2dfcd975bed679c69e"
 }

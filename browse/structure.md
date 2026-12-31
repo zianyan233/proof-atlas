@@ -228,7 +228,7 @@ Another proof of the known affirmative answer to [Gregory Kucherov, Dagstuhl 110
 
 分散超图最小权重的带符号漂移证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-spread-signed-drift) · [Record](../data/records/annals-spread-signed-drift.json) · [PDF](https://github.com/zianyan233/annals-spread-signed-drift/blob/68642ae253292be70065e0c53176f56630f04adb/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-spread-signed-drift/tree/68642ae253292be70065e0c53176f56630f04adb)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-spread-signed-drift) · [Record](../data/records/annals-spread-signed-drift.json) · [PDF](https://github.com/zianyan233/annals-spread-signed-drift/blob/68642ae253292be70065e0c53176f56630f04adb/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-spread-signed-drift/tree/68642ae253292be70065e0c53176f56630f04adb) · [10.5281/zenodo.25834937](https://doi.org/10.5281/zenodo.25834937)
 
 Yuanhongde Wang
 
@@ -296,7 +296,7 @@ Yuanhongde Wang
 
 Sturmian 词的不同因子共有的阿贝尔平方
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-14111-sturmian-common-squares) · [Record](../data/records/dagstuhl-14111-sturmian-common-squares.json) · [PDF](https://github.com/zianyan233/dagstuhl-14111-sturmian-common-squares/blob/9af8c089da925caaec51d2fe43fd9425cc9cb728/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-14111-sturmian-common-squares/tree/9af8c089da925caaec51d2fe43fd9425cc9cb728)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-14111-sturmian-common-squares) · [Record](../data/records/dagstuhl-14111-sturmian-common-squares.json) · [PDF](https://github.com/zianyan233/dagstuhl-14111-sturmian-common-squares/blob/9af8c089da925caaec51d2fe43fd9425cc9cb728/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-14111-sturmian-common-squares/tree/9af8c089da925caaec51d2fe43fd9425cc9cb728) · [10.5281/zenodo.25834875](https://doi.org/10.5281/zenodo.25834875)
 
 Yuanhongde Wang
 
@@ -418,7 +418,7 @@ An alternative proof of the known [Gelade–Neven Theorem 12(2)](https://www.cs.
 
 在线分数边着色最优负载的可计算刻画
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/focs-edge-coloring-cohort-lp) · [Record](../data/records/focs-edge-coloring-cohort-lp.json) · [PDF](https://github.com/zianyan233/focs-edge-coloring-cohort-lp/blob/ad441dd72f6dc02274cfed2dfcd975bed679c69e/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/focs-edge-coloring-cohort-lp/tree/ad441dd72f6dc02274cfed2dfcd975bed679c69e)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/focs-edge-coloring-cohort-lp) · [Record](../data/records/focs-edge-coloring-cohort-lp.json) · [PDF](https://github.com/zianyan233/focs-edge-coloring-cohort-lp/blob/ad441dd72f6dc02274cfed2dfcd975bed679c69e/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/focs-edge-coloring-cohort-lp/tree/ad441dd72f6dc02274cfed2dfcd975bed679c69e) · [10.5281/zenodo.25834976](https://doi.org/10.5281/zenodo.25834976)
 
 Yuanhongde Wang
 

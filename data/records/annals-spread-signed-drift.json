@@ -47,7 +47,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/annals-spread-signed-drift",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834937"
+  ],
   "claims": [],
   "revision": "68642ae253292be70065e0c53176f56630f04adb"
 }

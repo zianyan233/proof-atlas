@@ -55,7 +55,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/dagstuhl-14111-sturmian-common-squares",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834875"
+  ],
   "claims": [],
   "revision": "9af8c089da925caaec51d2fe43fd9425cc9cb728"
 }
