@@ -110,6 +110,11 @@ Same source URL ignoring page fragments. This is not a proof dependency. 同一�
 - [dihedral-two-order-sumset-counterexample](../data/records/dihedral-two-order-sumset-counterexample.json)
 - [jams-infinite-initial-sumsets](../data/records/jams-infinite-initial-sumsets.json)
 
+[Source](https://doi.org/10.1145/100216.100262)
+
+- [elasticity-online-allocation](../data/records/elasticity-online-allocation.json)
+- [stoc-kvv-disjoint-descents](../data/records/stoc-kvv-disjoint-descents.json)
+
 [Source](https://doi.org/10.1145/2071368.2071372)
 
 - [tocl-block-width-regex-intersection](../data/records/tocl-block-width-regex-intersection.json)

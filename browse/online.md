@@ -2,7 +2,7 @@
 
 # Online algorithms & optimal stopping · 在线算法与最优停止
 
-23 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+24 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Certified 1.8883 Lower Bound and Small-Machine Trees for Online Parallel Machine Scheduling
 
@@ -77,6 +77,40 @@ Yuanhongde Wang
 Selected algebraic or finite checks only. The general argument is on paper.
 
 局部代数引理或有限实例核验；一般论证依赖纸面证明。
+
+## Elasticity and curvature in online allocation with diminishing returns
+
+边际递减在线分配的弹性与曲率
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/elasticity-online-allocation) · [Record](../data/records/elasticity-online-allocation.json) · [PDF](https://github.com/zianyan233/elasticity-online-allocation/blob/063e44368f00dd94c22899775af3a5327cdbe9a3/paper/main.pdf) · [Tree · 27 Lean](https://github.com/zianyan233/elasticity-online-allocation/tree/063e44368f00dd94c22899775af3a5327cdbe9a3)
+
+Yuanhongde Wang
+
+Patton’s SODA 2026 question on special objectives in adversarial online divisible allocation. For monotone concave diminishing-returns objectives on revealed options, a radial elasticity floor p gives 1−(1−p)exp(p−1), strictly above 1−1/e for p>0, without buyer separability. Under a separate marginal retention floor 1−c the exact optimum is 1−c/e, even against randomized allocators on fixed inputs. Both guarantees admit finite value-query implementations with ε loss. No claim of an optimal elasticity-only constant or an improvement for unrestricted objectives.
+
+回答 Patton 在 SODA 2026 提出的特殊目标函数问题。面对任意到达次序与逐步揭示的可分物品分配选项，目标单调、凹且边际递减。径向弹性下界 p 给出竞争比 1−(1−p)exp(p−1)，p>0 时严格改进 1−1/e，不要求按买家可分。另在各边际保留初始值至少 1−c 倍时，最优比为 1−c/e，固定输入亦可排除更好的随机算法。有限值查询损失至多 ε。未声称仅给定弹性时常数最优。
+
+**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842: 27 modules, 59 axiom reports using only propext, Classical.choice and Quot.sound. Proves both online guarantees, finite ray and reserve rules, simplex and prefix lemmas, and the fixed-input obstruction for integrable random policies. Item-coordinate identification, the general algorithm-to-policy reduction, query counting and code correspondence are paper arguments. Rational checks: 228 runs, 1707 arrangement vertices, and 32 deletion inputs at five curvatures.
+
+[Source · Kalen Patton, SODA 2026, 6727–6741](https://doi.org/10.1137/1.9781611978971.241)
+
+[Source · Patton, author version v1, Definition 1.1 and upward derivatives](https://arxiv.org/pdf/2510.11266v1#page=3)
+
+[Source · Patton, §1.2, p. 5, question on special objectives](https://arxiv.org/pdf/2510.11266v1#page=5)
+
+[Source · Patton, §3, Definition 3.4 and Theorem 3.5 on balance](https://arxiv.org/pdf/2510.11266v1#page=10)
+
+[Source · Patton, 2026 dissertation, §3.1.2](https://bpb-us-e1.wpmucdn.com/sites.gatech.edu/dist/8/2186/files/2026/04/Kalen_Patton_Thesis-2.pdf#page=77)
+
+[Source · Karp, Vazirani and Vazirani, STOC 1990, decreasing eligibility sets](https://doi.org/10.1145/100216.100262)
+
+[Source · Devanur and Jain, STOC 2012, concave returns per buyer](https://doi.org/10.1145/2213977.2213992)
+
+[Source · Sviridenko, Vondrák and Ward, SODA 2015, offline curvature precedent](https://doi.org/10.1137/1.9781611973730.76)
+
+[Source · Sadeghi and Fazel, continuous offline curvature results](https://arxiv.org/abs/2111.07990v2)
+
+[Source · Kesselheim, Molinaro, Patton and Singla, FOCS 2026, posterior matching, Theorem 3.9](https://arxiv.org/abs/2608.01616v1)
 
 ## Exact cutoffs for the best-or-worst secretary problem with a Poisson horizon
 
