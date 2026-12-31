@@ -2,7 +2,7 @@
 
 # Number theory & discrete structures · 数论与离散结构
 
-4 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+5 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## Infinitely many finite deficient places for a fixed modular multiplier
 
@@ -19,6 +19,28 @@ Yuanhongde Wang
 [Source · JAMS · Calegari–Dimitrov–Tang, §7.4.8, p. 695](https://math.uchicago.edu/~fcale/papers/UDC.pdf#page=69)
 
 [Source · Journal of the American Mathematical Society · Source paper](https://doi.org/10.1090/jams/1053)
+
+## Least prime factors in growing windows: separating two and three prime factors under RH
+
+增长窗口中的最小素因子：黎曼假设下的两因子与三因子分离
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/erdos462-growing-windows) · [Record](../data/records/erdos462-growing-windows.json) · [PDF](https://github.com/zianyan233/erdos462-growing-windows/blob/8ce78d72a9cd556e4dc94e04c2455799eda6f65b/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/erdos462-growing-windows/tree/8ce78d72a9cd556e4dc94e04c2455799eda6f65b) · [10.5281/zenodo.25835320](https://doi.org/10.5281/zenodo.25835320)
+
+Yuanhongde Wang
+
+Uniform moving-window estimates and a three-factor asymptotic under RH. Not an unconditional solution of Erdős 462 or a fixed-coefficient limit theorem.
+
+黎曼假设下的增长窗口一致估计和三因子渐近式；未无条件解决 Erdős #462，也未证明固定系数极限结论。
+
+**Reported checks** · Lean 4.36.0 and Mathlib: abstract sharp-window transfer from triangle estimates, weight identity, algebraic remainders and coefficient scaling. Six axiom checks. Python rational regressions. The analytic results under RH are paper proofs, not formalized.
+
+[Source · Erdős 462](https://www.erdosproblems.com/462)
+
+[Source · Xu Zhang, Conjecture 1.8](https://arxiv.org/abs/2608.24930v2)
+
+[Source · Adam Henriksson, fixed-coefficient Fourier estimate](https://doi.org/10.5281/zenodo.24516704)
+
+[Source · Pedro Martins, RH estimates](https://doi.org/10.5281/zenodo.24431352)
 
 ## Structural Reductions and Drift Obstructions for Althöfer's $3n \pm 1$ Game and Stochastic $\pm$ Collatz
 

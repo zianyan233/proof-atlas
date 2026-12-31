@@ -444,7 +444,7 @@ Yuanhongde Wang
 
 分级计算树逻辑中沿唯一重路径的计数
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-gctl-heavy-spine) · [Record](../data/records/tocl-gctl-heavy-spine.json) · [PDF](https://github.com/zianyan233/tocl-gctl-heavy-spine/blob/4084816d01239783527184648d3bda84794bdb6f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-gctl-heavy-spine/tree/4084816d01239783527184648d3bda84794bdb6f)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-gctl-heavy-spine) · [Record](../data/records/tocl-gctl-heavy-spine.json) · [PDF](https://github.com/zianyan233/tocl-gctl-heavy-spine/blob/4084816d01239783527184648d3bda84794bdb6f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-gctl-heavy-spine/tree/4084816d01239783527184648d3bda84794bdb6f) · [10.5281/zenodo.25835237](https://doi.org/10.5281/zenodo.25835237)
 
 Yuanhongde Wang
 

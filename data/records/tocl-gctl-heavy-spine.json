@@ -47,7 +47,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-gctl-heavy-spine",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25835237"
+  ],
   "claims": [],
   "revision": "4084816d01239783527184648d3bda84794bdb6f"
 }

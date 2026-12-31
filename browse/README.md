@@ -15,7 +15,7 @@ Counts refer to records, not solved problems. One primary topic per record.
 | [Logic, languages & computability](logic.md) | [逻辑、形式语言与可计算性](logic.md) | 30 |
 | [Algebra, geometry & combinatorics](structure.md) | [代数、几何与组合数学](structure.md) | 56 |
 | [Analysis, dynamics & probability](analysis.md) | [分析、动力系统与概率](analysis.md) | 16 |
-| [Number theory & discrete structures](arithmetic.md) | [数论与离散结构](arithmetic.md) | 4 |
+| [Number theory & discrete structures](arithmetic.md) | [数论与离散结构](arithmetic.md) | 5 |
 | [Open problem collections](notes.md) | [开放问题合集](notes.md) | 1 |
 
 [Proof Atlas](../README.md) · [中文](../README.zh-CN.md) · [CSV](catalog.csv) · [Map](claims.md) · [Common sources](sources.md)

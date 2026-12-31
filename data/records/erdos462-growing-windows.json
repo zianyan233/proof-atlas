@@ -1,0 +1,39 @@
+{
+  "id": "erdos462-growing-windows",
+  "topic": "arithmetic",
+  "title": "Least prime factors in growing windows: separating two and three prime factors under RH",
+  "zh": "增长窗口中的最小素因子：黎曼假设下的两因子与三因子分离",
+  "evidence": "scoped",
+  "pdf": "paper/main.pdf",
+  "lean_files": 1,
+  "scope": "Uniform moving-window estimates and a three-factor asymptotic under RH. Not an unconditional solution of Erdős 462 or a fixed-coefficient limit theorem.",
+  "scope_zh": "黎曼假设下的增长窗口一致估计和三因子渐近式；未无条件解决 Erdős #462，也未证明固定系数极限结论。",
+  "verification": "Lean 4.36.0 and Mathlib: abstract sharp-window transfer from triangle estimates, weight identity, algebraic remainders and coefficient scaling. Six axiom checks. Python rational regressions. The analytic results under RH are paper proofs, not formalized.",
+  "sources": [
+    {
+      "label": "Erdős 462",
+      "url": "https://www.erdosproblems.com/462"
+    },
+    {
+      "label": "Xu Zhang, Conjecture 1.8",
+      "url": "https://arxiv.org/abs/2608.24930v2"
+    },
+    {
+      "label": "Adam Henriksson, fixed-coefficient Fourier estimate",
+      "url": "https://doi.org/10.5281/zenodo.24516704"
+    },
+    {
+      "label": "Pedro Martins, RH estimates",
+      "url": "https://doi.org/10.5281/zenodo.24431352"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "repository": "https://github.com/zianyan233/erdos462-growing-windows",
+  "doi": [
+    "10.5281/zenodo.25835320"
+  ],
+  "claims": [],
+  "revision": "8ce78d72a9cd556e4dc94e04c2455799eda6f65b"
+}

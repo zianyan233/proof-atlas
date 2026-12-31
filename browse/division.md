@@ -176,13 +176,13 @@ Selected algebraic or finite checks only. The general argument is on paper.
 
 六件物品排除资源单调性：人口单调性的有限步归约
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ef1-pareto-monotonicity) · [Record](../data/records/ef1-pareto-monotonicity.json) · [PDF](https://github.com/zianyan233/ef1-pareto-monotonicity/blob/0ec5c8db0456761628cf859d941348c258531e03/paper/main.pdf) · [Tree · 8 Lean](https://github.com/zianyan233/ef1-pareto-monotonicity/tree/0ec5c8db0456761628cf859d941348c258531e03)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/ef1-pareto-monotonicity) · [Record](../data/records/ef1-pareto-monotonicity.json) · [PDF](https://github.com/zianyan233/ef1-pareto-monotonicity/blob/0ec5c8db0456761628cf859d941348c258531e03/paper/main.pdf) · [Tree · 8 Lean](https://github.com/zianyan233/ef1-pareto-monotonicity/tree/0ec5c8db0456761628cf859d941348c258531e03) · [10.5281/zenodo.25835347](https://doi.org/10.5281/zenodo.25835347)
 
 Yuanhongde Wang
 
-No EF1 and Pareto-optimal rule is resource-monotone, even on three agents and at most six goods. For population monotonicity we give a fixed-goods horizon reduction, not a general solution.
+No EF1 and Pareto-optimal rule is resource-monotone, even on three agents and at most six goods. For any fixed real D > 0, replacing own utility on the left of EF1 by D times that utility still does not permit Pareto optimality and resource monotonicity on all profiles. For population monotonicity we give a fixed-goods horizon reduction, not a general solution. Both resource impossibilities are formalized.
 
-三人、至多六件物品时，EF1 与帕累托最优性不能同时兼容资源单调性。人口单调性给出固定物品数的有限步归约，一般存在性仍未解决。
+三人、至多六件物品时，EF1 与帕累托最优性不能同时兼容资源单调性。对任意固定实数 D>0，将 EF1 左侧自身效用乘以 D 的放宽形式，仍不可能在所有估值配置中同时满足帕累托最优性和资源单调性。两项资源单调性不可能定理均已有 Lean 证明；人口单调性只是固定物品数的有限步归约，一般情形仍未解决。
 
 **Reported checks** · Lean 4.36.0, seven core files and one MathEconLib extension, 34 + 2 axiom checks. Both resource impossibilities are formalized. The population horizon is a paper proof with formalized potential arithmetic only. Exact enumeration and 266,240 menu comparisons passed.
 
