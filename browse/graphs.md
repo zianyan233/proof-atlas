@@ -2,7 +2,7 @@
 
 # Graph theory & networks · 图论与网络
 
-32 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+33 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A clique-maximizing model with a negative eigenvalue
 
@@ -303,6 +303,30 @@ Yuanhongde Wang
 Partial result for Erdős #23: proves the exact $1/25$ weighted bipartization bound for locally balanced weighted three-colourable triangle-free graphs (general #23 remains open).
 
 Erdős #23 部分结果：证明局部平衡加权三色无三角图满足精确 $1/25$ 二分删边界（一般 #23 仍开放）。
+
+## Near balance and exact separation fairness for grid two-forests
+
+网格生成二森林的近均分计数与严格平分下的分离公平性
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/near-balanced-grid-forests) · [Record](../data/records/near-balanced-grid-forests.json) · [PDF](https://github.com/zianyan233/near-balanced-grid-forests/blob/af9234ff00c44103aaee25998a11cc4da0b63f29/paper/main.pdf) · [Tree · 25 Lean](https://github.com/zianyan233/near-balanced-grid-forests/tree/af9234ff00c44103aaee25998a11cc4da0b63f29)
+
+Yuanhongde Wang
+
+Uniform spanning two-forests on even-area rectangular grids, arbitrary aspect ratio. With m half the area and k the shorter side, the probability ratio p(m)/p(m−j) is 1/2 + O(j sqrt(log k/k)) for positive j=o(sqrt(k/log k)). This resolves Conjecture 1 and, via local comparison with a fixed positive penalty, gives constant separation fairness at exact balance for sufficiently large dimensions. The fixed-offset comparison extends to bounded widths. Two districts only.
+
+在面积为 2m 的矩形网格上均匀取恰有两棵树的生成森林。当短边 k 趋于无穷时，较小部分恰为 m 与恰为 m−j 的概率比为 1/2 + O(j √(log k/k))，适用于正整数 j=o(√(k/log k))，不限长宽比。由局部观测比较和平滑分离定理还得到严格平分时相邻点同区概率的常数下界。仅限两个区。Lean 核验局部改造、编码、给定分层数据下的有限比较及加权转移；网格实例化与渐近结论等见纸证。
+
+**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 25 modules exited 0 under warnings-as-errors. All 49 axiom reports use only propext, Classical.choice and Quot.sound. The finite switch, repair and entropy arguments, quantitative three-offset comparison from stratum data, and weighted probability comparison are verified. Grid instantiation, asymptotics and use of the smooth theorem are paper arguments. Three independent-check scripts exited 0.
+
+[Source · H. Chen, K. Munagala and G. S. Sankar, Balanced Spanning Tree Distributions Have Separation Fairness, SODA 2026, pp. 2337–2402](https://doi.org/10.1137/1.9781611978971.84)
+
+[Source · Author version, Definition 4: tree-weighted partitions](https://arxiv.org/pdf/2509.15137v2#page=8)
+
+[Source · Author version, section 6: exact separation fairness and Conjecture 1, p. 42](https://arxiv.org/pdf/2509.15137v2#page=42)
+
+[Source · Author version, Theorem 1: fixed-penalty separation fairness](https://arxiv.org/pdf/2509.15137v2#page=4)
+
+[Source · Cannon, Pegden and Tucker-Foltz, Lemma 12: central-edge splitting probability](https://arxiv.org/pdf/2310.15152v3#page=11)
 
 ## Neighborly Graph Metrizability via Punctured Triangle Diagrams
 
