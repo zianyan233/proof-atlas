@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-pointed-subset-packing",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25833621"
+  ],
   "claims": [],
   "revision": "e713ee83b7b1b4b4c07bf617c53b0ab53a76f951"
 }

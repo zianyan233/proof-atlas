@@ -43,7 +43,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/itcs-omwu-finite-alphabet",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25754892"
+  ],
   "claims": [],
   "revision": "a5c5097673a0e82b3cc7436c625316ff7e1e4155"
 }

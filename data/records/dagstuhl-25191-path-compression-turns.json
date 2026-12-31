@@ -51,7 +51,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/dagstuhl-25191-path-compression-turns",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25833692"
+  ],
   "claims": [],
   "revision": "def666288953f81cae0d982710949e20e737866c"
 }

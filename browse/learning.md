@@ -182,7 +182,7 @@ Yuanhongde Wang
 
 固定收益字母表下乐观乘法权重更新达到均衡所需的指数时间
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/itcs-omwu-finite-alphabet) · [Record](../data/records/itcs-omwu-finite-alphabet.json) · [PDF](https://github.com/zianyan233/itcs-omwu-finite-alphabet/blob/a5c5097673a0e82b3cc7436c625316ff7e1e4155/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/itcs-omwu-finite-alphabet/tree/a5c5097673a0e82b3cc7436c625316ff7e1e4155)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/itcs-omwu-finite-alphabet) · [Record](../data/records/itcs-omwu-finite-alphabet.json) · [PDF](https://github.com/zianyan233/itcs-omwu-finite-alphabet/blob/a5c5097673a0e82b3cc7436c625316ff7e1e4155/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/itcs-omwu-finite-alphabet/tree/a5c5097673a0e82b3cc7436c625316ff7e1e4155) · [10.5281/zenodo.25754892](https://doi.org/10.5281/zenodo.25754892)
 
 Yuanhongde Wang
 

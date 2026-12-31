@@ -868,7 +868,7 @@ An alternative construction for the known negative answer to [Brändén–Huh, C
 
 路径压缩中的左右转：逆 Ackermann 界的自顶向下证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-25191-path-compression-turns) · [Record](../data/records/dagstuhl-25191-path-compression-turns.json) · [PDF](https://github.com/zianyan233/dagstuhl-25191-path-compression-turns/blob/def666288953f81cae0d982710949e20e737866c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-25191-path-compression-turns/tree/def666288953f81cae0d982710949e20e737866c)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-25191-path-compression-turns) · [Record](../data/records/dagstuhl-25191-path-compression-turns.json) · [PDF](https://github.com/zianyan233/dagstuhl-25191-path-compression-turns/blob/def666288953f81cae0d982710949e20e737866c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-25191-path-compression-turns/tree/def666288953f81cae0d982710949e20e737866c) · [10.5281/zenodo.25833692](https://doi.org/10.5281/zenodo.25833692)
 
 Yuanhongde Wang
 
@@ -1150,7 +1150,7 @@ Yuanhongde Wang
 
 记住子集中一个点的代价：Büchi 到 co-Büchi 转换的 Θ(n2ⁿ) 状态界
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-pointed-subset-packing) · [Record](../data/records/tocl-pointed-subset-packing.json) · [PDF](https://github.com/zianyan233/tocl-pointed-subset-packing/blob/e713ee83b7b1b4b4c07bf617c53b0ab53a76f951/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-pointed-subset-packing/tree/e713ee83b7b1b4b4c07bf617c53b0ab53a76f951)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-pointed-subset-packing) · [Record](../data/records/tocl-pointed-subset-packing.json) · [PDF](https://github.com/zianyan233/tocl-pointed-subset-packing/blob/e713ee83b7b1b4b4c07bf617c53b0ab53a76f951/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-pointed-subset-packing/tree/e713ee83b7b1b4b4c07bf617c53b0ab53a76f951) · [10.5281/zenodo.25833621](https://doi.org/10.5281/zenodo.25833621)
 
 Yuanhongde Wang
 
