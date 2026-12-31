@@ -138,7 +138,7 @@ A polynomial-time independence-oracle algorithm computes a legal period of at mo
 
 随机到达与自由解散下的在线分数享乐博弈
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/random-arrival-free-dissolution) · [Record](../data/records/random-arrival-free-dissolution.json) · [PDF](https://github.com/zianyan233/random-arrival-free-dissolution/blob/028aed88851848f52a5dd7b454a73ec180d6a5bd/paper/main.pdf) · [Tree · 14 Lean](https://github.com/zianyan233/random-arrival-free-dissolution/tree/028aed88851848f52a5dd7b454a73ec180d6a5bd)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/random-arrival-free-dissolution) · [Record](../data/records/random-arrival-free-dissolution.json) · [PDF](https://github.com/zianyan233/random-arrival-free-dissolution/blob/028aed88851848f52a5dd7b454a73ec180d6a5bd/paper/main.pdf) · [Tree · 14 Lean](https://github.com/zianyan233/random-arrival-free-dissolution/tree/028aed88851848f52a5dd7b454a73ec180d6a5bd) · [10.5281/zenodo.25838323](https://doi.org/10.5281/zenodo.25838323)
 
 Yuanhongde Wang
 
@@ -146,7 +146,7 @@ For unknown population size, uniform random vertex arrival and one optional diss
 
 在人数未知、到达顺序均匀随机、每步可解散至多一个已有联盟的模型下，只形成二人组和单人的随机算法，其期望社会福利至少为任意分区最优福利的 10007/30007，严格超过三分之一。允许不对称、有正有负的有理数估值。不主张该常数最优。Lean 核验有限概率与优化证书下的比值推导，证书构造和算法实现由论文说明。
 
-**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 14 modules exited 0 under warnings-as-errors. All 37 axiom reports use only propext, Classical.choice and Quot.sound. Lean derives the combined ratio from finite probability and optimization certificates. Constructing the laws and certificates from the online process, the partition interpretation and complexity are paper arguments. Both exact Python checks exited 0.
+**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 14 modules exited 0 under warnings-as-errors. All 37 axiom reports use only propext, Classical.choice and Quot.sound. Lean derives the combined ratio from finite probability and optimization certificates. Constructing the laws and certificates from the online process, the partition interpretation and complexity are paper arguments. Both exact Python checks exited 0. Independent replay of all 14 unmodified original modules on Lean 4.37 with warnings as errors passed, with all 37 standard-only axiom reports. Exact Python replay output matched the archival log byte-for-byte.
 
 [Source · M. Bullinger, R. Romen and A. Schlenga, The Power of Matching for Online Fractional Hedonic Games, SODA 2026, pp. 2163–2194](https://doi.org/10.1137/1.9781611978971.79)
 
