@@ -308,7 +308,7 @@ Erdős #23 部分结果：证明局部平衡加权三色无三角图满足精确
 
 网格生成二森林的近均分计数与严格平分下的分离公平性
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/near-balanced-grid-forests) · [Record](../data/records/near-balanced-grid-forests.json) · [PDF](https://github.com/zianyan233/near-balanced-grid-forests/blob/af9234ff00c44103aaee25998a11cc4da0b63f29/paper/main.pdf) · [Tree · 25 Lean](https://github.com/zianyan233/near-balanced-grid-forests/tree/af9234ff00c44103aaee25998a11cc4da0b63f29)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/near-balanced-grid-forests) · [Record](../data/records/near-balanced-grid-forests.json) · [PDF](https://github.com/zianyan233/near-balanced-grid-forests/blob/af9234ff00c44103aaee25998a11cc4da0b63f29/paper/main.pdf) · [Tree · 25 Lean](https://github.com/zianyan233/near-balanced-grid-forests/tree/af9234ff00c44103aaee25998a11cc4da0b63f29) · [10.5281/zenodo.25842001](https://doi.org/10.5281/zenodo.25842001)
 
 Yuanhongde Wang
 
@@ -316,7 +316,7 @@ Uniform spanning two-forests on even-area rectangular grids, arbitrary aspect ra
 
 在面积为 2m 的矩形网格上均匀取恰有两棵树的生成森林。当短边 k 趋于无穷时，较小部分恰为 m 与恰为 m−j 的概率比为 1/2 + O(j √(log k/k))，适用于正整数 j=o(√(k/log k))，不限长宽比。由局部观测比较和平滑分离定理还得到严格平分时相邻点同区概率的常数下界。仅限两个区。Lean 核验局部改造、编码、给定分层数据下的有限比较及加权转移；网格实例化与渐近结论等见纸证。
 
-**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 25 modules exited 0 under warnings-as-errors. All 49 axiom reports use only propext, Classical.choice and Quot.sound. The finite switch, repair and entropy arguments, quantitative three-offset comparison from stratum data, and weighted probability comparison are verified. Grid instantiation, asymptotics and use of the smooth theorem are paper arguments. Three independent-check scripts exited 0.
+**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 25 modules exited 0 under warnings-as-errors. All 49 axiom reports use only propext, Classical.choice and Quot.sound. The finite switch, repair and entropy arguments, quantitative three-offset comparison from stratum data, and weighted probability comparison are verified. Grid instantiation, asymptotics and use of the smooth theorem are paper arguments. Three independent-check scripts exited 0. Independent replay with Lean 4.37: all 25 original modules pass with warnings as errors, all 49 axiom reports exactly match the archival reports, and three Python replays are byte-identical. Original Lean 4.36 archive remains intact.
 
 [Source · H. Chen, K. Munagala and G. S. Sankar, Balanced Spanning Tree Distributions Have Separation Fairness, SODA 2026, pp. 2337–2402](https://doi.org/10.1137/1.9781611978971.84)
 
