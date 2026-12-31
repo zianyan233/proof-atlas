@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-last-mark-ltl-ncw",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25835133"
+  ],
   "claims": [],
   "revision": "4e6a2b67c3b9078010716762d338aa398c6585c0"
 }

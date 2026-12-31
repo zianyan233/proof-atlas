@@ -79,7 +79,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-flat-propagation-hidden-arity",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25835032"
+  ],
   "claims": [],
   "revision": "6dd69a7064e00c778371e075a6518cbd7b5e77f9"
 }

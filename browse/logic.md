@@ -350,7 +350,7 @@ Matching worst-case orders after three logarithms, for three fixed-schema CQ cla
 
 最后一次标记的赋值：从 LTL 到非确定型共布希自动机的双指数下界
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-last-mark-ltl-ncw) · [Record](../data/records/tocl-last-mark-ltl-ncw.json) · [PDF](https://github.com/zianyan233/tocl-last-mark-ltl-ncw/blob/4e6a2b67c3b9078010716762d338aa398c6585c0/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-last-mark-ltl-ncw/tree/4e6a2b67c3b9078010716762d338aa398c6585c0)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-last-mark-ltl-ncw) · [Record](../data/records/tocl-last-mark-ltl-ncw.json) · [PDF](https://github.com/zianyan233/tocl-last-mark-ltl-ncw/blob/4e6a2b67c3b9078010716762d338aa398c6585c0/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-last-mark-ltl-ncw/tree/4e6a2b67c3b9078010716762d338aa398c6585c0) · [10.5281/zenodo.25835133](https://doi.org/10.5281/zenodo.25835133)
 
 Yuanhongde Wang
 

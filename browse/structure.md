@@ -522,17 +522,25 @@ Another proof of the known polynomial-time answer to [István Miklós, Dagstuhl 
 
 用循环区间图计数有公共截线的圆三元组
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-23221-cyclic-interval-triples) · [Record](../data/records/dagstuhl-23221-cyclic-interval-triples.json) · [PDF](https://github.com/zianyan233/dagstuhl-23221-cyclic-interval-triples/blob/43ee5406e19ba3cd773eb5ce9f72ce6a34e34d05/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-23221-cyclic-interval-triples/tree/43ee5406e19ba3cd773eb5ce9f72ce6a34e34d05)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-23221-cyclic-interval-triples) · [Record](../data/records/dagstuhl-23221-cyclic-interval-triples.json) · [PDF](https://github.com/zianyan233/dagstuhl-23221-cyclic-interval-triples/blob/2d7c7becf014342962e39061e72cfde6071ec249/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-23221-cyclic-interval-triples/tree/2d7c7becf014342962e39061e72cfde6071ec249) · [10.5281/zenodo.25835181](https://doi.org/10.5281/zenodo.25835181)
 
 Yuanhongde Wang
 
-[P. Afshani, Dagstuhl 23221, §4.1, p. 176, Open questions 1 and 2](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume13/issue05/23221/DagRep.13.5.165/DagRep.13.5.165.pdf#page=12). Another proof of the known fractional-Helly order bound and selection improvement. At line depth at most k=min(n,ℓ)≥3 one can keep at least (1/2)√(n/(k−2)) circles with no three on a line. For question 2 use k=min(n,ℓ−1): the exact maximum of unordered stabbable triples for arbitrary planar circles is the integer logarithm of an explicit matrix trace (Theorem 1; n^O(n) rational operations, not a simple general closed form). For k=3 it is min(C(n,3),C(n,2)); for k≥3⌊n/5⌋+min(3,n mod 5) it is C(n,3). Below depth three all feasible counts are zero. No priority, optimal selection or question 3 claim.
+[P. Afshani, Dagstuhl 23221, §4.1, p. 176, Open questions 1 and 2](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume13/issue05/23221/DagRep.13.5.165/DagRep.13.5.165.pdf#page=12). Another proof of the known fractional-Helly order bound and selection improvement. At line depth at most k=min(n,ℓ)≥3 one can keep at least (1/2)√(n/(k−2)) circles with no three on a line. For question 2 use k=min(n,ℓ−1): the exact maximum of unordered stabbable triples for arbitrary planar circles is the integer logarithm of an explicit matrix trace (Theorem 1; n^O(n) rational operations, not a simple general closed form). For k=3 it is min(C(n,3),C(n,2)); for k≥3⌊n/5⌋+min(3,n mod 5) it is C(n,3). The five-position base is the known Eckhoff (2008), Theorem 1, Case 1, k=2 witness; the dense range uses balanced copies of it. The disjoint-disk counting coefficient already follows from Garcia–Lidický–Zerbib (Hexagon v1, Lemma 11.1); the cyclic proof handles overlapping disks. Their Proposition 13.1 gives an all-triples family at depth ≤⌊(n−1)/2⌋+2, stronger for many n. The balanced-copy range is not claimed optimal. Below depth three all feasible counts are zero. No priority, optimal selection or question 3 claim.
 
-[Afshani，Dagstuhl 23221，§4.1，p.176，第 1–2 问](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume13/issue05/23221/DagRep.13.5.165/DagRep.13.5.165.pdf#page=12)。已知分数 Helly 量级上界和选取改进的另一证明。第 1 问 k=min(n,ℓ)≥3 时可保留至少 (1/2)√(n/(k−2)) 个圆使每线至多截两个。第 2 问 k=min(n,ℓ−1)，对任意平面圆族，可截无序三元组数的有限最大值由显式矩阵迹的整数对数给出（定理 1，n^O(n) 次有理运算，并非一般简短闭式）。k=3 时为 min(C(n,3),C(n,2))；k≥3⌊n/5⌋+min(3,n mod 5) 时为 C(n,3)。深度不足三的可行实例计数为零。不主张首创、最优选取或回答第 3 问。
+[Afshani，Dagstuhl 23221，§4.1，p.176，第 1–2 问](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume13/issue05/23221/DagRep.13.5.165/DagRep.13.5.165.pdf#page=12)。已知分数 Helly 量级上界和选取改进的另一证明。第 1 问 k=min(n,ℓ)≥3 时可保留至少 (1/2)√(n/(k−2)) 个圆使每线至多截两个。第 2 问 k=min(n,ℓ−1)，对任意平面圆族，可截无序三元组数的有限最大值由显式矩阵迹的整数对数给出（定理 1，n^O(n) 次有理运算，并非一般简短闭式）。k=3 时为 min(C(n,3),C(n,2))；k≥3⌊n/5⌋+min(3,n mod 5) 时为 C(n,3)。五位置基础构造已见 Eckhoff（2008）定理 1，情形 1，k=2；高深度范围使用其均衡复制。不相交圆盘的相同计数系数已由 Garcia–Lidický–Zerbib（Hexagon v1，引理 11.1）的双切线计数推出；本文循环区间证明适用于重叠圆盘。前述 Hexagon v1 命题 13.1 也给出深度至多 ⌊(n−1)/2⌋+2 的全三元组构造，对许多 n 更强，本文均衡复制范围不主张最优。深度不足三的可行实例计数为零。不主张首创、最优选取或回答第 3 问。
 
-**Reported checks** · Lean 4.36.0 and prebuilt compatible Mathlib, Key.lean, 17 checks using only standard axioms. Run sh verify.sh in a prepared Lean/Mathlib environment with Python 3. Build the PDF separately with tectonic --only-cached --untrusted paper/main.tex. Formal: cyclic interval bound; parabola construction; support witness, normal identities, radical test, compact peak, diagonal-sum readout under sample hypotheses, semicircle equality. Paper: passage to cyclic data, regular polygon and copies, sampling, existence of a complete algebraic sample, trace forms, Gram compression, matrix evaluation and complexity. Independent integer checks include six disks and a tilted quintic. No full formalization or general matrix implementation.
+**Reported checks** · Lean 4.36.0 and prebuilt compatible Mathlib, Key.lean, 17 checks using only standard axioms. Run sh verify.sh in a prepared Lean/Mathlib environment with Python 3. Build the PDF separately with tectonic --only-cached --untrusted paper/main.tex. Formal: cyclic interval bound; parabola construction; support witness, normal identities, radical test, compact peak, diagonal-sum readout under sample hypotheses, semicircle equality. Paper: passage to cyclic data, regular polygon and copies, sampling, existence of a complete algebraic sample, trace forms, Gram compression, matrix evaluation and complexity. Independent integer checks include six disks and a tilted quintic. No full formalization or general matrix implementation. Attribution-only revision: original Key.lean and check.py byte-identical; author Lean 4.36.0 log retained. Independent Lean 4.37.0 version-guard-only fixture passed 17 reports with warnings treated as errors; isolated Python rerun passed. Revised PDF also verified with two local pdfLaTeX passes.
 
 [Source · Peyman Afshani · Dagstuhl Reports 13(5), §4.1, p. 176, Open questions 1 and 2](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume13/issue05/23221/DagRep.13.5.165/DagRep.13.5.165.pdf#page=12)
+
+[Source · Eckhoff · European J. Combin. 29(8) (2008), 1872–1880 · Theorem 1, Case 1, k=2 (known five-disk witness)](https://doi.org/10.1016/j.ejc.2008.01.020)
+
+[Source · Garcia–Lidický–Zerbib · Hexagon preprint 2612.00253v1, Lemma 11.1, Corollary 11.2, Proposition 13.1 (related prior work; superseded by v2)](https://hexagonmath.org/pdf/2612.00253v1)
+
+[Source · Garcia–Lidický–Zerbib · Hexagon preprint 2612.00253v2, Lemma 5.2, Corollary 5.3, Proposition 1.4 and §6 (retained results)](https://hexagonmath.org/pdf/2612.00253v2)
+
+[Source · Holmsen · Mathematika 56(1), 86–92 (2010), related prior work](https://doi.org/10.1112/S0025579309000588)
 
 [Source · Alon and Kalai · Proposition 4.1 and Lemmas 4.2–4.3](https://www.tau.ac.il/~nogaa/PDFS/pierce4.pdf#page=10)
 
@@ -1026,7 +1034,7 @@ Yuanhongde Wang
 
 均匀拟阵的四元数体积
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/acta-quaternionic-uniform-matroids) · [Record](../data/records/acta-quaternionic-uniform-matroids.json) · [PDF](https://github.com/zianyan233/acta-quaternionic-uniform-matroids/blob/065267240757ce46a11d90d8835b2d048511511c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/acta-quaternionic-uniform-matroids/tree/065267240757ce46a11d90d8835b2d048511511c)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/acta-quaternionic-uniform-matroids) · [Record](../data/records/acta-quaternionic-uniform-matroids.json) · [PDF](https://github.com/zianyan233/acta-quaternionic-uniform-matroids/blob/065267240757ce46a11d90d8835b2d048511511c/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/acta-quaternionic-uniform-matroids/tree/065267240757ce46a11d90d8835b2d048511511c) · [10.5281/zenodo.25835083](https://doi.org/10.5281/zenodo.25835083)
 
 Yuanhongde Wang
 
@@ -1248,7 +1256,7 @@ Yuanhongde Wang
 
 何时不能用平坦规则表示传播
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-flat-propagation-hidden-arity) · [Record](../data/records/tocl-flat-propagation-hidden-arity.json) · [PDF](https://github.com/zianyan233/tocl-flat-propagation-hidden-arity/blob/6dd69a7064e00c778371e075a6518cbd7b5e77f9/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-flat-propagation-hidden-arity/tree/6dd69a7064e00c778371e075a6518cbd7b5e77f9)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-flat-propagation-hidden-arity) · [Record](../data/records/tocl-flat-propagation-hidden-arity.json) · [PDF](https://github.com/zianyan233/tocl-flat-propagation-hidden-arity/blob/6dd69a7064e00c778371e075a6518cbd7b5e77f9/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-flat-propagation-hidden-arity/tree/6dd69a7064e00c778371e075a6518cbd7b5e77f9) · [10.5281/zenodo.25835032](https://doi.org/10.5281/zenodo.25835032)
 
 Yuanhongde Wang
 
