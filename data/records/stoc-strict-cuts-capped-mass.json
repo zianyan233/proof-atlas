@@ -43,7 +43,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/stoc-strict-cuts-capped-mass",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834814"
+  ],
   "claims": [],
   "revision": "94eecda21bbc46efc610a0274caeb19b1a502f8f"
 }

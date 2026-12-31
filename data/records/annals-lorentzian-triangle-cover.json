@@ -35,7 +35,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/annals-lorentzian-triangle-cover",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834845"
+  ],
   "claims": [],
   "revision": "8eea77b1c077b3429fe42588b7a329ac417db77a"
 }

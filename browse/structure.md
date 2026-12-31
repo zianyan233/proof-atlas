@@ -202,7 +202,7 @@ Yuanhongde Wang
 
 短臂错配分离长反射：长臂回文线性界的另一证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-11081-long-armed-reflections) · [Record](../data/records/dagstuhl-11081-long-armed-reflections.json) · [PDF](https://github.com/zianyan233/dagstuhl-11081-long-armed-reflections/blob/f0caa2d43c48cfe551ca65d73ceda87052dfb029/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-11081-long-armed-reflections/tree/f0caa2d43c48cfe551ca65d73ceda87052dfb029)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-11081-long-armed-reflections) · [Record](../data/records/dagstuhl-11081-long-armed-reflections.json) · [PDF](https://github.com/zianyan233/dagstuhl-11081-long-armed-reflections/blob/f0caa2d43c48cfe551ca65d73ceda87052dfb029/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-11081-long-armed-reflections/tree/f0caa2d43c48cfe551ca65d73ceda87052dfb029) · [10.5281/zenodo.25834760](https://doi.org/10.5281/zenodo.25834760)
 
 Yuanhongde Wang
 
@@ -550,7 +550,7 @@ Yuanhongde Wang
 
 用截断质量细分计数严格小割
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stoc-strict-cuts-capped-mass) · [Record](../data/records/stoc-strict-cuts-capped-mass.json) · [PDF](https://github.com/zianyan233/stoc-strict-cuts-capped-mass/blob/94eecda21bbc46efc610a0274caeb19b1a502f8f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/stoc-strict-cuts-capped-mass/tree/94eecda21bbc46efc610a0274caeb19b1a502f8f)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stoc-strict-cuts-capped-mass) · [Record](../data/records/stoc-strict-cuts-capped-mass.json) · [PDF](https://github.com/zianyan233/stoc-strict-cuts-capped-mass/blob/94eecda21bbc46efc610a0274caeb19b1a502f8f/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/stoc-strict-cuts-capped-mass/tree/94eecda21bbc46efc610a0274caeb19b1a502f8f) · [10.5281/zenodo.25834814](https://doi.org/10.5281/zenodo.25834814)
 
 Yuanhongde Wang
 
@@ -656,7 +656,7 @@ Another proof of the known [KVV upper bound, §3, Theorem 2 and Lemmas 13, 14, 1
 
 不交分割无法检出的体积多项式三角覆盖障碍
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-lorentzian-triangle-cover) · [Record](../data/records/annals-lorentzian-triangle-cover.json) · [PDF](https://github.com/zianyan233/annals-lorentzian-triangle-cover/blob/8eea77b1c077b3429fe42588b7a329ac417db77a/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-lorentzian-triangle-cover/tree/8eea77b1c077b3429fe42588b7a329ac417db77a)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-lorentzian-triangle-cover) · [Record](../data/records/annals-lorentzian-triangle-cover.json) · [PDF](https://github.com/zianyan233/annals-lorentzian-triangle-cover/blob/8eea77b1c077b3429fe42588b7a329ac417db77a/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-lorentzian-triangle-cover/tree/8eea77b1c077b3429fe42588b7a329ac417db77a) · [10.5281/zenodo.25834845](https://doi.org/10.5281/zenodo.25834845)
 
 Yuanhongde Wang
 

@@ -39,7 +39,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/dagstuhl-11081-long-armed-reflections",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834760"
+  ],
   "claims": [],
   "revision": "f0caa2d43c48cfe551ca65d73ceda87052dfb029"
 }
