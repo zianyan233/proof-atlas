@@ -4,7 +4,9 @@
   "title": "Recognizing priority-neutral matchings in quadratic time",
   "zh": "优先级中立匹配的二次时间判定",
   "evidence": "scoped",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25833990"
+  ],
   "repository": "https://github.com/zianyan233/priority-neutrality-recognition",
   "pdf": "paper/main.pdf",
   "lean_files": 13,

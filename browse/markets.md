@@ -480,7 +480,7 @@ Yuanhongde Wang
 
 优先级中立匹配的二次时间判定
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/priority-neutrality-recognition) · [Record](../data/records/priority-neutrality-recognition.json) · [PDF](https://github.com/zianyan233/priority-neutrality-recognition/blob/5007240b133dc6d0ebc92d4055120ad0871a9f84/paper/main.pdf) · [Tree · 13 Lean](https://github.com/zianyan233/priority-neutrality-recognition/tree/5007240b133dc6d0ebc92d4055120ad0871a9f84)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/priority-neutrality-recognition) · [Record](../data/records/priority-neutrality-recognition.json) · [PDF](https://github.com/zianyan233/priority-neutrality-recognition/blob/5007240b133dc6d0ebc92d4055120ad0871a9f84/paper/main.pdf) · [Tree · 13 Lean](https://github.com/zianyan233/priority-neutrality-recognition/tree/5007240b133dc6d0ebc92d4055120ad0871a9f84) · [10.5281/zenodo.25833990](https://doi.org/10.5281/zenodo.25833990)
 
 Yuanhongde Wang
 
