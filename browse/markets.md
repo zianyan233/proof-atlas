@@ -2,7 +2,7 @@
 
 # Games, mechanisms & markets · 博弈、机制设计与市场
 
-30 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+31 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A deletion normal form for many-to-many matching
 
@@ -277,6 +277,30 @@ Yuanhongde Wang
 **Reported checks** · Constant-accuracy PPAD-hardness with two actions and at most two costs per player, for constrained CE and CCE. Three Lean checks cover arithmetic transfer, not the whole reduction.
 
 [Source · NeurIPS 2025 · Bernasconi–Castiglioni–Celli–Farina, §3.2, p. 8](https://arxiv.org/pdf/2506.01899v2#page=8)
+
+## Convergence rates for Lindahl proportional response under gross substitutes
+
+总替代条件下林达尔比例响应的收敛速度
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/lindahl-proportional-response-rates) · [Record](../data/records/lindahl-proportional-response-rates.json) · [PDF](https://github.com/zianyan233/lindahl-proportional-response-rates/blob/a8454e2b780ca789d84306b1be8607f4962d06fe/paper/main.pdf) · [Tree · 24 Lean](https://github.com/zianyan233/lindahl-proportional-response-rates/tree/a8454e2b780ca789d84306b1be8607f4962d06fe)
+
+Yuanhongde Wang
+
+PRD-Lindahl-GS has no common decaying allocation or relative entropy rate under gross substitutes and normality. One fixed smooth two-by-two market defeats each proposed rate. All instances have a market-dependent static last-iterate bound, and the averages of a capped welfare residual and funded-price relative entropy are O(1/T). Each semialgebraic market admits a power rate, without a common exponent.
+
+在总替代和正常品条件下，实际分配和相对熵不存在统一的趋零速率。对任意趋零的正数序列，都有一个固定的两人两商品市场，效用光滑，收敛却比该序列更慢。对一般市场给出依赖静态最小化的末次迭代界，以及福利残差和均衡中获正额出资的商品的价格相对熵的 O(1/T) 平均界。半代数市场逐实例有幂速率，但没有统一指数。Lean 核验 C¹ 构造和一般速率界；光滑强化、半代数推论等见纸证。
+
+**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 24 modules exited 0 under warnings-as-errors. All 60 axiom reports use only propext, Classical.choice and Quot.sound. The arbitrary-slow C¹ construction and the static last-iterate bound are proved in the formal market models. The smooth strengthening and semialgebraic results are on paper. Both Python checks exited 0.
+
+[Source · Y. Tao and W. Zheng, Fisher Meets Lindahl: A Unified Duality Framework for Market Equilibrium, STOC 2026, pp. 286–297](https://doi.org/10.1145/3798129.3800748)
+
+[Source · STOC 2026 official table of contents](https://acm-stoc.org/stoc2026/toc.html)
+
+[Source · Author full version, section 5.1 after Theorem 6, printed p. 19](https://arxiv.org/pdf/2511.04572v2#page=21)
+
+[Source · Author full version, section 7.6 (update and KL analysis)](https://arxiv.org/pdf/2511.04572v2#page=36)
+
+[Source · Cheung, Cole and Tao, price comparison for private goods, Lemmas 13 and 14](https://arxiv.org/pdf/2506.02852v1#page=7)
 
 ## Disclosing consent can create regret without crossing the assigned school
 
