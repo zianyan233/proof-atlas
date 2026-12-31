@@ -2,7 +2,7 @@
 
 # Fair division & allocation · 公平分配与资源配置
 
-19 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+20 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Polynomial-Time 5/6-EPMMS Algorithm and Improved Simultaneous PMMS–EFX Guarantees
 
@@ -63,6 +63,24 @@ Yuanhongde Wang
 Formalizes additive `Valuation`, `Allocation`, `goodsMMS`, and `choresMMS`, covering **all 6 numbered results**: Theorem 1 (all $n \ge 1026$ with $48\log_2 n$ denominator), Theorem 2 (exact 5-agent 18-item ratios $67/68$ and $74/73$), Lemmas 3–5, and Proposition 6 ($1/48$ ceiling).
 
 从加性 `Valuation`、`Allocation`、`goodsMMS`、`choresMMS` 原始定义出发，**覆盖全部 6 条编号结果**：Theorem 1（对所有 $n \ge 1026$ 给出分母 $48\log_2 n$ 下界）、Theorem 2（5 人 18 物品精确紧界 $67/68$ 与 $74/73$）、Lemmas 3–5 与 Proposition 6（$1/48$ 上界）。
+
+## Exact AnyPrice shares and optimal weighted maximin guarantees for matroid ranks
+
+拟阵秩估值下的精确任意价格份额与最优加权最大最小份额保证
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/matroid-rank-fair-shares) · [Record](../data/records/matroid-rank-fair-shares.json) · [PDF](https://github.com/zianyan233/matroid-rank-fair-shares/blob/4620995865b74d994aefad87b1bf1c1e814d5cfb/paper/main.pdf) · [Tree · 7 Lean](https://github.com/zianyan233/matroid-rank-fair-shares/tree/4620995865b74d994aefad87b1bf1c1e814d5cfb)
+
+Yuanhongde Wang
+
+For indivisible goods, positive entitlements and agent-specific matroid ranks, the optimal guarantees in separate allocations are 1 for APS and 2/(n+1) for WMMS. Both share vectors and allocations are computable in polynomial time with rational entitlements and value queries.
+
+不可分物品、任意正权益和因人而异的拟阵秩估值下，分别分配时 APS 的最优保证为 1，WMMS 为 2/(n+1)。对有理权益，两种份额及相应分配均可通过价值查询在多项式时间内求得。
+
+**Reported checks** · Lean 4.36.0: seven modules, 31 axiom reports. Both existence theorems, sharpness, separation and quota reductions are formalized. Exchange paths and polynomial running time are proved on paper. Exact Python checks are finite.
+
+[Source · Chen, Li, Luo and Zhang, AAMAS 2026, Section 5, p. 854, second future direction](https://www.ifaamas.org/Proceedings/aamas2026/pdfs/BSDW5494.pdf#page=8)
+
+[Source · Long version, Definitions 2–4 and Section 5, p. 13](https://arxiv.org/pdf/2601.09299v1#page=13)
 
 ## Exact Distortion and Query Complexity Bounds for Comparison-Based Fair Division
 

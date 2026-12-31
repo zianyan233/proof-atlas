@@ -1,0 +1,29 @@
+{
+  "id": "matroid-rank-fair-shares",
+  "topic": "division",
+  "title": "Exact AnyPrice shares and optimal weighted maximin guarantees for matroid ranks",
+  "zh": "拟阵秩估值下的精确任意价格份额与最优加权最大最小份额保证",
+  "evidence": "scoped",
+  "doi": [],
+  "repository": "https://github.com/zianyan233/matroid-rank-fair-shares",
+  "pdf": "paper/main.pdf",
+  "lean_files": 7,
+  "scope": "For indivisible goods, positive entitlements and agent-specific matroid ranks, the optimal guarantees in separate allocations are 1 for APS and 2/(n+1) for WMMS. Both share vectors and allocations are computable in polynomial time with rational entitlements and value queries.",
+  "scope_zh": "不可分物品、任意正权益和因人而异的拟阵秩估值下，分别分配时 APS 的最优保证为 1，WMMS 为 2/(n+1)。对有理权益，两种份额及相应分配均可通过价值查询在多项式时间内求得。",
+  "verification": "Lean 4.36.0: seven modules, 31 axiom reports. Both existence theorems, sharpness, separation and quota reductions are formalized. Exchange paths and polynomial running time are proved on paper. Exact Python checks are finite.",
+  "sources": [
+    {
+      "label": "Chen, Li, Luo and Zhang, AAMAS 2026, Section 5, p. 854, second future direction",
+      "url": "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/BSDW5494.pdf#page=8"
+    },
+    {
+      "label": "Long version, Definitions 2–4 and Section 5, p. 13",
+      "url": "https://arxiv.org/pdf/2601.09299v1#page=13"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "4620995865b74d994aefad87b1bf1c1e814d5cfb"
+}
