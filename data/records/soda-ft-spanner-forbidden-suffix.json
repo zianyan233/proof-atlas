@@ -8,7 +8,7 @@
   "lean_files": 1,
   "scope": "Another proof of a known answer to [Bodwin–Dinitz–Parter–Vassilevska Williams, SODA 2018, p. 1885, after Theorem 1.1](https://groups.csail.mit.edu/tds/papers/Parter/SODA18.pdf#page=2). Exponential dependence on k is unnecessary, as shown by [Bodwin–Patel, Corollary 2](https://arxiv.org/pdf/1812.05778v2#page=2). For all integers k,f ≥ 1, in each of the vertex and edge fault models, every exact greedy run on a finite simple undirected real-weighted graph with no negative closed walk gives stretch 2k−1 after every set of at most f failures, with at most 48 f^(1−1/k) n^(1+1/k) edges. Skew set pairs and discounted forbidden suffixes replace high-girth sampling. Rooted path growth with prefix-dependent cancellations is additional. No priority, faster implementation or optimal edge-fault exponent is claimed.",
   "scope_zh": "[Bodwin、Dinitz、Parter、Vassilevska Williams，SODA 2018 第 1885 页定理 1.1 后未编号问题](https://groups.csail.mit.edu/tds/papers/Parter/SODA18.pdf#page=2)已知否定答案的另一证明。[Bodwin–Patel 推论 2](https://arxiv.org/pdf/1812.05778v2#page=2)已证明关于 k 的指数损失并非必需。任意整数 k,f≥1、任意无负闭游走的有限简单无向实权图，分别在点、边容错下，精确贪心的任意同权顺序都给出至多 48 f^(1−1/k)n^(1+1/k) 条边，至多 f 个故障后所有存活点对的伸长不超过 2k−1。以斜交集与禁后缀折现替代高围长抽样。逐前缀取消选择下的有根路径增长是附加结论。不主张首创、更快实现或边容错最优指数。",
-  "verification": "Lean 4.36.0 with precompiled Mathlib v4.36.0. Thirteen standard-axiom reports. Checked the skew set-pair bound by exterior algebra, numerical capacity, discounting, finite peeling with a reserve, normalized row and column sums, the conditional dense implication and final power estimate. Graph-to-set and graph-to-counting reductions, algorithm, adaptive interpretation and taking roots are on paper. Use a trusted installed toolchain, a trusted nonempty absolute LEAN_PATH and sh verify.sh. The PDF was built separately with cached Tectonic.",
+  "verification": "Lean 4.36.0 with precompiled Mathlib v4.36.0. Thirteen standard-axiom reports. Checked the skew set-pair bound by exterior algebra, numerical capacity, discounting, finite peeling with a reserve, normalized row and column sums, the conditional dense implication and final power estimate. Graph-to-set and graph-to-counting reductions, algorithm, adaptive interpretation and taking roots are on paper. Use a trusted installed toolchain, a trusted nonempty absolute LEAN_PATH and sh verify.sh. The PDF was built separately with cached Tectonic. Original pinned 4.36 source preserved. Literal 4.37 strict replay fails on a renamed and reordered exponential lemma API; an isolated fixture changing only that proof line, with identical theorem statements, passes strict 4.37 and all 13 standard-only axiom reports.",
   "sources": [
     {
       "label": "Bodwin, Dinitz, Parter and Vassilevska Williams · SODA 2018, 1884–1900 · Theorem 1.1 and question on p. 1885",
@@ -43,7 +43,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/soda-ft-spanner-forbidden-suffix",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25835523"
+  ],
   "claims": [],
   "revision": "d44e6070d1a04ff8a851c7165caf64920b0b24f6"
 }

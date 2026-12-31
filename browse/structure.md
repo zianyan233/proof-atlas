@@ -64,7 +64,7 @@ Yuanhongde Wang
 
 随机星形搜索最优性的有限证书异证
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-smartcow-finite-repairs) · [Record](../data/records/soda-smartcow-finite-repairs.json) · [PDF](https://github.com/zianyan233/soda-smartcow-finite-repairs/blob/372e6ae410234d7368f479ec5ae3889ffdf129de/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-smartcow-finite-repairs/tree/372e6ae410234d7368f479ec5ae3889ffdf129de)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-smartcow-finite-repairs) · [Record](../data/records/soda-smartcow-finite-repairs.json) · [PDF](https://github.com/zianyan233/soda-smartcow-finite-repairs/blob/372e6ae410234d7368f479ec5ae3889ffdf129de/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-smartcow-finite-repairs/tree/372e6ae410234d7368f479ec5ae3889ffdf129de) · [10.5281/zenodo.25835564](https://doi.org/10.5281/zenodo.25835564)
 
 Yuanhongde Wang
 
@@ -72,7 +72,7 @@ An alternative proof of the known answer to [Kao–Reif–Tate, SODA 1993, Conje
 
 [Kao–Reif–Tate，SODA 1993，第 446 页猜想 4.1](https://srtate.github.io/publications/1993-CowPath-SODA.pdf#page=6) 已知答案的另一证明。一般解见 [Kao–Ma–Sipser–Yin，定理 3.3](https://arxiv.org/pdf/cs/0101028#page=9)。对每个整数 w≥2，单人自共端点出发，发现前无反馈，允许任意随机化。对所有预先固定的射线 j 和距离 d>0，以同一有限常数 A 满足 E T_j(d)≤Cd+A 的最小 C 为 1+(2/w) min_{r>1}(1+…+r^{w−1})/log r，由 SmartCow 达到。用临时覆写和有限网格上的交换、删除或提升，替代无限最优解及推进倍数检验。另证射线均匀、独立距离在 [1,D] 上密度正比于 h^(−α)（α>0，D>1）时，E[T/h] 的最小值由有限扫描取得，且每个约化确定性最优扫描均循环。对照 [Ma–Yin，第 9 页 §7 Discussion](https://arxiv.org/pdf/2610.10253#page=9)。不主张首次。
 
-**Reported checks** · Lean 4.36.0 with compiled Mathlib. With LEAN_PATH set and nonempty, sh verify.sh uses lean on PATH; otherwise it uses lake env lean. It then runs python3 check.py. The first branch was tested: 17 standard-axiom reports and exact rational regressions. TeX is built separately. Star.sortFamily assumes a nonempty finite family with Repairs closure. Star.existsRoot proves existence; Star.uniformCertificate gives one minimizing ratio for all competing coefficients admitting the finite grid witnesses. Repair comparisons, the strict gap, lag sums, phase integral and coefficient extraction are checked. Trajectories, expectations, witness construction, register closure, cyclic assignment, phase law, uniqueness, complexity and the full bounded-prior theorem remain on paper.
+**Reported checks** · Lean 4.36.0 with compiled Mathlib. With LEAN_PATH set and nonempty, sh verify.sh uses lean on PATH; otherwise it uses lake env lean. It then runs python3 check.py. The first branch was tested: 17 standard-axiom reports and exact rational regressions. TeX is built separately. Star.sortFamily assumes a nonempty finite family with Repairs closure. Star.existsRoot proves existence; Star.uniformCertificate gives one minimizing ratio for all competing coefficients admitting the finite grid witnesses. Repair comparisons, the strict gap, lag sums, phase integral and coefficient extraction are checked. Trajectories, expectations, witness construction, register closure, cyclic assignment, phase law, uniqueness, complexity and the full bounded-prior theorem remain on paper. Original pinned 4.36 source preserved. Literal 4.37 strict replay reports four deprecation warnings as errors; all 17 axiom reports are standard. An isolated fixture renaming only these four lemma identifiers, with identical theorem statements, passes strict 4.37 and all 17 standard-only axiom reports.
 
 [Source · Kao, Reif and Tate · SODA 1993, 441–447, Conjecture 4.1](https://srtate.github.io/publications/1993-CowPath-SODA.pdf#page=6)
 
@@ -94,7 +94,7 @@ An alternative proof of the known answer to [Kao–Reif–Tate, SODA 1993, Conje
 
 容错生成子图统一边数界的禁后缀证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-ft-spanner-forbidden-suffix) · [Record](../data/records/soda-ft-spanner-forbidden-suffix.json) · [PDF](https://github.com/zianyan233/soda-ft-spanner-forbidden-suffix/blob/d44e6070d1a04ff8a851c7165caf64920b0b24f6/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-ft-spanner-forbidden-suffix/tree/d44e6070d1a04ff8a851c7165caf64920b0b24f6)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-ft-spanner-forbidden-suffix) · [Record](../data/records/soda-ft-spanner-forbidden-suffix.json) · [PDF](https://github.com/zianyan233/soda-ft-spanner-forbidden-suffix/blob/d44e6070d1a04ff8a851c7165caf64920b0b24f6/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-ft-spanner-forbidden-suffix/tree/d44e6070d1a04ff8a851c7165caf64920b0b24f6) · [10.5281/zenodo.25835523](https://doi.org/10.5281/zenodo.25835523)
 
 Yuanhongde Wang
 
@@ -102,7 +102,7 @@ Another proof of a known answer to [Bodwin–Dinitz–Parter–Vassilevska Willi
 
 [Bodwin、Dinitz、Parter、Vassilevska Williams，SODA 2018 第 1885 页定理 1.1 后未编号问题](https://groups.csail.mit.edu/tds/papers/Parter/SODA18.pdf#page=2)已知否定答案的另一证明。[Bodwin–Patel 推论 2](https://arxiv.org/pdf/1812.05778v2#page=2)已证明关于 k 的指数损失并非必需。任意整数 k,f≥1、任意无负闭游走的有限简单无向实权图，分别在点、边容错下，精确贪心的任意同权顺序都给出至多 48 f^(1−1/k)n^(1+1/k) 条边，至多 f 个故障后所有存活点对的伸长不超过 2k−1。以斜交集与禁后缀折现替代高围长抽样。逐前缀取消选择下的有根路径增长是附加结论。不主张首创、更快实现或边容错最优指数。
 
-**Reported checks** · Lean 4.36.0 with precompiled Mathlib v4.36.0. Thirteen standard-axiom reports. Checked the skew set-pair bound by exterior algebra, numerical capacity, discounting, finite peeling with a reserve, normalized row and column sums, the conditional dense implication and final power estimate. Graph-to-set and graph-to-counting reductions, algorithm, adaptive interpretation and taking roots are on paper. Use a trusted installed toolchain, a trusted nonempty absolute LEAN_PATH and sh verify.sh. The PDF was built separately with cached Tectonic.
+**Reported checks** · Lean 4.36.0 with precompiled Mathlib v4.36.0. Thirteen standard-axiom reports. Checked the skew set-pair bound by exterior algebra, numerical capacity, discounting, finite peeling with a reserve, normalized row and column sums, the conditional dense implication and final power estimate. Graph-to-set and graph-to-counting reductions, algorithm, adaptive interpretation and taking roots are on paper. Use a trusted installed toolchain, a trusted nonempty absolute LEAN_PATH and sh verify.sh. The PDF was built separately with cached Tectonic. Original pinned 4.36 source preserved. Literal 4.37 strict replay fails on a renamed and reordered exponential lemma API; an isolated fixture changing only that proof line, with identical theorem statements, passes strict 4.37 and all 13 standard-only axiom reports.
 
 [Source · Bodwin, Dinitz, Parter and Vassilevska Williams · SODA 2018, 1884–1900 · Theorem 1.1 and question on p. 1885](https://groups.csail.mit.edu/tds/papers/Parter/SODA18.pdf#page=2)
 
@@ -776,7 +776,7 @@ Yuanhongde Wang
 
 正则图中首个入选邻点：独立集极值定理的另一证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/inventiones-first-hit-independent-sets) · [Record](../data/records/inventiones-first-hit-independent-sets.json) · [PDF](https://github.com/zianyan233/inventiones-first-hit-independent-sets/blob/237e0cc5b59ad9db09f6ba294c53e0cd9e7783db/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/inventiones-first-hit-independent-sets/tree/237e0cc5b59ad9db09f6ba294c53e0cd9e7783db)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/inventiones-first-hit-independent-sets) · [Record](../data/records/inventiones-first-hit-independent-sets.json) · [PDF](https://github.com/zianyan233/inventiones-first-hit-independent-sets/blob/237e0cc5b59ad9db09f6ba294c53e0cd9e7783db/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/inventiones-first-hit-independent-sets/tree/237e0cc5b59ad9db09f6ba294c53e0cd9e7783db) · [10.5281/zenodo.25835452](https://doi.org/10.5281/zenodo.25835452)
 
 Yuanhongde Wang
 
@@ -784,7 +784,7 @@ Another proof of the known Kahn–Zhao answer to [Sah–Sawhney–Stoner–Zhao,
 
 [Sah、Sawhney、Stoner、Zhao 第 1.1 题](https://arxiv.org/pdf/1809.09462v3#page=1)已知 Kahn–Zhao 答案的另一证明。对每个整数 d≥1，在所有非空有限简单 d 正则图中，独立集数的 n 次方根（n 为顶点数）恰由若干 K_{d,d} 的不交并最大化；正共同活度的配分函数界及等号刻画也是[非正则图定理 1.5](https://arxiv.org/pdf/1805.04021v3#page=3)的已知推论。零度时任一非空无边图的归一化值均为 2。[Zhao 综述定理 7.2 的 Perkins 第二证，式 (11)–(12)](https://yufeizhao.com/research/extremal-regular-graphs.pdf#page=12) 已不需自由图，其单邻点删除的相邻层比较还可推出同一标量界及逐系数非负性。本稿保留标记点和指定前缀，先给出缺失标签恒等式，再按边缘排序把边缘差项与缺失项分开；异权时刻画条件边缘凸包。沿用 [Davies 等](https://arxiv.org/pdf/1508.04675) 从占据率到配分函数的步骤。不主张首创或新的固定大小界。FirstHit.allMaximizers 直接比较同度数、任意非空有限阶图的归一化计数。
 
-**Reported checks** · Local replay: sh verify.sh from a trusted root with native Lean 4.36.0 and Python 3.15.2 on PATH and an exported, nonempty LEAN_PATH of trusted precompiled dependencies (Mathlib manifest fc4f59e577feb1a4956671bc04ac18aaaf8cd842). The local script requires this path. The publisher wrapper prepends . when nonempty, without checking empty or relative components, directories or direct imports. With the path empty or unset it uses lake env; Git dependencies in lakefile.toml may trigger resolution or downloads. That branch was not run. TOOLBIN is not used; lean --version reports but does not enforce a version. python3 -B check.py suppresses bytecode writes, not import paths or startup hooks. No isolation or offline guarantee: enforce network restrictions externally. TeX is a separate cached build. 35 standard-axiom reports; exact regression passed. FirstHit.question11, realizes and allMaximizers cover normalization, attainment and equality across orders, including degree zero. weightedMaximizers addresses positive activity. labelIdentity and markedStrict certify marked losses. Sorting, the marginal hull, polynomial recursion and layer bridge remain paper proofs.
+**Reported checks** · Local replay: sh verify.sh from a trusted root with native Lean 4.36.0 and Python 3.15.2 on PATH and an exported, nonempty LEAN_PATH of trusted precompiled dependencies (Mathlib manifest fc4f59e577feb1a4956671bc04ac18aaaf8cd842). The local script requires this path. The publisher wrapper prepends . when nonempty, without checking empty or relative components, directories or direct imports. With the path empty or unset it uses lake env; Git dependencies in lakefile.toml may trigger resolution or downloads. That branch was not run. TOOLBIN is not used; lean --version reports but does not enforce a version. python3 -B check.py suppresses bytecode writes, not import paths or startup hooks. No isolation or offline guarantee: enforce network restrictions externally. TeX is a separate cached build. 35 standard-axiom reports; exact regression passed. FirstHit.question11, realizes and allMaximizers cover normalization, attainment and equality across orders, including degree zero. weightedMaximizers addresses positive activity. labelIdentity and markedStrict certify marked losses. Sorting, the marginal hull, polynomial recursion and layer bridge remain paper proofs. Independent literal Lean 4.37 warning-as-error replay passed all 35 standard-only axiom reports.
 
 [Source · Sah–Sawhney–Stoner–Zhao · Inventiones mathematicae 221 (2020), 665–711](https://doi.org/10.1007/s00222-020-00956-9)
 
@@ -846,7 +846,7 @@ Yuanhongde Wang
 
 约翰逊图装填与 8/7-Rayleigh 猜想
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-rayleigh-johnson-packings) · [Record](../data/records/annals-rayleigh-johnson-packings.json) · [PDF](https://github.com/zianyan233/annals-rayleigh-johnson-packings/blob/d34bc549f88ea6cfa0fa26735266140e4fc8e0d4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-rayleigh-johnson-packings/tree/d34bc549f88ea6cfa0fa26735266140e4fc8e0d4)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-rayleigh-johnson-packings) · [Record](../data/records/annals-rayleigh-johnson-packings.json) · [PDF](https://github.com/zianyan233/annals-rayleigh-johnson-packings/blob/d34bc549f88ea6cfa0fa26735266140e4fc8e0d4/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-rayleigh-johnson-packings/tree/d34bc549f88ea6cfa0fa26735266140e4fc8e0d4) · [10.5281/zenodo.25835412](https://doi.org/10.5281/zenodo.25835412)
 
 Yuanhongde Wang
 
@@ -854,7 +854,7 @@ An alternative construction for the known negative answer to [Brändén–Huh, C
 
 [Brändén–Huh 猜想 3.12](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=37) 已知否定答案的另一构造。14 元秩 7 拟阵给出 100/87 > 8/7。Lean 验证基交换、四格计数、全称条件失败，并用 Mathlib 形式偏导直接验证比值。逆向引用原定理。不可表示性、排除自由扩张和余扩张、改权上界、一般删基判据及计数为纸面证明。
 
-**Reported checks** · Lean 4.36.0 with Mathlib, one file, 17 standard-axiom checks. Packing.counterexample uses the basis exchange definition; Packing.polynomial_ratio uses MvPolynomial.pderiv and eval. No bundled Matroid or analytic calculus bridge. Independent Python regression checks all 2695 ridges against 2383 bases, contraction ranks, circuit covers and negative controls. TeX built separately.
+**Reported checks** · Lean 4.36.0 with Mathlib, one file, 17 standard-axiom checks. Packing.counterexample uses the basis exchange definition; Packing.polynomial_ratio uses MvPolynomial.pderiv and eval. No bundled Matroid or analytic calculus bridge. Independent Python regression checks all 2695 ridges against 2383 bases, contraction ranks, circuit covers and negative controls. TeX built separately. Independent literal Lean 4.37 warning-as-error replay passed all 17 standard-only axiom reports.
 
 [Source · Brändén–Huh, Annals of Mathematics 192 (2020), 821–891, Conjecture 3.12, p. 857](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=37)
 

@@ -8,7 +8,7 @@
   "lean_files": 1,
   "scope": "An alternative construction for the known negative answer to [Brändén–Huh, Conjecture 3.12](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=37). A rank-seven matroid on fourteen elements gives 100/87 > 8/7. Lean checks basis exchange, four counts, failure of the quantified condition and the ratio via Mathlib formal partial derivatives. The converse is cited. Nonrepresentability, exclusion of free extensions and coextensions, reweighting, the general deletion criterion and counting are paper results.",
   "scope_zh": "[Brändén–Huh 猜想 3.12](https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n3-p04-s.pdf#page=37) 已知否定答案的另一构造。14 元秩 7 拟阵给出 100/87 > 8/7。Lean 验证基交换、四格计数、全称条件失败，并用 Mathlib 形式偏导直接验证比值。逆向引用原定理。不可表示性、排除自由扩张和余扩张、改权上界、一般删基判据及计数为纸面证明。",
-  "verification": "Lean 4.36.0 with Mathlib, one file, 17 standard-axiom checks. Packing.counterexample uses the basis exchange definition; Packing.polynomial_ratio uses MvPolynomial.pderiv and eval. No bundled Matroid or analytic calculus bridge. Independent Python regression checks all 2695 ridges against 2383 bases, contraction ranks, circuit covers and negative controls. TeX built separately.",
+  "verification": "Lean 4.36.0 with Mathlib, one file, 17 standard-axiom checks. Packing.counterexample uses the basis exchange definition; Packing.polynomial_ratio uses MvPolynomial.pderiv and eval. No bundled Matroid or analytic calculus bridge. Independent Python regression checks all 2695 ridges against 2383 bases, contraction ranks, circuit covers and negative controls. TeX built separately. Independent literal Lean 4.37 warning-as-error replay passed all 17 standard-only axiom reports.",
   "sources": [
     {
       "label": "Brändén–Huh, Annals of Mathematics 192 (2020), 821–891, Conjecture 3.12, p. 857",
@@ -47,7 +47,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/annals-rayleigh-johnson-packings",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25835412"
+  ],
   "claims": [],
   "revision": "d34bc549f88ea6cfa0fa26735266140e4fc8e0d4"
 }
