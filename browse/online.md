@@ -82,7 +82,7 @@ Selected algebraic or finite checks only. The general argument is on paper.
 
 边际递减在线分配的弹性与曲率
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/elasticity-online-allocation) · [Record](../data/records/elasticity-online-allocation.json) · [PDF](https://github.com/zianyan233/elasticity-online-allocation/blob/063e44368f00dd94c22899775af3a5327cdbe9a3/paper/main.pdf) · [Tree · 27 Lean](https://github.com/zianyan233/elasticity-online-allocation/tree/063e44368f00dd94c22899775af3a5327cdbe9a3)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/elasticity-online-allocation) · [Record](../data/records/elasticity-online-allocation.json) · [PDF](https://github.com/zianyan233/elasticity-online-allocation/blob/063e44368f00dd94c22899775af3a5327cdbe9a3/paper/main.pdf) · [Tree · 27 Lean](https://github.com/zianyan233/elasticity-online-allocation/tree/063e44368f00dd94c22899775af3a5327cdbe9a3) · [10.5281/zenodo.25845189](https://doi.org/10.5281/zenodo.25845189)
 
 Yuanhongde Wang
 
@@ -90,7 +90,7 @@ Patton’s SODA 2026 question on special objectives in adversarial online divisi
 
 回答 Patton 在 SODA 2026 提出的特殊目标函数问题。面对任意到达次序与逐步揭示的可分物品分配选项，目标单调、凹且边际递减。径向弹性下界 p 给出竞争比 1−(1−p)exp(p−1)，p>0 时严格改进 1−1/e，不要求按买家可分。另在各边际保留初始值至少 1−c 倍时，最优比为 1−c/e，固定输入亦可排除更好的随机算法。有限值查询损失至多 ε。未声称仅给定弹性时常数最优。
 
-**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842: 27 modules, 59 axiom reports using only propext, Classical.choice and Quot.sound. Proves both online guarantees, finite ray and reserve rules, simplex and prefix lemmas, and the fixed-input obstruction for integrable random policies. Item-coordinate identification, the general algorithm-to-policy reduction, query counting and code correspondence are paper arguments. Rational checks: 228 runs, 1707 arrangement vertices, and 32 deletion inputs at five curvatures.
+**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842: 27 modules, 59 axiom reports using only propext, Classical.choice and Quot.sound. Proves both online guarantees, finite ray and reserve rules, simplex and prefix lemmas, and the fixed-input obstruction for integrable random policies. Item-coordinate identification, the general algorithm-to-policy reduction, query counting and code correspondence are paper arguments. Rational checks: 228 runs, 1707 arrangement vertices, and 32 deletion inputs at five curvatures. Independent Lean 4.37 compatibility replay passes all 27 modules with warnings as errors and all 59 matching standard-only axiom reports after three proof-only changes (deprecated alias twice and definitionally equal rewrite goal); the original tagged 4.36 source is unchanged, fails literal 4.37 compilation, and the 4.36 results are archival reports. Both original Python checks passed; only the interpreter-version line differs.
 
 [Source · Kalen Patton, SODA 2026, 6727–6741](https://doi.org/10.1137/1.9781611978971.241)
 
