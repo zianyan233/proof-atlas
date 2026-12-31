@@ -35,7 +35,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/annals-clp-parity-pivot-pairing",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834540"
+  ],
   "claims": [],
   "revision": "47a680db535c82e959b178038bf72e1b81729a85"
 }

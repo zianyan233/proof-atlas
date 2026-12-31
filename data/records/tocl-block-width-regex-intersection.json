@@ -55,7 +55,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-block-width-regex-intersection",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834453"
+  ],
   "claims": [],
   "revision": "fbfdb5945cbb108604c8a2360c22d7ccd7d62ceb"
 }

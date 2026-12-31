@@ -35,7 +35,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-fixed-gap-complement",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834627"
+  ],
   "claims": [],
   "revision": "cd3c950ebde87d1697f69c6e25e36af50fe1a799"
 }

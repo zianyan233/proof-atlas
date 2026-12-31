@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/dagstuhl-19181-minkowski-endpoint-interpolation",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834584"
+  ],
   "claims": [],
   "revision": "5e461ce51e0e0aeac25b872bb068b82bdd6fbfb2"
 }

@@ -394,7 +394,7 @@ Yuanhongde Wang
 
 单个固定间距模式的补集：双指数下界的直接证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-fixed-gap-complement) · [Record](../data/records/tocl-fixed-gap-complement.json) · [PDF](https://github.com/zianyan233/tocl-fixed-gap-complement/blob/cd3c950ebde87d1697f69c6e25e36af50fe1a799/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-fixed-gap-complement/tree/cd3c950ebde87d1697f69c6e25e36af50fe1a799)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-fixed-gap-complement) · [Record](../data/records/tocl-fixed-gap-complement.json) · [PDF](https://github.com/zianyan233/tocl-fixed-gap-complement/blob/cd3c950ebde87d1697f69c6e25e36af50fe1a799/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-fixed-gap-complement/tree/cd3c950ebde87d1697f69c6e25e36af50fe1a799) · [10.5281/zenodo.25834627](https://doi.org/10.5281/zenodo.25834627)
 
 Yuanhongde Wang
 
@@ -804,7 +804,7 @@ Another proof of the known Kahn–Zhao answer to [Sah–Sawhney–Stoner–Zhao,
 
 块宽如何决定正则表达式求交的代价
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-block-width-regex-intersection) · [Record](../data/records/tocl-block-width-regex-intersection.json) · [PDF](https://github.com/zianyan233/tocl-block-width-regex-intersection/blob/fbfdb5945cbb108604c8a2360c22d7ccd7d62ceb/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-block-width-regex-intersection/tree/fbfdb5945cbb108604c8a2360c22d7ccd7d62ceb)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-block-width-regex-intersection) · [Record](../data/records/tocl-block-width-regex-intersection.json) · [PDF](https://github.com/zianyan233/tocl-block-width-regex-intersection/blob/fbfdb5945cbb108604c8a2360c22d7ccd7d62ceb/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-block-width-regex-intersection/tree/fbfdb5945cbb108604c8a2360c22d7ccd7d62ceb) · [10.5281/zenodo.25834453](https://doi.org/10.5281/zenodo.25834453)
 
 Yuanhongde Wang
 
@@ -1128,7 +1128,7 @@ Resolves [Blasiak–Morse–Pun, Inventiones mathematicae 236 (2024), Conjecture
 
 用端点插值判定闵可夫斯基和相等
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-19181-minkowski-endpoint-interpolation) · [Record](../data/records/dagstuhl-19181-minkowski-endpoint-interpolation.json) · [PDF](https://github.com/zianyan233/dagstuhl-19181-minkowski-endpoint-interpolation/blob/5e461ce51e0e0aeac25b872bb068b82bdd6fbfb2/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-19181-minkowski-endpoint-interpolation/tree/5e461ce51e0e0aeac25b872bb068b82bdd6fbfb2)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-19181-minkowski-endpoint-interpolation) · [Record](../data/records/dagstuhl-19181-minkowski-endpoint-interpolation.json) · [PDF](https://github.com/zianyan233/dagstuhl-19181-minkowski-endpoint-interpolation/blob/5e461ce51e0e0aeac25b872bb068b82bdd6fbfb2/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-19181-minkowski-endpoint-interpolation/tree/5e461ce51e0e0aeac25b872bb068b82bdd6fbfb2) · [10.5281/zenodo.25834584](https://doi.org/10.5281/zenodo.25834584)
 
 Yuanhongde Wang
 
@@ -1172,7 +1172,7 @@ Another proof of the known exponential-order theorem [Boker–Kupferman, Theorem
 
 模四无三项等差数列集的双重行列式配对证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-clp-parity-pivot-pairing) · [Record](../data/records/annals-clp-parity-pivot-pairing.json) · [PDF](https://github.com/zianyan233/annals-clp-parity-pivot-pairing/blob/47a680db535c82e959b178038bf72e1b81729a85/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-clp-parity-pivot-pairing/tree/47a680db535c82e959b178038bf72e1b81729a85)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-clp-parity-pivot-pairing) · [Record](../data/records/annals-clp-parity-pivot-pairing.json) · [PDF](https://github.com/zianyan233/annals-clp-parity-pivot-pairing/blob/47a680db535c82e959b178038bf72e1b81729a85/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-clp-parity-pivot-pairing/tree/47a680db535c82e959b178038bf72e1b81729a85) · [10.5281/zenodo.25834540](https://doi.org/10.5281/zenodo.25834540)
 
 Yuanhongde Wang
 
