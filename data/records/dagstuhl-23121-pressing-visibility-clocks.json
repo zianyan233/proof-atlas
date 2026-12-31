@@ -51,7 +51,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/dagstuhl-23121-pressing-visibility-clocks",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834086"
+  ],
   "claims": [],
   "revision": "9046a2020e6812e4c99aa980eb37de4087571cec"
 }

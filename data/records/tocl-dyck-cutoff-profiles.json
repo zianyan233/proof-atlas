@@ -39,7 +39,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-dyck-cutoff-profiles",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834042"
+  ],
   "claims": [],
   "revision": "2725297dd05f676aafbe8ee7b715dcf8c5bf5600"
 }

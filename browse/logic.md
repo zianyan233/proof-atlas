@@ -214,7 +214,7 @@ Resolves both questions of Dagstuhl 25131 §4.5, using computable characteristic
 
 不查找配对位置的多类括号动态维护
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-dyck-cutoff-profiles) · [Record](../data/records/tocl-dyck-cutoff-profiles.json) · [PDF](https://github.com/zianyan233/tocl-dyck-cutoff-profiles/blob/2725297dd05f676aafbe8ee7b715dcf8c5bf5600/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-dyck-cutoff-profiles/tree/2725297dd05f676aafbe8ee7b715dcf8c5bf5600)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-dyck-cutoff-profiles) · [Record](../data/records/tocl-dyck-cutoff-profiles.json) · [PDF](https://github.com/zianyan233/tocl-dyck-cutoff-profiles/blob/2725297dd05f676aafbe8ee7b715dcf8c5bf5600/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-dyck-cutoff-profiles/tree/2725297dd05f676aafbe8ee7b715dcf8c5bf5600) · [10.5281/zenodo.25834042](https://doi.org/10.5281/zenodo.25834042)
 
 Yuanhongde Wang
 

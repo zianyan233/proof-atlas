@@ -490,7 +490,7 @@ Yuanhongde Wang
 
 用禁可见对计数路径上的全长按压序列
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-23121-pressing-visibility-clocks) · [Record](../data/records/dagstuhl-23121-pressing-visibility-clocks.json) · [PDF](https://github.com/zianyan233/dagstuhl-23121-pressing-visibility-clocks/blob/9046a2020e6812e4c99aa980eb37de4087571cec/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-23121-pressing-visibility-clocks/tree/9046a2020e6812e4c99aa980eb37de4087571cec)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-23121-pressing-visibility-clocks) · [Record](../data/records/dagstuhl-23121-pressing-visibility-clocks.json) · [PDF](https://github.com/zianyan233/dagstuhl-23121-pressing-visibility-clocks/blob/9046a2020e6812e4c99aa980eb37de4087571cec/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-23121-pressing-visibility-clocks/tree/9046a2020e6812e4c99aa980eb37de4087571cec) · [10.5281/zenodo.25834086](https://doi.org/10.5281/zenodo.25834086)
 
 Yuanhongde Wang
 
@@ -1078,7 +1078,7 @@ Yuanhongde Wang
 
 伸长率从三到五之间的最优轻度
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-sharp-lightness-three-to-five) · [Record](../data/records/soda-sharp-lightness-three-to-five.json) · [PDF](https://github.com/zianyan233/soda-sharp-lightness-three-to-five/blob/868814c5d7ecc95fe8ff4b4bc0e7a106c07d2273/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-sharp-lightness-three-to-five/tree/868814c5d7ecc95fe8ff4b4bc0e7a106c07d2273)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/soda-sharp-lightness-three-to-five) · [Record](../data/records/soda-sharp-lightness-three-to-five.json) · [PDF](https://github.com/zianyan233/soda-sharp-lightness-three-to-five/blob/868814c5d7ecc95fe8ff4b4bc0e7a106c07d2273/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/soda-sharp-lightness-three-to-five/tree/868814c5d7ecc95fe8ff4b4bc0e7a106c07d2273) · [10.5281/zenodo.25834125](https://doi.org/10.5281/zenodo.25834125)
 
 Yuanhongde Wang
 
