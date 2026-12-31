@@ -1,0 +1,37 @@
+{
+  "id": "random-arrival-free-dissolution",
+  "topic": "online",
+  "title": "Online fractional hedonic games with random arrival and free dissolution",
+  "zh": "随机到达与自由解散下的在线分数享乐博弈",
+  "evidence": "scoped",
+  "doi": [],
+  "repository": "https://github.com/zianyan233/random-arrival-free-dissolution",
+  "pdf": "paper/main.pdf",
+  "lean_files": 14,
+  "scope": "For unknown population size, uniform random vertex arrival and one optional dissolution at each step, a randomized algorithm using only pairs and singletons guarantees 10007/30007 of the optimal welfare over all partitions in expectation. Valuations may be signed and asymmetric. No optimality assertion.",
+  "scope_zh": "在人数未知、到达顺序均匀随机、每步可解散至多一个已有联盟的模型下，只形成二人组和单人的随机算法，其期望社会福利至少为任意分区最优福利的 10007/30007，严格超过三分之一。允许不对称、有正有负的有理数估值。不主张该常数最优。Lean 核验有限概率与优化证书下的比值推导，证书构造和算法实现由论文说明。",
+  "verification": "Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 14 modules exited 0 under warnings-as-errors. All 37 axiom reports use only propext, Classical.choice and Quot.sound. Lean derives the combined ratio from finite probability and optimization certificates. Constructing the laws and certificates from the online process, the partition interpretation and complexity are paper arguments. Both exact Python checks exited 0.",
+  "sources": [
+    {
+      "label": "M. Bullinger, R. Romen and A. Schlenga, The Power of Matching for Online Fractional Hedonic Games, SODA 2026, pp. 2163–2194",
+      "url": "https://doi.org/10.1137/1.9781611978971.79"
+    },
+    {
+      "label": "Public SODA manuscript, section 7, page 13, last direction",
+      "url": "https://pub.dss.in.tum.de/brandt-research/online_fhg.pdf#page=13"
+    },
+    {
+      "label": "Public full version, arXiv:2505.06163v2, Section 7, page 13, combined model",
+      "url": "https://arxiv.org/pdf/2505.06163v2#page=13"
+    },
+    {
+      "label": "Model and definitions, Sections 3.1 to 3.3, pages 4 to 6",
+      "url": "https://arxiv.org/pdf/2505.06163v2#page=4"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "028aed88851848f52a5dd7b454a73ec180d6a5bd"
+}

@@ -2,7 +2,7 @@
 
 # Online algorithms & optimal stopping · 在线算法与最优停止
 
-22 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+23 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A Certified 1.8883 Lower Bound and Small-Machine Trees for Online Parallel Machine Scheduling
 
@@ -133,6 +133,28 @@ A polynomial-time independence-oracle algorithm computes a legal period of at mo
 回答 ICALP 2026 第 142 篇 §5 第一问：任意拟阵在独立性 oracle 下可多项式时间构造周期不超过 200n+1、高度严格小于 2 的竹园调度。不主张前缀偏差小于 1。
 
 **Reported checks** · 21 Lean 4.33.1 modules and 103 standard-only probes verify the oracle construction and height estimate. Independent clean replay and three exact scripts passed; polynomial oracle complexity is justified in the manuscript.
+
+## Online fractional hedonic games with random arrival and free dissolution
+
+随机到达与自由解散下的在线分数享乐博弈
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/random-arrival-free-dissolution) · [Record](../data/records/random-arrival-free-dissolution.json) · [PDF](https://github.com/zianyan233/random-arrival-free-dissolution/blob/028aed88851848f52a5dd7b454a73ec180d6a5bd/paper/main.pdf) · [Tree · 14 Lean](https://github.com/zianyan233/random-arrival-free-dissolution/tree/028aed88851848f52a5dd7b454a73ec180d6a5bd)
+
+Yuanhongde Wang
+
+For unknown population size, uniform random vertex arrival and one optional dissolution at each step, a randomized algorithm using only pairs and singletons guarantees 10007/30007 of the optimal welfare over all partitions in expectation. Valuations may be signed and asymmetric. No optimality assertion.
+
+在人数未知、到达顺序均匀随机、每步可解散至多一个已有联盟的模型下，只形成二人组和单人的随机算法，其期望社会福利至少为任意分区最优福利的 10007/30007，严格超过三分之一。允许不对称、有正有负的有理数估值。不主张该常数最优。Lean 核验有限概率与优化证书下的比值推导，证书构造和算法实现由论文说明。
+
+**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 14 modules exited 0 under warnings-as-errors. All 37 axiom reports use only propext, Classical.choice and Quot.sound. Lean derives the combined ratio from finite probability and optimization certificates. Constructing the laws and certificates from the online process, the partition interpretation and complexity are paper arguments. Both exact Python checks exited 0.
+
+[Source · M. Bullinger, R. Romen and A. Schlenga, The Power of Matching for Online Fractional Hedonic Games, SODA 2026, pp. 2163–2194](https://doi.org/10.1137/1.9781611978971.79)
+
+[Source · Public SODA manuscript, section 7, page 13, last direction](https://pub.dss.in.tum.de/brandt-research/online_fhg.pdf#page=13)
+
+[Source · Public full version, arXiv:2505.06163v2, Section 7, page 13, combined model](https://arxiv.org/pdf/2505.06163v2#page=13)
+
+[Source · Model and definitions, Sections 3.1 to 3.3, pages 4 to 6](https://arxiv.org/pdf/2505.06163v2#page=4)
 
 ## Online graph balancing with an unknown base graph
 
