@@ -8,7 +8,7 @@
   "lean_files": 1,
   "scope": "[Moreira–Richter–Robertson, Annals of Mathematics 189 (2019), §6, p. 648, Question 6.5 (Chaika)](https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n2-p04-s.pdf#page=44). A real-line version and a locally compact abelian extension, with another proof of the known discrete result. In every noncompact second-countable locally compact Hausdorff abelian group, each Haar measurable set of positive upper density along some Følner sequence contains B+C for two closed noncompact sets. In the nondiscrete case both can additionally be perfect; on the line both are unbounded. Perfectness is an added conclusion. No assertion for all nonabelian groups or of priority. The full argument is on paper; Lean verifies extraction and closure from the stated sampling and block assumptions.",
   "scope_zh": "[Moreira–Richter–Robertson，Annals of Mathematics 189 (2019)，§6，第 648 页问题 6.5（Chaika）](https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n2-p04-s.pdf#page=44)。给出实线版本及局部紧阿贝尔群推广；离散部分为已知定理的另一证明。在任意非紧第二可数局部紧 Hausdorff 阿贝尔群中，沿某个 Følner 序列上密度为正的每个 Haar 可测集都逐点包含两个闭非紧集之和。非离散时还可使两者均无孤立点，实线上即两个无界完美集。完美性为附加结论。不涵盖任意非交换群，不主张首创。全文纸证，Lean 从取样与块回归条件推出抽取及闭包结论。",
-  "verification": "Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, precompiled imports on LEAN_PATH. sh verify.sh: exit 0, ten standard-axiom reports. Escaping.fromSample proves simultaneous escape and construction from a nonzero symmetric dominated sampling law, convergence on cylinder tests, compact escape, and, for perfectness, small stable blocks and almost sure returns. Escaping.fusion verifies the deterministic extension and both perfect noncompact closures. The production of the hypotheses (Haar sampling, ergodic model, opposite-shift symmetry, convergence and block recurrence), translation back and line corollary are paper proofs.",
+  "verification": "Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, precompiled imports on LEAN_PATH. sh verify.sh: exit 0, ten standard-axiom reports. Escaping.fromSample proves simultaneous escape and construction from a nonzero symmetric dominated sampling law, convergence on cylinder tests, compact escape, and, for perfectness, small stable blocks and almost sure returns. Escaping.fusion verifies the deterministic extension and both perfect noncompact closures. The production of the hypotheses (Haar sampling, ergodic model, opposite-shift symmetry, convergence and block recurrence), translation back and line corollary are paper proofs. Independent literal Lean 4.37 warning-as-error replay passed all 10 standard-only axiom reports.",
   "sources": [
     {
       "label": "J. Moreira, F. K. Richter and D. Robertson · Annals of Mathematics 189 (2019), 605–652 · Question 6.5, p. 648",
@@ -43,7 +43,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/annals-escaping-perfect-sumsets",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25835690"
+  ],
   "claims": [],
   "revision": "ba37565fd4caa962fe3f4ea8884d7d359c31ff40"
 }

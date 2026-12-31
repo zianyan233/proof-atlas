@@ -728,7 +728,7 @@ Yuanhongde Wang
 
 局部紧阿贝尔群中两个非紧完美集的和
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-escaping-perfect-sumsets) · [Record](../data/records/annals-escaping-perfect-sumsets.json) · [PDF](https://github.com/zianyan233/annals-escaping-perfect-sumsets/blob/ba37565fd4caa962fe3f4ea8884d7d359c31ff40/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-escaping-perfect-sumsets/tree/ba37565fd4caa962fe3f4ea8884d7d359c31ff40)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/annals-escaping-perfect-sumsets) · [Record](../data/records/annals-escaping-perfect-sumsets.json) · [PDF](https://github.com/zianyan233/annals-escaping-perfect-sumsets/blob/ba37565fd4caa962fe3f4ea8884d7d359c31ff40/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/annals-escaping-perfect-sumsets/tree/ba37565fd4caa962fe3f4ea8884d7d359c31ff40) · [10.5281/zenodo.25835690](https://doi.org/10.5281/zenodo.25835690)
 
 Yuanhongde Wang
 
@@ -736,7 +736,7 @@ Yuanhongde Wang
 
 [Moreira–Richter–Robertson，Annals of Mathematics 189 (2019)，§6，第 648 页问题 6.5（Chaika）](https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n2-p04-s.pdf#page=44)。给出实线版本及局部紧阿贝尔群推广；离散部分为已知定理的另一证明。在任意非紧第二可数局部紧 Hausdorff 阿贝尔群中，沿某个 Følner 序列上密度为正的每个 Haar 可测集都逐点包含两个闭非紧集之和。非离散时还可使两者均无孤立点，实线上即两个无界完美集。完美性为附加结论。不涵盖任意非交换群，不主张首创。全文纸证，Lean 从取样与块回归条件推出抽取及闭包结论。
 
-**Reported checks** · Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, precompiled imports on LEAN_PATH. sh verify.sh: exit 0, ten standard-axiom reports. Escaping.fromSample proves simultaneous escape and construction from a nonzero symmetric dominated sampling law, convergence on cylinder tests, compact escape, and, for perfectness, small stable blocks and almost sure returns. Escaping.fusion verifies the deterministic extension and both perfect noncompact closures. The production of the hypotheses (Haar sampling, ergodic model, opposite-shift symmetry, convergence and block recurrence), translation back and line corollary are paper proofs.
+**Reported checks** · Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, precompiled imports on LEAN_PATH. sh verify.sh: exit 0, ten standard-axiom reports. Escaping.fromSample proves simultaneous escape and construction from a nonzero symmetric dominated sampling law, convergence on cylinder tests, compact escape, and, for perfectness, small stable blocks and almost sure returns. Escaping.fusion verifies the deterministic extension and both perfect noncompact closures. The production of the hypotheses (Haar sampling, ergodic model, opposite-shift symmetry, convergence and block recurrence), translation back and line corollary are paper proofs. Independent literal Lean 4.37 warning-as-error replay passed all 10 standard-only axiom reports.
 
 [Source · J. Moreira, F. K. Richter and D. Robertson · Annals of Mathematics 189 (2019), 605–652 · Question 6.5, p. 648](https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n2-p04-s.pdf#page=44)
 
@@ -1232,7 +1232,7 @@ Yuanhongde Wang
 
 从弦长矩估计可见性：Beer 线性界的另一证明
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-13101-beer-chord-moments) · [Record](../data/records/dagstuhl-13101-beer-chord-moments.json) · [PDF](https://github.com/zianyan233/dagstuhl-13101-beer-chord-moments/blob/1b43732394ebd3638e1d20c0977727c9cbff28a9/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-13101-beer-chord-moments/tree/1b43732394ebd3638e1d20c0977727c9cbff28a9)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/dagstuhl-13101-beer-chord-moments) · [Record](../data/records/dagstuhl-13101-beer-chord-moments.json) · [PDF](https://github.com/zianyan233/dagstuhl-13101-beer-chord-moments/blob/1b43732394ebd3638e1d20c0977727c9cbff28a9/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/dagstuhl-13101-beer-chord-moments/tree/1b43732394ebd3638e1d20c0977727c9cbff28a9) · [10.5281/zenodo.25835624](https://doi.org/10.5281/zenodo.25835624)
 
 Yuanhongde Wang
 
@@ -1240,7 +1240,7 @@ Yuanhongde Wang
 
 [Cabello–Saumell 原题，Rote 提出，第 6 题](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume03/issue03/13101/DagRep.3.3.1/DagRep.3.3.1.pdf#page=22)。Balko–Jelínek–Valtr–Walczak 已知线性定理在全部简单多边形上的另一证明。沿用几何分割而不依赖其点对指派引理，用弦积分和水平截面得到 b(P) ≤ 36 log(27/4) T(P)/面积(P)，T 为最大内接三角形面积。带方向及距离阈值的比较是另行推导，非原题要求。多边形几何和有限孔反例为纸面证明。
 
-**Reported checks** · Lean 4.36.0 with local Mathlib, one file, eight standard-axiom checks. The chord kernel, three-piece transfer inequality, section-width and crossing estimates, logarithmic integration and conditional unit-area integral bound are checked. The partition, geometric hypotheses, change of variables and identification of the integrals with visibility are not formalized.
+**Reported checks** · Lean 4.36.0 with local Mathlib, one file, eight standard-axiom checks. The chord kernel, three-piece transfer inequality, section-width and crossing estimates, logarithmic integration and conditional unit-area integral bound are checked. The partition, geometric hypotheses, change of variables and identification of the integrals with visibility are not formalized. Independent literal Lean 4.37 warning-as-error replay passed all 8 standard-only axiom reports.
 
 [Source · Rote for Cabello–Saumell · Dagstuhl Reports 3(3) (2013), §4 Problem 6, p. 22](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume03/issue03/13101/DagRep.3.3.1/DagRep.3.3.1.pdf#page=22)
 
