@@ -8,7 +8,7 @@
 
 任意权益下最优竞价策略的乘性近似
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/multiplicative-bidding-strategies) · [Record](../data/records/multiplicative-bidding-strategies.json) · [PDF](https://github.com/zianyan233/multiplicative-bidding-strategies/blob/ec99a0ad4ee3b2612b6248f7a851a3ca1f6884fa/paper/main.pdf) · [Tree · 16 Lean](https://github.com/zianyan233/multiplicative-bidding-strategies/tree/ec99a0ad4ee3b2612b6248f7a851a3ca1f6884fa)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/multiplicative-bidding-strategies) · [Record](../data/records/multiplicative-bidding-strategies.json) · [PDF](https://github.com/zianyan233/multiplicative-bidding-strategies/blob/ec99a0ad4ee3b2612b6248f7a851a3ca1f6884fa/paper/main.pdf) · [Tree · 16 Lean](https://github.com/zianyan233/multiplicative-bidding-strategies/tree/ec99a0ad4ee3b2612b6248f7a851a3ca1f6884fa) · [10.5281/zenodo.25839453](https://doi.org/10.5281/zenodo.25839453)
 
 Yuanhongde Wang
 
@@ -16,7 +16,7 @@ For every ordered nonnegative additive valuation and every budget b in [0,1], an
 
 对非负加性估值和任意预算份额 b，面对持有其余预算、观察出价且平局获胜的对手，显式策略保证至少 (1−ε)OPT。对有理输入，构造及沿任一对局出价的位复杂度为 2^O(1/ε) 乘以输入长度的多项式。Lean 核验收益主定理和位长关键估计；完整复杂度、程序对应和自由选物的论证见论文。
 
-**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 16 modules exited 0 under warnings-as-errors. All 45 axiom reports use only propext, Classical.choice and Quot.sound. Lean proves the payoff theorem for an explicit strategy and the core arithmetic estimates. The full Turing cost, implementation correspondence and free-choice simulation are on paper. Both Python runs exited 0.
+**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 16 modules exited 0 under warnings-as-errors. All 45 axiom reports use only propext, Classical.choice and Quot.sound. Lean proves the payoff theorem for an explicit strategy and the core arithmetic estimates. The full Turing cost, implementation correspondence and free-choice simulation are on paper. Both Python runs exited 0. Independent replay of all 16 unmodified modules on Lean 4.37 with warnings as errors and 45 standard-only axiom reports passed. The original Python replay passed after restoring the matching Z3 5.5.0 dependency and reproduced the archived output byte-for-byte.
 
 [Source · M. Babaioff and U. Feige, Share-Based Fairness for Arbitrary Entitlements. STOC 2025, pp. 1544–1555](https://doi.org/10.1145/3717823.3718119)
 

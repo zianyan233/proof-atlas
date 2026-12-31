@@ -4,13 +4,15 @@
   "title": "A multiplicative approximation for optimal bidding with arbitrary entitlements",
   "zh": "任意权益下最优竞价策略的乘性近似",
   "evidence": "scoped",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25839453"
+  ],
   "repository": "https://github.com/zianyan233/multiplicative-bidding-strategies",
   "pdf": "paper/main.pdf",
   "lean_files": 16,
   "scope": "For every ordered nonnegative additive valuation and every budget b in [0,1], an explicit strategy guarantees (1−ε)OPT against an adaptive opponent with budget 1−b who sees the bid and wins ties. Construction and play for rational data take 2^O(1/ε) times a polynomial in the input length, including the bit cost of exact bids. This is an efficient PTAS, not an FPTAS claim.",
   "scope_zh": "对非负加性估值和任意预算份额 b，面对持有其余预算、观察出价且平局获胜的对手，显式策略保证至少 (1−ε)OPT。对有理输入，构造及沿任一对局出价的位复杂度为 2^O(1/ε) 乘以输入长度的多项式。Lean 核验收益主定理和位长关键估计；完整复杂度、程序对应和自由选物的论证见论文。",
-  "verification": "Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 16 modules exited 0 under warnings-as-errors. All 45 axiom reports use only propext, Classical.choice and Quot.sound. Lean proves the payoff theorem for an explicit strategy and the core arithmetic estimates. The full Turing cost, implementation correspondence and free-choice simulation are on paper. Both Python runs exited 0.",
+  "verification": "Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 16 modules exited 0 under warnings-as-errors. All 45 axiom reports use only propext, Classical.choice and Quot.sound. Lean proves the payoff theorem for an explicit strategy and the core arithmetic estimates. The full Turing cost, implementation correspondence and free-choice simulation are on paper. Both Python runs exited 0. Independent replay of all 16 unmodified modules on Lean 4.37 with warnings as errors and 45 standard-only axiom reports passed. The original Python replay passed after restoring the matching Z3 5.5.0 dependency and reproduced the archived output byte-for-byte.",
   "sources": [
     {
       "label": "M. Babaioff and U. Feige, Share-Based Fairness for Arbitrary Entitlements. STOC 2025, pp. 1544–1555",
