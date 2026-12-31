@@ -6,7 +6,7 @@ Counts refer to records, not solved problems. One primary topic per record.
 
 | Topic | 方向 | Records |
 |:---|:---|---:|
-| [Fair division & allocation](division.md) | [公平分配与资源配置](division.md) | 20 |
+| [Fair division & allocation](division.md) | [公平分配与资源配置](division.md) | 21 |
 | [Social choice & matching](choice.md) | [社会选择与匹配](choice.md) | 20 |
 | [Games, mechanisms & markets](markets.md) | [博弈、机制设计与市场](markets.md) | 30 |
 | [Online algorithms & optimal stopping](online.md) | [在线算法与最优停止](online.md) | 23 |

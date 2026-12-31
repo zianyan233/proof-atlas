@@ -2,7 +2,29 @@
 
 # Fair division & allocation · 公平分配与资源配置
 
-20 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+21 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+
+## A multiplicative approximation for optimal bidding with arbitrary entitlements
+
+任意权益下最优竞价策略的乘性近似
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/multiplicative-bidding-strategies) · [Record](../data/records/multiplicative-bidding-strategies.json) · [PDF](https://github.com/zianyan233/multiplicative-bidding-strategies/blob/ec99a0ad4ee3b2612b6248f7a851a3ca1f6884fa/paper/main.pdf) · [Tree · 16 Lean](https://github.com/zianyan233/multiplicative-bidding-strategies/tree/ec99a0ad4ee3b2612b6248f7a851a3ca1f6884fa)
+
+Yuanhongde Wang
+
+For every ordered nonnegative additive valuation and every budget b in [0,1], an explicit strategy guarantees (1−ε)OPT against an adaptive opponent with budget 1−b who sees the bid and wins ties. Construction and play for rational data take 2^O(1/ε) times a polynomial in the input length, including the bit cost of exact bids. This is an efficient PTAS, not an FPTAS claim.
+
+对非负加性估值和任意预算份额 b，面对持有其余预算、观察出价且平局获胜的对手，显式策略保证至少 (1−ε)OPT。对有理输入，构造及沿任一对局出价的位复杂度为 2^O(1/ε) 乘以输入长度的多项式。Lean 核验收益主定理和位长关键估计；完整复杂度、程序对应和自由选物的论证见论文。
+
+**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 16 modules exited 0 under warnings-as-errors. All 45 axiom reports use only propext, Classical.choice and Quot.sound. Lean proves the payoff theorem for an explicit strategy and the core arithmetic estimates. The full Turing cost, implementation correspondence and free-choice simulation are on paper. Both Python runs exited 0.
+
+[Source · M. Babaioff and U. Feige, Share-Based Fairness for Arbitrary Entitlements. STOC 2025, pp. 1544–1555](https://doi.org/10.1145/3717823.3718119)
+
+[Source · Author publications, STOC 2025 entry linking the public full version](https://sites.google.com/view/babaioff/publications)
+
+[Source · Public full version, arXiv:2405.14575v1, section 4.3.5, p. 25 immediately before Lemma 28](https://arxiv.org/pdf/2405.14575v1#page=26)
+
+[Source · Ordered bidding model and opponent, section 4.3, printed p. 18](https://arxiv.org/pdf/2405.14575v1#page=19)
 
 ## A Polynomial-Time 5/6-EPMMS Algorithm and Improved Simultaneous PMMS–EFX Guarantees
 
