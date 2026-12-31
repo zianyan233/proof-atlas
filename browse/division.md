@@ -178,7 +178,7 @@ Answers both AAAI 2026 §7 questions. For three agents, the gap between Nash-opt
 
 带指定无嫉妒裕量的多副本物品分配舍入
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/envy-free-multiplicity-threshold) · [Record](../data/records/envy-free-multiplicity-threshold.json) · [PDF](https://github.com/zianyan233/envy-free-multiplicity-threshold/blob/709e53b486e68848f15b1b97c048ad94b34c5481/paper/main.pdf) · [Tree · 25 Lean](https://github.com/zianyan233/envy-free-multiplicity-threshold/tree/709e53b486e68848f15b1b97c048ad94b34c5481)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/envy-free-multiplicity-threshold) · [Record](../data/records/envy-free-multiplicity-threshold.json) · [PDF](https://github.com/zianyan233/envy-free-multiplicity-threshold/blob/709e53b486e68848f15b1b97c048ad94b34c5481/paper/main.pdf) · [Tree · 25 Lean](https://github.com/zianyan233/envy-free-multiplicity-threshold/tree/709e53b486e68848f15b1b97c048ad94b34c5481) · [10.5281/zenodo.25843057](https://doi.org/10.5281/zenodo.25843057)
 
 Yuanhongde Wang
 
@@ -186,7 +186,7 @@ Repeated goods with nonnegative, nonzero additive type rows, identical bundles w
 
 非零非负可加估值，同组每人同束，各类物品供给为组人数最大公约数 g 的倍数。记 N=n/g，s=sin δ>0，各组预设非负裕量之和至多 Q。从每项不少于 80(N+Q)/s 的任意可行分数目标出发，可在该逐项误差内整数化，且有向效用差至少增加两端裕量之和及 N 倍单位估值向量距离。对任意类型数 t≥2，在组结构可变时最坏每类库存阈值为 Θ(n(N+Q)/s)。Peng 已给出普通无嫉妒情形的同阶解；本稿是加权环转移和公共平移的独立证明，不主张首解。Lean 覆盖存在性和上下界，位复杂度为纸证。
 
-**Reported checks** · Lean 4.36.0 with mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842: 25 modules, 38 axiom reports using only propext, Classical.choice and Quot.sound. End-to-end proofs of the algebraic rounding, strict EF and matching uniform threshold statements. Trigonometric translation, rational bit complexity, implementation correctness and historical comparison are outside Lean. Two Python programs check 62 constructions and independently enumerate 351,991 profiles of 2,575 infeasible inventories, with positive controls.
+**Reported checks** · Lean 4.36.0 with mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842: 25 modules, 38 axiom reports using only propext, Classical.choice and Quot.sound. End-to-end proofs of the algebraic rounding, strict EF and matching uniform threshold statements. Trigonometric translation, rational bit complexity, implementation correctness and historical comparison are outside Lean. Two Python programs check 62 constructions and independently enumerate 351,991 profiles of 2,575 infeasible inventories, with positive controls. Independent replay with Lean 4.37: all 25 original modules pass with warnings as errors; all 38 reports use standard axioms, with Stocks.shortfall adding standard Classical.choice versus the original 4.36 report; two Python replays are byte-identical. Original Lean 4.36 archive remains intact.
 
 [Source · Gagushin, Mertzanidis and Psomas, FOCS 2026, official session 3C](https://focs.computer.org/2026/main-program/)
 
