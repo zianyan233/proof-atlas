@@ -8,7 +8,7 @@
 
 在线席位分配中累计状态规则的无偏性障碍
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/online-apportionment-obstruction) · [Record](../data/records/online-apportionment-obstruction.json) · [PDF](https://github.com/zianyan233/online-apportionment-obstruction/blob/f26190b7fbad6999876b4c1afb6d63b7ebe0c937/paper/main.pdf) · [Tree · 11 Lean](https://github.com/zianyan233/online-apportionment-obstruction/tree/f26190b7fbad6999876b4c1afb6d63b7ebe0c937)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/online-apportionment-obstruction) · [Record](../data/records/online-apportionment-obstruction.json) · [PDF](https://github.com/zianyan233/online-apportionment-obstruction/blob/f26190b7fbad6999876b4c1afb6d63b7ebe0c937/paper/main.pdf) · [Tree · 11 Lean](https://github.com/zianyan233/online-apportionment-obstruction/tree/f26190b7fbad6999876b4c1afb6d63b7ebe0c937) · [10.5281/zenodo.25836120](https://doi.org/10.5281/zenodo.25836120)
 
 Yuanhongde Wang
 
@@ -16,7 +16,7 @@ Under the cumulative-state transition definition, four parties preclude exact ex
 
 四党在线席位分配中，若每轮的分配概率只依赖轮次、累计票数、累计席位和本轮票数，则逐轮事前无偏与任一路径偏差至多 3/2 席不可兼得。536 个固定输入均不超过九轮，每轮只有两党得票、分配一席。允许首轮分配两席时八轮即可。若可另存记忆，对每轮只有两党得票的情形给出正面构造；不主张一般记忆模型下的不可能性。
 
-**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 11 modules exited 0. The 36 axiom reports use only subsets of propext, Classical.choice and Quot.sound. Lean proves the qualitative impossibility and quantitative expectation estimates under explicit hypotheses. The finite-horizon reduction and the construction with extra memory are paper arguments. All three exact Python checks exited 0.
+**Reported checks** · Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All 11 modules exited 0. The 36 axiom reports use only subsets of propext, Classical.choice and Quot.sound. Lean proves the qualitative impossibility and quantitative expectation estimates under explicit hypotheses. The finite-horizon reduction and the construction with extra memory are paper arguments. All three exact Python checks exited 0. Independent replay of all 11 unmodified original modules on Lean 4.37 with warnings as errors passed, with 36 standard-axiom reports; all three exact Python checks reproduced the archived output byte-for-byte.
 
 [Source · J. Cembrano, J. Correa, S. M. Griesbach and V. Verdugo, Online Proportional Apportionment, SODA 2026, pp. 4846–4860](https://doi.org/10.1137/1.9781611978971.174)
 
