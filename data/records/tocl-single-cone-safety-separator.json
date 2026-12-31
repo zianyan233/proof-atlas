@@ -31,7 +31,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/tocl-single-cone-safety-separator",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834296"
+  ],
   "claims": [],
   "revision": "3cfd680b6d3bcc2f61d145c5004a117ce2345864"
 }

@@ -39,7 +39,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/stoc-kvv-disjoint-descents",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834386"
+  ],
   "claims": [],
   "revision": "decdf26cbc54dbe7b62522b13c2b0f78acb481b7"
 }

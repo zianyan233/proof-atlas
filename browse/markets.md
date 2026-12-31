@@ -282,7 +282,7 @@ Yuanhongde Wang
 
 不越过原分配学校的改报也能在披露同意后引发后悔
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/te-consent-disclosure-regret) · [Record](../data/records/te-consent-disclosure-regret.json) · [PDF](https://github.com/zianyan233/te-consent-disclosure-regret/blob/9a644af75ad2ed150f604ddbc6b60a4de20202ef/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/te-consent-disclosure-regret/tree/9a644af75ad2ed150f604ddbc6b60a4de20202ef)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/te-consent-disclosure-regret) · [Record](../data/records/te-consent-disclosure-regret.json) · [PDF](https://github.com/zianyan233/te-consent-disclosure-regret/blob/9a644af75ad2ed150f604ddbc6b60a4de20202ef/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/te-consent-disclosure-regret/tree/9a644af75ad2ed150f604ddbc6b60a4de20202ef) · [10.5281/zenodo.25834346](https://doi.org/10.5281/zenodo.25834346)
 
 Yuanhongde Wang
 

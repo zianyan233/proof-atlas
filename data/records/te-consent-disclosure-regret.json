@@ -59,7 +59,9 @@
     "Yuanhongde Wang"
   ],
   "repository": "https://github.com/zianyan233/te-consent-disclosure-regret",
-  "doi": [],
+  "doi": [
+    "10.5281/zenodo.25834346"
+  ],
   "claims": [],
   "revision": "9a644af75ad2ed150f604ddbc6b60a4de20202ef"
 }

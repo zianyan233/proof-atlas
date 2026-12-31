@@ -158,7 +158,7 @@ Answers [Annals of Mathematics Question 10.9, §10.6](https://arxiv.org/pdf/2211
 
 无限树上正概率接受与定性接受之间的安全自动机
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-single-cone-safety-separator) · [Record](../data/records/tocl-single-cone-safety-separator.json) · [PDF](https://github.com/zianyan233/tocl-single-cone-safety-separator/blob/3cfd680b6d3bcc2f61d145c5004a117ce2345864/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-single-cone-safety-separator/tree/3cfd680b6d3bcc2f61d145c5004a117ce2345864)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/tocl-single-cone-safety-separator) · [Record](../data/records/tocl-single-cone-safety-separator.json) · [PDF](https://github.com/zianyan233/tocl-single-cone-safety-separator/blob/3cfd680b6d3bcc2f61d145c5004a117ce2345864/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/tocl-single-cone-safety-separator/tree/3cfd680b6d3bcc2f61d145c5004a117ce2345864) · [10.5281/zenodo.25834296](https://doi.org/10.5281/zenodo.25834296)
 
 Yuanhongde Wang
 
@@ -630,7 +630,7 @@ Yuanhongde Wang
 
 不交下降对与在线匹配上界
 
-**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stoc-kvv-disjoint-descents) · [Record](../data/records/stoc-kvv-disjoint-descents.json) · [PDF](https://github.com/zianyan233/stoc-kvv-disjoint-descents/blob/decdf26cbc54dbe7b62522b13c2b0f78acb481b7/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/stoc-kvv-disjoint-descents/tree/decdf26cbc54dbe7b62522b13c2b0f78acb481b7)
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/stoc-kvv-disjoint-descents) · [Record](../data/records/stoc-kvv-disjoint-descents.json) · [PDF](https://github.com/zianyan233/stoc-kvv-disjoint-descents/blob/decdf26cbc54dbe7b62522b13c2b0f78acb481b7/paper/main.pdf) · [Tree · 1 Lean](https://github.com/zianyan233/stoc-kvv-disjoint-descents/tree/decdf26cbc54dbe7b62522b13c2b0f78acb481b7) · [10.5281/zenodo.25834386](https://doi.org/10.5281/zenodo.25834386)
 
 Yuanhongde Wang
 
