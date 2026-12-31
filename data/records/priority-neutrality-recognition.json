@@ -1,0 +1,29 @@
+{
+  "id": "priority-neutrality-recognition",
+  "topic": "markets",
+  "title": "Recognizing priority-neutral matchings in quadratic time",
+  "zh": "优先级中立匹配的二次时间判定",
+  "evidence": "scoped",
+  "doi": [],
+  "repository": "https://github.com/zianyan233/priority-neutrality-recognition",
+  "pdf": "paper/main.pdf",
+  "lean_files": 13,
+  "scope": "Given strict one-to-one school choice lists and a feasible matching, decide priority neutrality and return a priority-correcting assignment on failure in O(N²) time and space for N total participants. Partial lists and unequal sides are allowed. A matching quadratic probe lower bound holds on explicit ranking arrays.",
+  "scope_zh": "在严格偏好的一对一择校模型中，给定原始列表和一个可行匹配，以双方总人数 N 计，可在 O(N²) 时间和空间内判定优先级中立性，否定时构造纠正匹配。允许部分列表和双方人数不同。对显式排序数组给出相应二次查询下界。",
+  "verification": "Lean 4.36.0: 13 modules and 31 axiom reports. Formal mathematical recognition criterion including partial lists, normalizing corrections, proposal invariant, capped sweep, both implications and sparse reachability. The RAM implementation, running time and probe lower bound are proved on paper, not formalized. Separate Python checks are finite.",
+  "sources": [
+    {
+      "label": "Clayton Thomas, Characterization of Priority-Neutral Matching Lattices, IEEE FOCS 2025, pp. 445–454",
+      "url": "https://doi.org/10.1109/FOCS63196.2025.00024"
+    },
+    {
+      "label": "Full version, arXiv:2404.02142v2, Definition 2.4 and p. 34, footnote 24",
+      "url": "https://arxiv.org/pdf/2404.02142v2#page=36"
+    }
+  ],
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "claims": [],
+  "revision": "5007240b133dc6d0ebc92d4055120ad0871a9f84"
+}

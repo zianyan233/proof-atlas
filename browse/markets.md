@@ -2,7 +2,7 @@
 
 # Games, mechanisms & markets · 博弈、机制设计与市场
 
-29 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
+30 records · [Evidence labels / 核验口径](../docs/method.md) · DOI links follow the original entries.
 
 ## A deletion normal form for many-to-many matching
 
@@ -475,6 +475,24 @@ Yuanhongde Wang
 [Source · Cai and Oikonomou · conditional favorite benchmark, Lemma 4](https://www.cs.yale.edu/homes/cai/publication/simple-dependent/simple-dependent.pdf#page=11)
 
 [Source · Rubinstein and Weinberg · discounted menu comparison, Lemma 3.4](https://people.csail.mit.edu/smweinberg/ec15subadditive.pdf)
+
+## Recognizing priority-neutral matchings in quadratic time
+
+优先级中立匹配的二次时间判定
+
+**Scoped Lean · 局部** · [Repository](https://github.com/zianyan233/priority-neutrality-recognition) · [Record](../data/records/priority-neutrality-recognition.json) · [PDF](https://github.com/zianyan233/priority-neutrality-recognition/blob/5007240b133dc6d0ebc92d4055120ad0871a9f84/paper/main.pdf) · [Tree · 13 Lean](https://github.com/zianyan233/priority-neutrality-recognition/tree/5007240b133dc6d0ebc92d4055120ad0871a9f84)
+
+Yuanhongde Wang
+
+Given strict one-to-one school choice lists and a feasible matching, decide priority neutrality and return a priority-correcting assignment on failure in O(N²) time and space for N total participants. Partial lists and unequal sides are allowed. A matching quadratic probe lower bound holds on explicit ranking arrays.
+
+在严格偏好的一对一择校模型中，给定原始列表和一个可行匹配，以双方总人数 N 计，可在 O(N²) 时间和空间内判定优先级中立性，否定时构造纠正匹配。允许部分列表和双方人数不同。对显式排序数组给出相应二次查询下界。
+
+**Reported checks** · Lean 4.36.0: 13 modules and 31 axiom reports. Formal mathematical recognition criterion including partial lists, normalizing corrections, proposal invariant, capped sweep, both implications and sparse reachability. The RAM implementation, running time and probe lower bound are proved on paper, not formalized. Separate Python checks are finite.
+
+[Source · Clayton Thomas, Characterization of Priority-Neutral Matching Lattices, IEEE FOCS 2025, pp. 445–454](https://doi.org/10.1109/FOCS63196.2025.00024)
+
+[Source · Full version, arXiv:2404.02142v2, Definition 2.4 and p. 34, footnote 24](https://arxiv.org/pdf/2404.02142v2#page=36)
 
 ## Strong Nash Stability Under Shapley Sharing
 
