@@ -10,9 +10,9 @@
   "repository": "https://github.com/zianyan233/ef1-pareto-monotonicity",
   "pdf": "paper/main.pdf",
   "lean_files": 8,
-  "scope": "No EF1 and Pareto-optimal rule is resource-monotone, even on three agents and at most six goods. For any fixed real D > 0, replacing own utility on the left of EF1 by D times that utility still does not permit Pareto optimality and resource monotonicity on all profiles. For population monotonicity we give a fixed-goods horizon reduction, not a general solution. Both resource impossibilities are formalized.",
-  "scope_zh": "三人、至多六件物品时，EF1 与帕累托最优性不能同时兼容资源单调性。对任意固定实数 D>0，将 EF1 左侧自身效用乘以 D 的放宽形式，仍不可能在所有估值配置中同时满足帕累托最优性和资源单调性。两项资源单调性不可能定理均已有 Lean 证明；人口单调性只是固定物品数的有限步归约，一般情形仍未解决。",
-  "verification": "Lean 4.36.0, seven core files and one MathEconLib extension, 34 + 2 axiom checks. Both resource impossibilities are formalized. The population horizon is a paper proof with formalized potential arithmetic only. Exact enumeration and 266,240 menu comparisons passed.",
+  "scope": "The v1.0.1 repository/PDF is pinned here; the listed DOI archives v1.0.0 only. Three agents and at most six goods suffice to rule out EF1, PO and resource monotonicity; even fixed positive multiplicative slack on own utility while deleting one good does not suffice on all profiles. Both resource impossibilities are formalized. This work gives only a finite-depth reduction for population monotonicity at fixed goods. Kawase, Mahara, Suksompong and Sumita (2026, Theorems 1–3) separately rule out EFk, PO and RM for all n ≥ 3 and fixed integers k ≥ 1, and EFk, PO and PM for all fixed integers k ≥ 1; their positive result uses possible PO, not actual PO. Their three-agent RM construction uses seven goods at k=1. The relaxations differ, with no priority, minimality or strict generalization claimed.",
+  "scope_zh": "此处仓库及 PDF 指向 v1.0.1，所列 DOI 仅对应 v1.0.0 的归档。三人、至多六件物品即可排除 EF1、帕累托最优性与资源单调性的兼容；即使将 EF1 左侧自身效用乘以任意固定实数 D>0、仍只删除一件物品，在所有估值配置中也不可能兼顾帕累托最优性和资源单调性。两项资源单调性不可能定理均有 Lean 证明；本文关于人口单调性的结果仅为固定物品数的有限步归约。Kawase、Mahara、Suksompong 和 Sumita（2026，定理 1–3）另行证明：对任意固定整数 k≥1 和人数 n≥3，EFk、帕累托最优性与资源单调性不兼容；对任意固定整数 k≥1，EFk、帕累托最优性与人口单调性不兼容。其正面结论使用可能帕累托最优性，而非实际估值下的帕累托最优性。其三人资源单调性构造在 k=1 时使用七件物品。松弛条件不同，本文不主张优先权、最小性或严格推广。",
+  "verification": "Reverified on pinned Lean 4.36.0: seven core files and one MathEconLib extension, 34 + 2 standard-only axiom reports, all warning-as-error checks passed. Both original verification transcripts reproduced byte-for-byte. Both resource impossibilities are formalized; the population horizon is a paper proof with formalized potential arithmetic only. Exact enumeration and 266,240 menu comparisons passed. The v1.0.1 related-work revision leaves mathematical proofs and Lean files unchanged.",
   "sources": [
     {
       "label": "Chakraborty, Schmidt-Kraepelin and Suksompong, Definition 2.2 and Section 7",
@@ -21,11 +21,15 @@
     {
       "label": "Huang and Teh, related work on upgrade recourse",
       "url": "https://arxiv.org/abs/2610.16943"
+    },
+    {
+      "label": "Kawase, Mahara, Suksompong and Sumita, related work (Section 2 and Theorems 1–3: EFk impossibilities and possible PO)",
+      "url": "https://arxiv.org/abs/2612.50046v1"
     }
   ],
   "authors": [
     "Yuanhongde Wang"
   ],
   "claims": [],
-  "revision": "0ec5c8db0456761628cf859d941348c258531e03"
+  "revision": "24ce65cdec255cc07a29367e5616038ec1348a6a"
 }
